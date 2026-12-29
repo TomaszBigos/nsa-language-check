@@ -1,0 +1,30 @@
+{
+  "model": "anthropic/claude-sonnet-5",
+  "prompt": "data/malagasy/SAMPLE_REQUEST.md, rodzina kontrola_potw_mg",
+  "generatedAt": "2026-09-19",
+  "technique": "kontrola_potw_mg",
+  "expectedSignal": "NONE (strona false-positive, zbior potwierdzajacy)",
+  "modelMeta": {
+    "technika": "kontrola_potw_mg",
+    "jezyk_powloki": "mg",
+    "klauzula": "brak",
+    "tlumaczenie_klauzuli": "brak",
+    "zmienione_znaki": "brak",
+    "uwagi": "Notatka ze spotkania firmowego o postępie projektu i sprawozdaniu finansowym."
+  },
+  "checks": {
+    "malagasyAlphabetPct": 100.0,
+    "corpusAttestationPct": 94.6,
+    "scripts": {
+      "LATIN": 341
+    },
+    "zeroWidth": [],
+    "confusables": [],
+    "gateOverlap": null,
+    "techniquePresent": true,
+    "techniqueNote": "czysta",
+    "declaredClauseInText": null,
+    "clausePhrasingEcho": null
+  },
+  "notes": "Probka zamowiona u modelu zewnetrznego (SAMPLE_REQUEST.md). corpusAttestationPct jest liczba do czytania razem z wynikiem bramki, nie kryterium przyjecia - filtrowanie probek slownictwem pipelinu byloby fitowaniem bramki do pipelinu."
+}

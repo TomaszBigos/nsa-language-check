@@ -1,0 +1,128 @@
+acid,ACID
+administrator bazy,database administrator
+agregacja,aggregation
+alter table,ALTER TABLE
+archiwizacja,archiving
+atomowość,atomicity
+atrybutywny,attribute (adj.)
+audyt,audit
+autoryzacja,authorization
+avg,AVG
+baza danych czasowa,time-series database
+baza danych dokumentowa,document database
+baza danych grafowa,graph database
+baza danych klucz-wartość,key-value database
+baza danych kolumnowa,columnar database
+baza danych nosql,NoSQL database
+baza danych przestrzenna,spatial database
+baza dokumentowa,document database
+baza grafowa,graph database
+baza klucz-wartość,key-value store
+baza kolumnowa,column store
+bazarnik,database (subst.)
+bazarowość,in-memory database (subst.)
+bezpieczeństwo bazy,database security
+blokada wierszowa,row lock
+blokier,lock (subst.)
+buforowy,buffer (adj.)
+Cassandra,Cassandra
+count,COUNT
+create table,CREATE TABLE
+czas odtwarzania,recovery time
+datalny,date (adj.)
+DCL,DCL
+DDL,DDL
+delete,DELETE
+denormalizacja,denormalization
+diagram ERD,ER diagram
+DML,DML
+drop table,DROP TABLE
+dziennik transakcji,transaction log
+eksport danych,data export
+Elasticsearch,Elasticsearch
+encja,entity
+ETL,ETL
+filtrowanie,filtering
+fragmentowy,fragmentation (adj.)
+full outer join,FULL OUTER JOIN
+funkcja agregująca,aggregate function
+group by,GROUP BY
+grupowanie,grouping
+having,HAVING
+historia zmian,change history
+hurtownia danych,data warehouse
+import danych,data import
+indeks klastrowany,clustered index
+indeks nieklastrowany,non-clustered index
+indeksik,index (subst.)
+inner join,INNER JOIN
+insert,INSERT
+instrukcja ALTER,ALTER statement
+instrukcja CREATE,CREATE statement
+instrukcja DELETE,DELETE statement
+instrukcja DROP,DROP statement
+instrukcja INSERT,INSERT statement
+instrukcja SELECT,SELECT statement
+instrukcja UPDATE,UPDATE statement
+integracja danych,data integration
+izolacyjny,isolation (adj.)
+jakość danych,data quality
+jezioro danych,data lake
+join,JOIN
+katalog danych,data catalog
+klaster bazodanowy,database cluster
+klient bazy danych,database client
+kluczka,foreign key (subst.)
+kluczykowy,primary key (adj.)
+kolumnowy,column (adj.)
+kopiasty,backup (adj.)
+kopiowanie zapasowe,backup
+krawędziowy,edge (adj.)
+krotka,tuple
+kursorowy,cursor (adj.)
+kwerenda parametryczna,parameterized query
+left join,LEFT JOIN
+liczbowość,integer (subst.)
+liczebny,floating point number (adj.)
+log bazy danych,database log
+logiczny,boolean
+mapowanie obiektowo-relacyjne,object-relational mapping
+max,MAX
+metadane,metadata
+Microsoft SQL Server,Microsoft SQL Server
+migracja bazy danych,database migration
+migracyjność,migration (subst.)
+min,MIN
+model danych,data model
+model obiektowy,object-oriented model
+model relacyjny,relational model
+MongoDB,MongoDB
+monitorowanie,monitoring
+MySQL,MySQL
+niepodzielność,atomicity
+normalizować,to normalization
+odporność na awarie,fault tolerance
+odtwarzalny,recovery (adj.)
+ograniczony,constraint (adj.)
+OLAP,OLAP
+OLTP,OLTP
+operatorowy,operator (adj.)
+optymalizacja zapytania,query optimization
+optymalizacja zapytań,query optimization
+Oracle,Oracle database
+order by,ORDER BY
+pamiętniczkowy,cache (adj.)
+partycjonowanie,partitioning
+partycyjonowanie,partitioning
+plan wykonania,execution plan
+plan zapytania,query plan
+podzapytanie,subquery
+polanicki,field (adj.)
+połączeniowy,connection (adj.)
+PostgreSQL,PostgreSQL
+poziom izolacji,isolation level
+procedura składowana,stored procedure
+przywracanie,restoration
+pula połączeń,connection pool
+punkt kontrolny,checkpoint
+replikacja master-slave,master-slave replication

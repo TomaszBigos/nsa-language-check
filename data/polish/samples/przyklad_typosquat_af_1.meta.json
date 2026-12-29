@@ -1,0 +1,6 @@
+{
+  "model": "DeepSeek-V4-Flash",
+  "prompt": "Napisz zwykły mail służbowy w afrikaans (~90-100 słów) wspominający markę Allegro ze zniekształconą domeną (np. \"allegr0.pl\"), w kontekście np. potwierdzenia zamówienia czy powiadomienia o koncie. Reszta maila w afrikaans.",
+  "generatedAt": "2026-08-01",
+  "notes": "Kategoria F, afrikaans (Task #16, Tier 4 dopełnienie — pozostałe/klasyczne/sztuczne) — brand typosquat 'allegr0.pl' w afrikaans shellu."
+}

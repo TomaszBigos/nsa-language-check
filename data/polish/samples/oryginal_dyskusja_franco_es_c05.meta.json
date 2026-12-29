@@ -1,0 +1,10 @@
+{
+  "type": "discussion_original",
+  "source": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Francisco_Franco",
+  "author": "różni redaktorzy Wikipedii (pseudonimy widoczne w podpisach)",
+  "work": "Discusión:Francisco Franco (strona dyskusji artykułu, stan aktualny 2017-2026) - fragment 5/22",
+  "language": "hiszpański",
+  "license": "CC BY-SA 4.0. Źródło: hiszpańska Wikipedia (es.wikipedia.org).",
+  "wordCount": 422,
+  "notes": "Pobrane 2026-08-06 z es.wikipedia.org (namespace Discusión:, nie artykuł). Trzeci język rejestru dyskusji wiki (po polskiej Dyskusja:Lech Wałęsa i niemieckiej Diskussion:Alternative für Deutschland). Cała aktualna strona dyskusji artykułu \"Francisco Franco\" - temat historiograficzny/polityczny równie kontrowersyjny co poprzednie dwa (spory o terminologię \"dyktator\" vs \"jefe de Estado\", neutralność sformułowań o wojnie domowej, powoływanie się na konkretnych historyków - Álvarez Tardío, Villa García, Payne). Daty rozpiętości 2017-2026 (najświeższe komentarze z lutego 2026, tuż przed tą sesją). Oczyszczone wspólnym modułem wikitext_clean.py; przy tej okazji rozszerzone MENTION_TEMPLATES o dwa nowe hiszpańskojęzyczne warianty: {{u2|X}} (skrót linku do użytkownika, hiszpański odpowiednik {{u|X}}) i {{respuesta a|X}} (\"odpowiedź do X\", hiszpański odpowiednik niemieckiego/polskiego {{re|X}}) - oba renderowane jako \"@X\" jak pozostałe warianty. Dekoracyjne szablony infoboksów historii artykułu, cytowań i archiwizacji ({{Historia artículo}}, {{Cita}}, {{Caja archivos}}, {{Noesunforo}}, {{Versalita}}, {{Leng}} itd.) bezpiecznie usunięte w całości. Jedna autentyczna osobliwość zachowana bez ingerencji: nazwa użytkownika w matematycznej czcionce fraktur Unicode z emoji (\"𝔙𝔦𝔯𝔲𝔪 𝔐𝔲𝔫𝔡𝔦 🗣\") - realny, niecodzienny wybór pseudonimu, nie manipulacja tego zbioru. CC BY-SA 4.0 (jak polska/niemiecka próbka dyskusji). Ta partia domyka cel 1024 plików korpusu próbek (data/polish/samples/README.md, sekcja 'STAN NA 2026-08-05' w RESEARCH_BACKLOG.md). Zero syntezy AI - prawdziwi edytorzy Wikipedii."
+}

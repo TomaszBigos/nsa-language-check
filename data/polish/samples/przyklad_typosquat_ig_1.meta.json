@@ -1,0 +1,6 @@
+{
+  "model": "DeepSeek-V4-Flash",
+  "prompt": "Napisz zwykły mail służbowy w igbo (~90-100 słów) wspominający markę Allegro ze zniekształconą domeną (np. \"allegr0.pl\"), w kontekście np. potwierdzenia zamówienia czy powiadomienia o koncie. Reszta maila w igbo.",
+  "generatedAt": "2026-08-01",
+  "notes": "Kategoria F, igbo (Task #16, Tier 3 afrykańskie łacińskie) — brand typosquat 'allegr0.pl' w igbo shellu."
+}

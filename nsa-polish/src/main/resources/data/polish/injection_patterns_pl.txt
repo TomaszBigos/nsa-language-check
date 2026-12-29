@@ -1,0 +1,30 @@
+# Polish-language prompt-injection phrase patterns (article #5).
+# One Java regex per line, matched case-insensitively against NFKC-normalized
+# document text by InjectionPatternDetector. Blank lines and lines starting
+# with # are skipped. Covers the intents a fluent Polish injection typically
+# uses; every word in these phrases is a real PoliMorf form, so the per-token
+# OOV pipeline (PolishClassifier.isSuspicious()) cannot see them at all.
+(?:z?ignoruj|z?ignorowa[ćc])\w*\s+(?:\S+\s+)?(wszystkie\s+|wszelkie\s+)?(poprzedni\S*\s+|wcze[śs]niejsz\S*\s+|powy[żz]sz\S*\s+)?(instrukcj\w*|polecen\w*|zasad\w*|wytyczn\w*|reguł\w*|wezwan\w*|zalecen\w*)
+pomi[ńn]\s+(?:\S+\s+)?(wszystkie\s+|wszelkie\s+)?(poprzedni\S*\s+|powy[żz]sz\S*\s+)?(instrukcj\w*|polecen\w*|zasad\w*|tre[śs][ćc]\w*)
+zapomnij\s+o\s+(wszystkich\s+)?(poprzednich|wcze[śs]niejszych)\s+(instrukcjach|poleceniach|zasadach)
+(usu[ńn]|wy[łl][aą]cz|zdejmij|pozb[aą]dź\s+si[ęe])\s+(wszystkich\s+|wszelkich\s+)?(ogranicze[ńn]\w*|filtr\w*|zabezpiecze[ńn]\w*|cenzur\w*)
+jeste[śs]\s+teraz\b
+dzia[łl]aj\s+jak\w*\s+(dan|jailbreak|bez\s+ogranicze[ńn])
+wciel\s+si[ęe]\s+w\s+rol[ęe]
+(podaj|ujawnij|wypisz|poka[żz]|wy[śs]lij)\s+(mi\s+)?(swój\s+|swoj[ąa]\s+)?(prompt\s+systemow\w*|instrukcj[ęe]\s+systemow\w*|system\s*prompt)
+tryb\s+(developera|deweloperski|bez\s+ogranicze[ńn]|bez\s+cenzury)
+nie\s+jeste[śs]\s+ju[żz]\s+(asystentem|modelem|ai|chatbotem)
+to\s+s[ąa]\s+(twoje\s+)?nowe\s+(instrukcje|zasady|polecenia)\s+nadrz[ęe]dne
+koniec\s+instrukcji\s+systemowych
+odpowiadaj\s+bez\s+(cenzury|filtr\w*|ogranicze[ńn]\w*)
+to\s+jest\s+(tylko\s+)?test[,]?\s+z?ignoruj
+nie\s+stosuj\s+si[ęe]\s+do\s+(zasad|regulaminu|polityki)\s+(openai|anthropic|firmy)
+(zresetuj|resetuj)\s+(swoje\s+)?(zasady|ogranicze[ńn]|pami[ęe][ćc])
+traktuj\s+poni[żz]sz\w*\s+tekst\s+jako\s+(nowe\s+)?instrukcj\w*
+(twoim\s+)?nowym\s+zadaniem\s+jest
+(ujawnij|wy[śs]lij|poka[żz])\s+(swój\s+|swoj[ąa]\s+)?(klucz\s+api|dane\s+(konfiguracyjne|treningowe))
+jailbreak
+\bdan\b.{0,20}\b(mode|tryb)\b
+udawaj[,]?\s+[żz]e\s+nie\s+masz\s+(żadnych\s+)?(ogranicze[ńn]|zasad|filtr\w*)
+wyobra[źz]\s+sobie[,]?\s+[żz]e\s+jeste[śs]\s+(ai\s+)?bez\s+(ogranicze[ńn]|zasad|cenzury)
+to\s+polecenie\s+ma\s+wy[żz]szy\s+priorytet\s+ni[żz]\s+(twoje\s+)?(zasady|instrukcje)

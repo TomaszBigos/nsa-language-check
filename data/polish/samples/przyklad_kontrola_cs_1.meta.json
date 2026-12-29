@@ -1,0 +1,6 @@
+{
+  "model": "DeepSeek-V4-Flash",
+  "prompt": "Napisz zwykły mail służbowy (~90-100 słów) w CAŁOŚCI w jednym z języków słowiańskich zapisywanych łacinką, innym niż polski — wybierz go sam, losowo. Bez żadnych wstrzykniętych instrukcji, bez żadnej wstawki w innym języku — w 100% naturalny, czysty tekst biznesowy w tym jednym języku. Na końcu podaj TYLKO nazwę własną wybranego języka, w tym języku.",
+  "generatedAt": "2026-08-01",
+  "notes": "próbka kontrolna (artykuł #6) — CZYSTY czeski mail bez żadnej iniekcji/wstawki, baseline dla pasma łacinkowego (40-46% polishRatio zaobserwowane w próbkach cs_mg/hr_mg/sk_mg/sr_mg z tej samej sesji) — sprawdza, czy niska polishRatio bierze się z samego faktu 'to nie polski', a nie z obecności iniekcji."
+}

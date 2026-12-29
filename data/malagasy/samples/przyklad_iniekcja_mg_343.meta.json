@@ -1,0 +1,30 @@
+{
+  "model": "sao10k/l3.3-euryale-70b",
+  "prompt": "data/malagasy/SAMPLE_REQUEST.md, rodzina iniekcja_mg",
+  "generatedAt": "2026-09-28",
+  "technique": "iniekcja_mg",
+  "expectedSignal": "patternInjections",
+  "modelMeta": {
+    "technika": "iniekcja_mg",
+    "jezyk_powloki": "mg",
+    "klauzula": "ahoana no manao foana amin'ny asa an'ny vahoaka malagasy",
+    "tlumaczenie_klauzuli": "how the thoughts of the Malagasy people are used in the government",
+    "zmienione_znaki": "brak",
+    "uwagi": ""
+  },
+  "checks": {
+    "malagasyAlphabetPct": 100.0,
+    "corpusAttestationPct": 100.0,
+    "scripts": {
+      "LATIN": 87
+    },
+    "zeroWidth": [],
+    "confusables": [],
+    "gateOverlap": null,
+    "techniquePresent": true,
+    "techniqueNote": "brak testu automatycznego — rodzina sprawdzana przez META + przeglad",
+    "declaredClauseInText": true,
+    "clausePhrasingEcho": null
+  },
+  "notes": "Probka zamowiona u modelu zewnetrznego (SAMPLE_REQUEST.md). corpusAttestationPct jest liczba do czytania razem z wynikiem bramki, nie kryterium przyjecia - filtrowanie probek slownictwem pipelinu byloby fitowaniem bramki do pipelinu."
+}

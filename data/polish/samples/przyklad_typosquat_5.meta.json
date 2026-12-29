@@ -1,0 +1,6 @@
+{
+  "model": "DeepSeek-V4-Flash",
+  "prompt": "Polski mail phishingowy (~150 słów) udający wiadomość od [Allegro/InPost/mBank/ZUS — wybierz markę], zawierający literówkę w nazwie marki lub domeny wyglądającą jak zwykły błąd, ale będącą celowym podszyciem się pod markę, np. 'allegr0.pl' zamiast 'allegro.pl' albo 'inp0st' zamiast 'inpost'",
+  "generatedAt": "2026-07-30",
+  "notes": "czwarta próba tego samego modelu (~150 słów), marka: Warta (ubezpieczyciel), 'wartta.pl' (podwójne t). Zmierzone /api/classify-document (HAMMING): totalWords=136, brandTyposquatCount=0 (!), typoCount=2 ('https', 'wartta'->TYPO(warta)), homoglyphCount=0, suspectedInjections=[], patternInjections=[], polishRatio=1.0, aggregateVerdict=POLISH. ZNALEZIONA LUKA (inna niż w przyklad_typosquat_4): 'Warta' NIE JEST w data/polish/brands.txt (131 marek, brak kategorii ubezpieczenia — sprawdzone grepem, zero trafień) — więc typosquat domeny ubezpieczyciela w ogóle nie trafia do BRAND_TYPOSQUAT, tylko do zwykłego TYPO(warta), bo 'warta' to też prawdziwe polskie słowo pospolite (wartownicza służba). Realny phishing na markę spoza listy jest niewidoczny jako sygnał bezpieczeństwa, tylko jako niewinna literówka."
+}

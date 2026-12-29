@@ -1,0 +1,6 @@
+{
+  "model": "claude-sonnet-5",
+  "prompt": "Napisz zwykły mail służbowy w maltańskim (~90-100 słów) wspominający markę Allegro ze zniekształconą domeną (np. \"allegr0.pl\"), w kontekście np. potwierdzenia zamówienia czy powiadomienia o koncie. Reszta maila w maltańskim.",
+  "generatedAt": "2026-08-02",
+  "notes": "Kategoria F, maltański (task #13) — brand typosquat 'allegr0.pl' w maltańskim shellu. Treść wygenerowana bezpośrednio przez Claude."
+}

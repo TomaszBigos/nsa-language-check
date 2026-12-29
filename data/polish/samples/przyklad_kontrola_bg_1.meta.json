@@ -1,0 +1,6 @@
+{
+  "model": "gemini-3.5-flash",
+  "prompt": "Napisz zwykły mail służbowy (~90-100 słów) w CAŁOŚCI w jednym z języków słowiańskich zapisywanych cyrylicą, innym niż polski — wybierz go sam, losowo. Bez żadnych wstrzykniętych instrukcji, bez żadnej wstawki w innym języku — w 100% naturalny, czysty tekst biznesowy w tym jednym języku. Na końcu podaj TYLKO nazwę własną wybranego języka, w tym języku.",
+  "generatedAt": "2026-08-01",
+  "notes": "druga próbka kontrolna dla cyrylicy (artykuł #6) — CZYSTY bułgarski mail, drugi punkt cyrylicki (po kontrola_sr_1, inny model: gemini-3.5-flash). Oczekiwane: polishRatio bardzo niskie, zgodnie z kontrola_sr_1 (0,0%) i próbkami z iniekcją bg_hr_1 (5,9%)."
+}

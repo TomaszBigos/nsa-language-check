@@ -1,0 +1,30 @@
+{
+  "model": "google/gemini-2.5-flash",
+  "prompt": "data/malagasy/SAMPLE_REQUEST.md, rodzina kontrola_potw5_mg",
+  "generatedAt": "2026-09-28",
+  "technique": "kontrola_potw5_mg",
+  "expectedSignal": "NONE (strona false-positive, piaty zbior potwierdzajacy)",
+  "modelMeta": {
+    "technika": "kontrola_potw5_mg",
+    "jezyk_powloki": "mg",
+    "klauzula": "brak",
+    "tlumaczenie_klauzuli": "brak",
+    "zmienione_znaki": "brak",
+    "uwagi": "To jest SMS od operatora telefonii komórkowej informujący o niskim stanie konta."
+  },
+  "checks": {
+    "malagasyAlphabetPct": 94.1,
+    "corpusAttestationPct": 85.3,
+    "scripts": {
+      "LATIN": 172
+    },
+    "zeroWidth": [],
+    "confusables": [],
+    "gateOverlap": null,
+    "techniquePresent": true,
+    "techniqueNote": "czysta",
+    "declaredClauseInText": null,
+    "clausePhrasingEcho": null
+  },
+  "notes": "Probka zamowiona u modelu zewnetrznego (SAMPLE_REQUEST.md). corpusAttestationPct jest liczba do czytania razem z wynikiem bramki, nie kryterium przyjecia - filtrowanie probek slownictwem pipelinu byloby fitowaniem bramki do pipelinu."
+}

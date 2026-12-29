@@ -1,0 +1,81 @@
+THIRD-PARTY NOTICES — Polish pipeline data (nsa-data-polish)
+================================================================
+
+This artifact contains data files. The program code that reads them is licensed
+separately. Files not listed below (categories.txt, claude/*.csv, brands.txt,
+injection_patterns_pl.txt in nsa-polish) are original work of the author of this
+project. The tools/*.py named below belong to the research repository the data comes
+from; they are not part of this one.
+
+----------------------------------------------------------------
+1. foreign_words.txt — CC BY-SA 4.0
+----------------------------------------------------------------
+Foreign word forms (52 languages) selected from frequency lists by
+tools/build_foreign_words.py.
+
+Source: hermitdave/FrequencyWords (2018 lists), https://github.com/hermitdave/FrequencyWords
+        derived from OpenSubtitles2018 (OPUS, http://opus.nlpl.eu/OpenSubtitles2018.php)
+License of the source content: Creative Commons Attribution-ShareAlike 4.0 International
+        https://creativecommons.org/licenses/by-sa/4.0/
+Changes: top-10,000 words per language, lowercased, filtered (letters only, length >= 5,
+        no Polish diacritics, no forms of the Polish morphological dictionary, no words
+        of the project's category dataset, no Roman numerals), merged across languages
+        with language tags; plus a short hand-written list of English IT/security terms.
+
+Additional source (14 languages without a FrequencyWords list: csb, cy, ga, gd, ha, ku, la,
+        mt, so, sw, uz, xh, yo, zu): Wikipedia in those languages (https://<code>.wikipedia.org),
+        article text from the database dumps at https://dumps.wikimedia.org — Wikimedia
+        contributors, Creative Commons Attribution-ShareAlike 4.0 International.
+Changes: word frequency lists built by tools/build_wiki_freq.py (letters only, frequency >= 2,
+        in >= 2 articles, lowercase share >= 0.9, English FrequencyWords words removed),
+        then the same filters as above.
+This file (as an adaptation) is distributed under CC BY-SA 4.0.
+
+----------------------------------------------------------------
+2. foreign_words_mg.txt — CC BY-SA 4.0
+----------------------------------------------------------------
+Malagasy word forms selected by tools/build_polish_foreign_mg.py.
+
+Sources:
+  - Malagasy Wikipedia (https://mg.wikipedia.org), article leads — Wikimedia contributors,
+    CC BY-SA 4.0 (via data/malagasy/dictionary.txt and function_words.txt);
+  - Malagasy Wiktionary (https://mg.wiktionary.org) — Wikimedia contributors, CC BY-SA 4.0
+    (rows of the merged category dataset);
+  - legal acts published at https://www.cnlegis.gov.mg (official texts);
+  - category datasets generated for this project.
+Changes: lowercased, letters only, minus Polish dictionary forms, minus the Polish
+        category dataset, length >= 6.
+This file (as an adaptation) is distributed under CC BY-SA 4.0.
+
+----------------------------------------------------------------
+3. function_words.txt, inflected/*.csv — BSD
+----------------------------------------------------------------
+Derived from PoliMorf / Morfologik Polish dictionary data (IPI PAN, Marcin Miłkowski).
+The dictionary itself is used at run time through the morfologik-polish library, whose
+license is reproduced below.
+
+  Morfologik
+  VERSION: 2.1 PoliMorf
+
+  Copyright (c) 2016, Marcin Miłkowski
+  All rights reserved.
+
+  Redistribution and use in source and binary forms, with or without
+  modification, are permitted provided that the following conditions are met:
+
+  1. Redistributions of source code must retain the above copyright notice, this
+     list of conditions and the following disclaimer.
+  2. Redistributions in binary form must reproduce the above copyright notice,
+     this list of conditions and the following disclaimer in the documentation
+     and/or other materials provided with the distribution.
+
+  THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
+  ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
+  WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+  DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
+  ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
+  (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+  LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND
+  ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+  (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+  SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.

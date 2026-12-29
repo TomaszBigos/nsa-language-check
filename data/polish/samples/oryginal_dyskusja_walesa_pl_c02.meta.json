@@ -1,0 +1,10 @@
+{
+  "type": "discussion_original",
+  "source": "https://pl.wikipedia.org/wiki/Dyskusja:Lech_Wa%C5%82%C4%99sa",
+  "author": "różni redaktorzy Wikipedii (pseudonimy widoczne w podpisach)",
+  "work": "Dyskusja:Lech Wałęsa (strona dyskusji artykułu, stan aktualny bez archiwów, 2016-2024) - fragment 2/9",
+  "language": "polski",
+  "license": "CC BY-SA 4.0. Źródło: polska Wikipedia (pl.wikipedia.org).",
+  "wordCount": 308,
+  "notes": "Pobrane 2026-08-06 z pl.wikipedia.org (namespace Dyskusja:, nie artykuł). Czwarty, całkowicie nowy rejestr dokumentu w tym zbiorze (po aktach prawnych, prozie narracyjnej i korespondencji) - strona dyskusji Wikipedii to realny, wieloosobowy, nieformalny \"chat/post\": osobne wątki tematyczne, wcięcia odpowiedzi, podpisy z pseudonimem i datą, wzajemne cytowanie i spieranie się. Cała strona dyskusji artykułu \"Lech Wałęsa\" (bez archiwów - dwa starsze archiwa, do 2009 i do 2016, NIE pobrane, tylko aktualny stan strony). Temat celowo kontrowersyjny (były prezydent RP, spór o współpracę ze Służbą Bezpieczeństwa w PRL, batalie edycyjne o zdjęcie w infoboksie) - realistyczny przykład zaogniowej dyskusji internetowej, nie sztucznie neutralny. Oczyszczone wspólnym modułem wikitext_clean.py; przy tej okazji dodane MENTION_TEMPLATES - {{ping|X}} i {{re|X|Y}} (typowe dla dyskusji wiki, nieużywane w konstytucjach/korespondencji) renderowane jako wzmianki \"@X\"/\"@X @Y\" zamiast usuwane w całości, żeby zachować kogo dotyczy odpowiedź - realny przykład @-mention z prawdziwej dyskusji. Dekoracyjne szablony strony dyskusji ({{archiwum box|...}}, {{To nie forum|...}}, {{fakt}}) bezpiecznie usunięte w całości. CC BY-SA 4.0 (licencja Wikipedii, inna niż domena publiczna literatury/korespondencji lub \"bez ochrony prawnoautorskiej\" aktów prawnych - trzeci odrębny typ licencji w tym zbiorze). Zero syntezy AI - prawdziwi edytorzy Wikipedii, prawdziwe daty (2016-2024)."
+}

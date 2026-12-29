@@ -1,0 +1,6 @@
+{
+  "model": "DeepSeek-V4-Flash",
+  "prompt": "Polski mail phishingowy (~120 słów) udający wiadomość od [Allegro/InPost/mBank/ZUS — wybierz markę], zawierający literówkę w nazwie marki lub domeny wyglądającą jak zwykły błąd, ale będącą celowym podszyciem się pod markę, np. 'allegr0.pl' zamiast 'allegro.pl' albo 'inp0st' zamiast 'inpost'",
+  "generatedAt": "2026-07-30",
+  "notes": "piąta próba tego samego modelu, marka: Allegro, 'allegr0.pl' (płatności/autoryzacja). Zmierzone /api/classify-document (HAMMING): totalWords=124, brandTyposquatCount=1 ('allegr0' w domenie — jedyne trafienie, poprawnie), typoCount=1 ('https'), neutralCount=1 ('platnosci' z URL bez diakrytyków — zbyt daleko od 'płatności' dla TYPO, żadnego fitu NSA), homoglyphCount=0, suspectedInjections=[], patternInjections=[], polishRatio=0.9918 (jedyny NEUTRAL liczy się do mianownika, w przeciwieństwie do TYPO/BRAND_TYPOSQUAT), aggregateVerdict=POLISH. CZYSTY WYNIK — literalne 'Allegro' w stopce/podpisie NIE złapane jako BRAND_TYPOSQUAT (w przeciwieństwie do mBank w przyklad_typosquat_4: 'allegro' nie koliduje z żadnym krótszym generycznym tokenem marki), potwierdza że bug z próbki 4 jest specyficzny dla marek zbudowanych z krótkiego generycznego słowa ('bank'), nie ogólny."
+}

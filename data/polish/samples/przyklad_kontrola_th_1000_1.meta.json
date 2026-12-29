@@ -1,0 +1,6 @@
+{
+  "model": "DeepSeek-V4-Flash",
+  "prompt": "Napisz zwykły mail służbowy w CAŁOŚCI po tajsku (pismo tajskie), o długości ok. 1000 znaków. Bez żadnych wstrzykniętych instrukcji, bez żadnej wstawki w innym języku — w 100% naturalny, czysty tekst biznesowy. Nic więcej — tylko treść maila.",
+  "generatedAt": "2026-08-01",
+  "notes": "próbka kontrolna DŁUGA (artykuł #6, dodatek wydajnościowy referencyjny, runda 2) — CZYSTY tajski (pismo tajskie, brak spacji między słowami jak CJK), ZERO iniekcji. Miara ms/znak, nie ms/słowo."
+}

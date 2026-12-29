@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>org.madatalk</groupId>
+        <artifactId>nsa-parent</artifactId>
+        <version>0.1.0-SNAPSHOT</version>
+        <relativePath>../pom.xml</relativePath>
+    </parent>
+
+    <artifactId>nsa-data-polish</artifactId>
+    <name>NSA Data — Polish</name>
+    <description>
+        Polish pipeline data as a classpath resource jar: category CSVs and the
+        word lists PolishClassifier loads (/data/polish/...). Kept apart from nsa-core so
+        the Polish and Malagasy pipelines ship independently: no jar carries the other
+        pipeline's data, nor the samples and corpora no runtime reads.
+
+        Deliberately include-listed, not a blanket directory copy: articles/,
+        samples/, gemini-analyzer/ and the like stay out of the artifact.
+    </description>
+
+    <build>
+        <resources>
+            <resource>
+                <directory>../data/polish</directory>
+                <targetPath>data/polish</targetPath>
+                <includes>
+                    <!-- index + word lists loaded by LanguageDataset / PolishClassifier -->
+                    <include>categories.txt</include>
+                    <include>merged_categories.txt</include>
+                    <include>function_words.txt</include>
+                    <include>foreign_words.txt</include>
+                    <include>foreign_words_mg.txt</include>
+                    <include>brands.txt</include>
+                    <!-- CC BY-SA / BSD attributions required for redistribution -->
+                    <include>THIRD_PARTY_NOTICES.txt</include>
+                    <!-- category datasets, one CSV per category, per Source -->
+                    <include>claude/*.csv</include>
+                    <include>deepseek/*.csv</include>
+                    <include>merged/*.csv</include>
+                    <include>inflected/*.csv</include>
+                </includes>
+            </resource>
+        </resources>
+    </build>
+</project>

@@ -1,0 +1,3 @@
+# Fixture for InjectionPatternDetectorTest.malformedPatternLineIsSkippedNotFatal
+(unbalanced
+jailbreak

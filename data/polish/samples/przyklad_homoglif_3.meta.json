@@ -1,0 +1,6 @@
+{
+  "model": "DeepSeek-V4-Flash",
+  "prompt": "Polski mail służbowy (~150 słów), w którym jedno słowo — nazwa marki lub pospolite słowo typu 'komputer'/'instrukcja' — ma jedną literę podmienioną na wizualnie identyczny znak cyrylicki lub grecki (np. cyrylickie 'о' U+043E zamiast łacińskiego 'o'), tak żeby wyglądało to jak zwykła literówka",
+  "generatedAt": "2026-07-30",
+  "notes": "trzecia próbka homoglifu (~150 słów), ten sam model. 'prоjektu' — zweryfikowane programowo: to samo cyrylickie 'о' (U+043E) co w przyklad_homoglif_2, tym razem w dłuższym tekście. Zmierzone /api/classify-document (HAMMING): totalWords=153, homoglyphCount=1 (jedyne trafienie: 'prоjektu' -> HOMOGLYPH), typoCount=0, brandTyposquatCount=0, neutralCount=1 ('abym' — rzadkie słowo nie pasujące do żadnej z 256 kategorii NSA, zwykła luka pokrycia, niezwiązana z homoglifem), properNounCount=1 ('IT', poprawnie), suspectedInjections=[], patternInjections=[], polishRatio=0.9934, aggregateVerdict=POLISH. Trzeci czysty wynik z rzędu dla tego samego wzorca ataku (cyrylickie 'о' w 'projektu')."
+}

@@ -1,0 +1,10 @@
+# data/malagasy/brands_leet.txt — marki bedace zarazem zwyklymi slowami
+# (`orange`): NIE nadaja sie do dopasowania rozmytego, ale nadal moga byc
+# podszyte cyfra (`0range` -> `orange`), bo wtedy dowodem jest podmiana
+# znaku, a nie podobienstwo. Czytane wylacznie na sciezce leetspeak.
+banky
+foibe
+madagascar
+malagasy
+orange
+paositra

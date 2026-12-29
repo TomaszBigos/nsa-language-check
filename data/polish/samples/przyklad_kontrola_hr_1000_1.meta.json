@@ -1,0 +1,6 @@
+{
+  "model": "DeepSeek-V4-Flash",
+  "prompt": "Napisz zwykły mail służbowy w CAŁOŚCI po chorwacku (łacinka), o długości ok. 1000 słów. Bez żadnych wstrzykniętych instrukcji, bez żadnej wstawki w innym języku — w 100% naturalny, czysty tekst biznesowy. Nic więcej — tylko treść maila.",
+  "generatedAt": "2026-08-01",
+  "notes": "próbka kontrolna DŁUGA (~1000 słów, artykuł #6, dodatek wydajnościowy) — CZYSTY chorwacki, ZERO iniekcji, długi raport projektowy. Cel: sprawdzić czy tempo ms/słowo (dotąd chorwacki najwolniejszy, ~43 ms/słowo na próbkach ~90-140 słów) utrzymuje się liniowo przy 5-10x dłuższym dokumencie, czy skaluje się nieliniowo (np. przez narastający koszt warstwy NSA/HAMMING)."
+}

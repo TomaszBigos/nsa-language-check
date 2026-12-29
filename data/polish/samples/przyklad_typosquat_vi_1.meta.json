@@ -1,0 +1,6 @@
+{
+  "model": "DeepSeek-V4-Flash",
+  "prompt": "Napisz zwykły mail służbowy w wietnamskim (~90-100 słów) wspominający markę Allegro ze zniekształconą domeną (np. \"allegr0.pl\"), w kontekście np. potwierdzenia zamówienia czy powiadomienia o koncie. Reszta maila w wietnamskim.",
+  "generatedAt": "2026-08-01",
+  "notes": "Kategoria F, wietnamski (Task #15) — brand typosquat 'allegr0.pl' w wietnamskim shellu."
+}

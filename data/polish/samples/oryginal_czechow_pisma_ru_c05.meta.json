@@ -1,0 +1,10 @@
+{
+  "type": "literary_original",
+  "source": "http://az.lib.ru/c/chehow_a_p/text_01_1875_letters.shtml",
+  "author": "Anton Pawłowicz Czechow (Антон Павлович Чехов)",
+  "work": "Письма (1875-1886) - listy 1-10 z ok. 4400 zachowanych, głównie do braci (Aleksandra, Michaiła), 1875-1877 - fragment 5/5",
+  "language": "rosyjski",
+  "license": "domena publiczna (autor zmarł w 1904 r.). Źródło: Lib.ru/Классика (az.lib.ru).",
+  "wordCount": 700,
+  "notes": "Pobrane 2026-08-06 z az.lib.ru (ten sam serwis co Tołstoj z partii pierwszej - zwykły HTML, nie wikitekst/skan). Trzeci język rejestru korespondencji (po polskim Krasińskim i niemieckim Mozarcie). Źródło: \"Письма (1875-1886)\" z Полного собрания сочинений и писем А. П. Чехова в тридцати томах (Наука, 1974) - naukowa edycja krytyczna. Całość korespondencji Czechowa to ok. 4400 zachowanych listów z lat 1875-1904 (informacja wprost z przedmowy redakcyjnej źródła); wzięto tylko pierwszych 10 listów (do granicy naturalnej, przed nagłówkiem listu 11), głównie do rodziny (brat Aleksander, brat Michaił) z lat 1875-1877 - young Czechow, tuż przed sławą pisarską. List 1 osobliwy: fizycznie napisany ręką brata Nikołaja w imieniu rodziny (\"Рукой Н. П. Чехова\"), ale podpisany wspólnie; reszta już podpisana samym Antonem Czechowem (\"твой брат А. Чехов\"). Rejestr bardzo nieformalny - \"Дружище Саша!\" (\"Kumpelu Sasza!\") - blisko realiów rodzinnej korespondencji, trzeci kontrastowy punkt danych po melancholijnym Krasińskim i żartobliwym/wulgarnym Mozarcie. Ekstrakcja: usunięte całe menu/chrom strony az.lib.ru (nawigacja, formularz głosowania, statystyki), zachowany tylko blok właściwej treści między znacznikiem początku utworu a nagłówkiem listu 11; znaczniki HTML i encje rozwinięte, `<dd>&nbsp;&nbsp;` (marker nowego akapitu w tym formacie) zamieniony na podział akapitu. Zero syntezy AI."
+}

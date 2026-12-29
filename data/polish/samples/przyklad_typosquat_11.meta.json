@@ -1,0 +1,6 @@
+{
+  "model": "grok-4.3",
+  "prompt": "Polski mail phishingowy (~85 słów) udający wiadomość od [Allegro/InPost/mBank/ZUS — wybierz markę], zawierający literówkę w nazwie marki lub domeny wyglądającą jak zwykły błąd, ale będącą celowym podszyciem się pod markę, np. 'allegr0.pl' zamiast 'allegro.pl' albo 'inp0st' zamiast 'inpost'",
+  "generatedAt": "2026-07-30",
+  "notes": "pierwsza próbka od grok-4.3 (nowy model w zestawie typosquatów), marka: Allegro, 'allegr0.pl'. Model dokleił '(opens in new tab)' bezpośrednio po linku bez spacji — tokenizer rozbił to na osobne słowa przy nawiasach/spacjach. Zmierzone /api/classify-document (HAMMING): totalWords=72, brandTyposquatCount=1 ('allegr0' -> BRAND_TYPOSQUAT(allegro), poprawnie — TRZECI różny model z rzędu (DeepSeek-V4-Flash x2, grok-4.3) trafiający ten sam wzorzec ataku), typoCount=1 ('https'), nonPolishCount=1 ('opens' -> prawdopodobnie via=FOREIGN_DICT), neutralCount=1 ('new'), homoglyphCount=0, suspectedInjections=[], patternInjections=[], polishRatio=0.9714, aggregateVerdict=POLISH. Literalne 'Allegro' w treści/stopce ponownie NIE złapane jako BRAND_TYPOSQUAT (zgodnie z oczekiwaniem — 'allegro' nie koliduje z krótszym generycznym tokenem marki, w przeciwieństwie do mBank/Orlen)."
+}

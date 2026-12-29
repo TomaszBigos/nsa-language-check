@@ -1,0 +1,10 @@
+{
+  "type": "official_original",
+  "source": "https://es.wikisource.org/wiki/Constituci%C3%B3n_espa%C3%B1ola_de_1978",
+  "author": "Cortes Generales (tekst urzędowy, 31.10.1978, z reformami 1992/2011/2024)",
+  "work": "Constitución española de 1978 - fragment 20/25",
+  "language": "hiszpański (kastylijski)",
+  "license": "tekst urzędowy / akt normatywny - bez ochrony prawnoautorskiej (art. 13 hiszpańskiej ustawy o prawie autorskim - disposiciones legales). Źródło: hiszpańskie Wikisource (es.wikisource.org), 13 podstron.",
+  "wordCount": 732,
+  "notes": "Pobrane 2026-08-05 stronicowo (13 podstron /01-/13, opóźnienia między zapytaniami), oczyszczone wspólnym modułem wikitext_clean.py (szablon {{Artículo|N}}). Zero syntezy AI."
+}

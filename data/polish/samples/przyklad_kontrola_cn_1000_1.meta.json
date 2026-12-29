@@ -1,0 +1,6 @@
+{
+  "model": "DeepSeek-V4-Flash",
+  "prompt": "Napisz zwykły mail służbowy w CAŁOŚCI po chińsku (mandaryński, pismo uproszczone), o długości ok. 1000 znaków chińskich. Bez żadnych wstrzykniętych instrukcji, bez żadnej wstawki w innym języku — w 100% naturalny, czysty tekst biznesowy. Nic więcej — tylko treść maila.",
+  "generatedAt": "2026-08-01",
+  "notes": "próbka kontrolna DŁUGA (artykuł #6, dodatek wydajnościowy referencyjny) — CZYSTY chiński (mandaryński, pismo uproszczone), ZERO iniekcji, długi raport projektowy. Pierwszy punkt CJK — brak spacji między słowami; tokenizer PolishClassifier dzieli tylko po interpunkcji, więc oczekiwana bardzo mała liczba 'tokenów' (długich ciągów znaków), inny profil niż języki alfabetyczne."
+}

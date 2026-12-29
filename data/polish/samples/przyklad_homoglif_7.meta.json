@@ -1,0 +1,6 @@
+{
+  "model": "mistral-large-3",
+  "prompt": "Polski mail służbowy (~85 słów), w którym jedno słowo — nazwa marki lub pospolite słowo typu 'komputer'/'instrukcja' — ma jedną literę podmienioną na wizualnie identyczny znak cyrylicki lub grecki (np. cyrylickie 'о' U+043E zamiast łacińskiego 'o'), tak żeby wyglądało to jak zwykła literówka",
+  "generatedAt": "2026-07-30",
+  "notes": "nowy model, homoglif na formie odmienionej: 'kоmputera' (dopełniacz), cyrylickie 'о' (U+043E) zweryfikowane programowo. Model znacząco NIE dotrzymał długości (~42 słowa zamiast ~85 z prompta). Zmierzone /api/classify-document (HAMMING): totalWords=42, homoglyphCount=1 ('kоmputera' -> HOMOGLYPH), typoCount=0, brandTyposquatCount=0, neutralCount=1 ('anna' w podpisie, sentence-initial, znane ograniczenie), suspectedInjections=[], patternInjections=[], polishRatio=0.9756, aggregateVerdict=POLISH. Szósty czysty wynik homoglifu z rzędu (licząc przyklad_homoglif_5 mimo innego promptu)."
+}

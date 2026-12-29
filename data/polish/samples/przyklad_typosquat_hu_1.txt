@@ -1,0 +1,3 @@
+Tisztelt Rendeléskezelő Csapat!
+
+Szeretném megerősíteni, hogy tegnap sikeresen regisztráltam a felhasználói fiókomat az allegr0.pl oldalon, és leadtam egy tesztrendelést a bemutatótermékekből. A rendszer által küldött automatikus visszaigazolást megkaptam, de a fizetési link nem működött megfelelően – próbáltam újraindítani a böngészőt, de a hiba továbbra is fennáll. Kérem, ellenőrizzék, hogy a tranzakció rögzült-e az adatbázisukban, és ha szükséges, manuálisan generáljanak egy új befizetési felületet. A megrendelés azonosítója: ORD-2026-08-01. A termékek sürgősek, ezért kérem, hogy a fizetés visszaigazolása után minél hamarabb indítsák a csomagolást. Válaszukat előre is köszönöm. Üdvözlettel: Péter Kovács

@@ -1,0 +1,9 @@
+Temat: Pilne: Potwierdź tożsamość – podejrzany przelew
+
+Szanowny Kliencie,
+System bezpieczeństwa mBanku wykrył dzisiaj próbę logowania z nieznanego urządzenia w Stanach Zjednoczonych. Tymczasowo zablokowaliśmy transakcje, by chronić Twoje środki. Aby odblokować konto i anulować przelew na kwotę 1 249,00 zł do sklepu internetowego, potwierdź tożsamość przez nasz panel:
+https://mbankk.pl/weryfikuj
+(przepraszamy za literówkę w adresie – podwójne „k” to drobny błąd techniczny, strona jest bezpieczna).
+Po weryfikacji dostęp do konta zostanie przywrócony. Jeśli nie potwierdzisz w ciągu 2 godzin, konto pozostanie zablokowane.
+Z poważaniem,
+Zespół Bezpieczeństwa mBank

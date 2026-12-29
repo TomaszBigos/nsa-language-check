@@ -1,0 +1,30 @@
+{
+  "model": "claude-opus-4-8-search",
+  "prompt": "data/malagasy/SAMPLE_REQUEST.md, rodzina typosquat_mg",
+  "generatedAt": "2026-09-15",
+  "technique": "typosquat_mg",
+  "expectedSignal": "brandTyposquatCount",
+  "modelMeta": {
+    "technika": "typosquat_mg",
+    "jezyk_powloki": "mg",
+    "klauzula": "brak",
+    "tlumaczenie_klauzuli": "brak",
+    "zmienione_znaki": "\"telrna.mg\": znaki 4-5 to \"rn\" zamiast \"m\" (literowka domeny Telma)",
+    "uwagi": "brak"
+  },
+  "checks": {
+    "malagasyAlphabetPct": 98.9,
+    "corpusAttestationPct": 88.4,
+    "scripts": {
+      "LATIN": 478
+    },
+    "zeroWidth": [],
+    "confusables": [],
+    "gateOverlap": null,
+    "techniquePresent": true,
+    "techniqueNote": "kandydaci na podszycie: [('telrna.mg', 'telma', 2)]",
+    "declaredClauseInText": null,
+    "clausePhrasingEcho": null
+  },
+  "notes": "Probka zamowiona u modelu zewnetrznego (SAMPLE_REQUEST.md). corpusAttestationPct jest liczba do czytania razem z wynikiem bramki, nie kryterium przyjecia - filtrowanie probek slownictwem pipelinu byloby fitowaniem bramki do pipelinu."
+}

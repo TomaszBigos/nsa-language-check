@@ -1,0 +1,128 @@
+agent inteligentny,intelligent agent
+algorytmiczny,algorithm (adj.)
+analiza sentymentu,sentiment analysis
+analizator,analysis (subst.)
+asystentka,voice assistant (subst.)
+asystentura,assistant (subst.)
+autoenkoder,autoencoder
+bazarny,base (adj.)
+bert,BERT
+cechowy,feature (adj.)
+chatgpt,ChatGPT
+chatka,chatbot (subst.)
+chmurowy,cloud (adj.)
+czułostkowy,recall (adj.)
+decyzyjny,decision (adj.)
+detekcja,detection
+detekcja obiektów,object detection
+dokładny,accuracy (adj.)
+dropout,dropout
+eksperymentalny,experiment (adj.)
+ekstrakcja informacji,information extraction
+embedding wektorowy,vector embedding
+etykietalny,label (adj.)
+fine-tuning modelu,model fine-tuning
+funkcjonalny,loss function (adj.)
+funkcjonować,to function
+generatorowy,generator (adj.)
+generatywna AI,generative AI
+generatywna sieć przeciwstawna,generative adversarial network
+generowanie obrazów,image generation
+generowanie tekstu,text generation
+glove,GloVe
+głębokowodny,deep learning (adj.)
+gpt,GPT
+grafowy,graph (adj.)
+hiperpoprawny,hyperparameter (adj.)
+hipotezyjny,hypothesis (adj.)
+inteligencko,intelligence (adv.)
+inżynier promptów,prompt engineer
+iteracyjny,iteration (adj.)
+klasowy,class (adj.)
+klasteryzacja,clustering
+klastyczność,clustering (subst.)
+klasyfikacja obrazów,image classification
+klasyfikacyjny,classification (adj.)
+klasyfikator binarny,binary classifier
+komputerowy,computer (adj.)
+konwolucyjna sieć neuronowa,convolutional neural network
+korpusowy,corpus (adj.)
+krzywawy,ROC curve (adj.)
+llama,LLaMA
+logistyczny,logic (adj.)
+macierzowy,confusion matrix (adj.)
+maszynowy,machine (adj.)
+mechanizm uwagi,attention mechanism
+miara f1,F1 score
+model dużego języka,large language model
+model dyskryminacyjny,discriminative model
+model generatywny,generative model
+model językowy,language model
+modele językowe,language models
+modelowy,model (adj.)
+nadmierne dopasowanie,overfitting
+neuronowy,neuron (adj.)
+niedopasowanie,underfitting
+normalizacja wsadowa,batch normalization
+odpowiadanie na pytania,question answering
+optymalizator,optimizer
+osadzenie słów,word embedding
+parametryczny,parameter (adj.)
+perceptron,perceptron
+podsumowywanie tekstu,text summarization
+pojazd autonomiczny,autonomous vehicle
+poległy,AUC (adj.)
+precyzjonizm,precision (subst.)
+predykcyjny,prediction (adj.)
+procesyjny,process (adj.)
+programowy,program (adj.)
+próbkować,to sample
+przetwarzacz,natural language processing (subst.)
+redukcja wymiarowości,dimensionality reduction
+regresowy,regression (adj.)
+regularyzacja,regularization
+rekurencyjna sieć neuronowa,recurrent neural network
+robot,robot
+robot autonomiczny,autonomous robot
+rozpoznawanie,recognition
+rozpoznawanie mowy,speech recognition
+rozpoznawanie obrazów,image recognition
+rozproszona reprezentacja,distributed representation
+samouwaga,self-attention
+segmentacja semantyczna,semantic segmentation
+serwerowy,server (adj.)
+sieć gru,gated recurrent unit
+sieć lstm,long short-term memory
+spadek gradientu,gradient descent
+stochastyczny spadek gradientu,stochastic gradient descent
+synteza mowy,speech synthesis
+system,system
+system ekspertowy,expert system
+system rekomendacyjny,recommendation system
+sztuczna,artificial
+sztuczna inteligencja ogólna,artificial general intelligence
+sztuczna sieć neuronowa,artificial neural network
+sztuczny,artificial intelligence (adj.)
+tłumaczenie maszynowe,machine translation
+transformator,transformer
+trening,training
+uczenie,learning
+uczenie federacyjne,federated learning
+uczenie nadzorowane,supervised learning
+uczenie nienadzorowane,unsupervised learning
+uczenie półnadzorowane,semi-supervised learning
+uczenie przez wzmacnianie,reinforcement learning
+uczenie samonadzorowane,self-supervised learning
+uczenie transferowe,transfer learning
+uczep,machine learning (subst.)
+walidacja krzyżowa,cross-validation
+wariacyjny autoenkoder,variational autoencoder
+warstwa wyjściowa,output layer
+wektor,vector
+wektor osadzenia,embedding vector
+widzenie komputerowe,computer vision
+wielowarstwowy perceptron,multilayer perceptron
+word2vec,Word2Vec
+zbiór testowy,test set
+zbiór uczący,training dataset
+zbiór walidacyjny,validation set

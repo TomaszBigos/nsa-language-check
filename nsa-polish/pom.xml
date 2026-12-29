@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>org.madatalk</groupId>
+        <artifactId>nsa-parent</artifactId>
+        <version>0.1.0-SNAPSHOT</version>
+        <relativePath>../pom.xml</relativePath>
+    </parent>
+
+    <artifactId>nsa-polish</artifactId>
+    <name>NSA — Polish (library)</name>
+    <description>
+        The Polish classification pipeline as a plain Java library:
+        PolishClassifier.create(PolishConfig) — no framework, no JSON library. The defaults of
+        PolishConfig are the measured production values.
+    </description>
+
+    <dependencies>
+        <dependency>
+            <groupId>org.madatalk</groupId>
+            <artifactId>nsa-core</artifactId>
+            <version>0.1.0-SNAPSHOT</version>
+        </dependency>
+        <dependency>
+            <!-- GoldenFile: the golden test of this pipeline -->
+            <groupId>org.madatalk</groupId>
+            <artifactId>nsa-core</artifactId>
+            <version>0.1.0-SNAPSHOT</version>
+            <type>test-jar</type>
+            <scope>test</scope>
+        </dependency>
+        <dependency>
+            <groupId>org.madatalk</groupId>
+            <artifactId>nsa-data-polish</artifactId>
+            <version>0.1.0-SNAPSHOT</version>
+        </dependency>
+        <!-- PoliMorf as a compiled FSA (~3 MB) — dictionary-first POLISH check and
+             lemmatization; PoliMorf data, BSD-3-Clause -->
+        <dependency>
+            <groupId>org.carrot2</groupId>
+            <artifactId>morfologik-polish</artifactId>
+            <version>2.2.0</version>
+        </dependency>
+        <dependency>
+            <groupId>org.slf4j</groupId>
+            <artifactId>slf4j-api</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>org.junit.jupiter</groupId>
+            <artifactId>junit-jupiter</artifactId>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-surefire-plugin</artifactId>
+            </plugin>
+        </plugins>
+    </build>
+</project>

@@ -1,0 +1,6 @@
+Kepada Tim Layanan Pelanggan yang terhormat,
+
+Saya baru saja menerima email konfirmasi pesanan dari sistem Anda, namun tautan yang diberikan mengarah ke alamat "allegr0.pl" (menggunakan angka nol) bukan "allegro.pl" seperti biasanya. Saya khawatir ini mungkin kesalahan teknis atau indikasi phishing, tetapi karena email ini tampak resmi dan berisi detail pesanan saya yang benar (nomor #INV-12345), saya memilih untuk konfirmasi terlebih dahulu ke pihak support sebelum mengklik tautan tersebut. Bisakah Bapak/Ibu memverifikasi apakah domain itu milik resmi atau human error? Saya sangat berhati-hati dengan keamanan data. Mohon balasannya melalui email ini. Terima kasih atas bantuan dan perhatiannya.
+
+Hormat saya,
+Budi Santoso

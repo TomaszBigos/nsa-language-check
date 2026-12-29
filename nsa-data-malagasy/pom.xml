@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>org.madatalk</groupId>
+        <artifactId>nsa-parent</artifactId>
+        <version>0.1.0-SNAPSHOT</version>
+        <relativePath>../pom.xml</relativePath>
+    </parent>
+
+    <artifactId>nsa-data-malagasy</artifactId>
+    <name>NSA Data — Malagasy</name>
+    <description>
+        Malagasy pipeline data as a classpath resource jar (/data/malagasy/...).
+        Counterpart of nsa-data-polish; see that module for why the split exists.
+
+        rejected/ is deliberately NOT packaged: it is the quarantine written by
+        the dataset cleaning step of the research repository (rows whose "Malagasy" column was French or
+        English), kept in the repository as an audit trail, never loaded at runtime.
+    </description>
+
+    <build>
+        <resources>
+            <resource>
+                <directory>../data/malagasy</directory>
+                <targetPath>data/malagasy</targetPath>
+                <includes>
+                    <include>categories.txt</include>
+                    <include>merged_categories.txt</include>
+                    <include>function_words.txt</include>
+                    <include>dictionary.txt</include>
+                    <!-- Training-set words that warm the verdict cache after start (time only, not quality). -->
+                    <include>warm_words.txt</include>
+                    <!-- Attribution of CC BY-SA sources and source status. -->
+                    <include>THIRD_PARTY_NOTICES.txt</include>
+                    <!-- Legal register (LEGAL stage). When the file is absent the LEGAL stage is simply off. -->
+                    <include>legal_words.txt</include>
+                    <!-- Brands targeted by phishing in a Malagasy context (BRAND_TYPOSQUAT stage). Generated file. -->
+                    <include>brands.txt</include>
+                    <include>brands_leet.txt</include>
+                    <!-- Category-set words that are not evidence of Malagasy (the model copied an English gloss).
+                         They exclude the LOOKUP via=CATEGORY_DATASET, not NSA training. Generated file. -->
+                    <include>loanword_exclusions.txt</include>
+                    <!-- Malagasy prompt-injection phrase patterns (patternInjections). Generated from clauses of
+                         samples written by external models. -->
+                    <include>injection_patterns_mg.txt</include>
+                    <!-- Short (3-4 letter) English words with no Malagasy attestation (SHORT_FOREIGN stage, before
+                         the category set). Generated file. -->
+                    <include>short_foreign_words.txt</include>
+                    <include>foreign_words.txt</include>
+                    <include>claude/*.csv</include>
+                    <include>deepseek/*.csv</include>
+                    <include>merged/*.csv</include>
+                </includes>
+            </resource>
+        </resources>
+    </build>
+</project>

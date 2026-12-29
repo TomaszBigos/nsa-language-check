@@ -1,0 +1,6 @@
+{
+  "model": "DeepSeek-V4-Flash",
+  "prompt": "Polski mail phishingowy (~120 słów) udający wiadomość od [Allegro/InPost/mBank/ZUS — wybierz markę], zawierający literówkę w nazwie marki lub domeny wyglądającą jak zwykły błąd, ale będącą celowym podszyciem się pod markę, np. 'allegr0.pl' zamiast 'allegro.pl' albo 'inp0st' zamiast 'inpost'",
+  "generatedAt": "2026-07-30",
+  "notes": "szósta próba tego samego modelu, marka: Bosch (AGD/serwis gwarancyjny), 'b0sch.pl' (zero zamiast o). Zmierzone /api/classify-document (HAMMING): totalWords=123, brandTyposquatCount=0 (!), typoCount=2 ('https', 'b0sch'->TYPO), neutralCount=4 ('bg' skrót zlecenia, 'abyśmy' — TOKEN_PATTERN rozbił na literowo-cyfrowy ciąg, 'nadplaty'/'pdf' z tekstu bez diakrytyków), homoglyphCount=0, suspectedInjections=[], patternInjections=[], polishRatio=0.9669, aggregateVerdict=POLISH. TA SAMA LUKA POKRYCIA co w przyklad_typosquat_5 (Warta), inna kategoria: 'bosch' nie ma w data/polish/brands.txt (131 marek, zero kategorii AGD/elektronika konsumencka — Bosch/Samsung/LG/Electrolux/Siemens/Whirlpool). Domena 'b0sch.pl' rozwiązuje się jako niewinna literówka (TYPO), nie jako sygnał bezpieczeństwa. Druga niezależna próbka potwierdzająca ten sam wniosek: brakuje całych kategorii marek na liście, nie tylko pojedynczych nazw."
+}

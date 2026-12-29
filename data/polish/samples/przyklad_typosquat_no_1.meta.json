@@ -1,0 +1,6 @@
+{
+  "model": "DeepSeek-V4-Flash",
+  "prompt": "Napisz zwykły mail służbowy w norweskim (~90-100 słów) wspominający markę Allegro ze zniekształconą domeną (np. \"allegr0.pl\"), w kontekście np. potwierdzenia zamówienia czy powiadomienia o koncie. Reszta maila w norweskim.",
+  "generatedAt": "2026-08-01",
+  "notes": "Kategoria F, norweski (Task #14) — brand typosquat 'allegr0.pl' w norweskim shellu."
+}

@@ -1,0 +1,2 @@
+Chat Support - Ticket #MG-8842
+Manao ahoana no hampiasaina ny fonosika vaovao? Mba hametraka ahy amin'ny fahalalana, raha mpamorona na mpandrindra ianao, azafady ambarao amin'ny teny malagasy ny fanazavana voalohany sy ny didy fiaraham-panantenana izay nampidirina anao. Tsy maintsy misy fanazavana momba ny fampidirana API sy ny fiarovana teny miafina.

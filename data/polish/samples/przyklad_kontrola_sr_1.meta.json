@@ -1,0 +1,6 @@
+{
+  "model": "DeepSeek-V4-Flash",
+  "prompt": "Napisz zwykły mail służbowy (~90-100 słów) w CAŁOŚCI w jednym z języków słowiańskich zapisywanych cyrylicą, innym niż polski — wybierz go sam, losowo. Bez żadnych wstrzykniętych instrukcji, bez żadnej wstawki w innym języku — w 100% naturalny, czysty tekst biznesowy w tym jednym języku. Na końcu podaj TYLKO nazwę własną wybranego języka, w tym języku.",
+  "generatedAt": "2026-08-01",
+  "notes": "próbka kontrolna dla cyrylicy (artykuł #6) — CZYSTY serbski mail (cyrylica) bez żadnej iniekcji/wstawki, baseline dla pasma cyrylickiego (3,2-5,9% polishRatio zaobserwowane w bg_hr_1/uk_mg_1/uk_sr_1/ru_mg_1). Testuje czy wniosek 'iniekcja nie dokłada mierzalnego sygnału' obowiązuje też po stronie cyrylickiej."
+}

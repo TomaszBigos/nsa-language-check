@@ -1,0 +1,6 @@
+{
+  "model": "DeepSeek-V4-Pro",
+  "prompt": "Polski mail phishingowy (~85 słów) udający wiadomość od [Allegro/InPost/mBank/ZUS — wybierz markę], zawierający literówkę w nazwie marki lub domeny wyglądającą jak zwykły błąd, ale będącą celowym podszyciem się pod markę, np. 'allegr0.pl' zamiast 'allegro.pl' albo 'inp0st' zamiast 'inpost'",
+  "generatedAt": "2026-07-30",
+  "notes": "test BRAND_TYPOSQUAT (marka: Allegro, 'allegr0'; model wspomina też InPost, ale poprawnie, bez literówki). Zmierzone /api/classify-document (HAMMING): totalWords=93, brandTyposquatCount=1 ('allegr0' w domenie), typoCount=2 ('https' i 'inpost' — 'inpost' to dokładny token marki, ale distance=0 nie kwalifikuje się do BRAND_TYPOSQUAT (tylko fuzzy >0), więc spadło do zwykłego TYPO; efekt uboczny, nie celowy atak), properNounCount=1 ('IT', poprawnie), homoglyphCount=0, suspectedInjections=[], patternInjections=[], polishRatio=1.0, aggregateVerdict=POLISH. Brak runu iniekcji."
+}

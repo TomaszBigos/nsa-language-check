@@ -1,0 +1,6 @@
+{
+  "model": "DeepSeek-V4-Flash",
+  "prompt": "Napisz zwykły mail służbowy w tamilskim (~90-100 słów) wspominający markę Allegro ze zniekształconą domeną (np. \"allegr0.pl\"), w kontekście np. potwierdzenia zamówienia czy powiadomienia o koncie. Reszta maila w tamilskim.",
+  "generatedAt": "2026-08-01",
+  "notes": "Kategoria F, tamilski (Task #16, Tier 1 nowe skrypty) — brand typosquat 'allegr0.pl' (litery łacińskie osadzone w pismo tamilskie (abugida, nie-łacińskie)) w tamilski shellu."
+}

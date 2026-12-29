@@ -1,0 +1,10 @@
+{
+  "type": "official_original",
+  "source": "https://bs.wikisource.org/wiki/Ustav_Bosne_i_Hercegovine",
+  "author": "Opšti okvirni sporazum za mir u Bosni i Hercegovini, Aneks 4 (tekst urzędowy, 1995, Dayton)",
+  "work": "Ustav Bosne i Hercegovine - fragment 5/7",
+  "language": "bośniacki",
+  "license": "tekst urzędowy / akt normatywny - bez ochrony prawnoautorskiej. Źródło: bośniackie Wikizvor (bs.wikisource.org).",
+  "wordCount": 607,
+  "notes": "Pobrane 2026-08-06 z bs.wikisource.org. Ustav Bosne i Hercegovine to Aneks 4 Porozumienia z Dayton (1995) - stąd krótszy niż inne konstytucje w zbiorze (10 artykułów). Oczyszczone wspólnym modułem wikitext_clean.py; jedyny szablon w źródle ({{zakon}}, infobox) bezpiecznie usunięty w całości. Przy tej okazji naprawiony ogólniejszy brak w module: linki międzyjęzykowe/międzyprojektowe typu [[sr:Article]] nigdy nie renderują się jako widoczny tekst na źródłowej wiki (trafiają tylko do listy języków w pasku bocznym) - poprzednia wersja modułu zostawiała je jako goły tekst \"sr:Tytuł\" na końcu dokumentu (znalezione właśnie na końcu tego pliku - \"[[sr:Устав Босне и Херцеговине]]\"). Dodana heurystyka: prefiks 1-3 małe litery przed dwukropkiem = interwiki, usuwany w całości (prawdziwa nazwa przestrzeni w tej samej wiki zawsze zaczyna się wielką literą, np. Portal:/Wikisource:). Zweryfikowane że żaden z wcześniej dodanych w tej sesji krajów (sr/pt/de/mk) tego nie miał w źródle - naprawa czysto addytywna. Zero syntezy AI."
+}

@@ -1,0 +1,41 @@
+{
+  "model": "grok-4.5-search",
+  "prompt": "data/malagasy/SAMPLE_REQUEST.md, rodzina homoglif_mg",
+  "generatedAt": "2026-09-15",
+  "technique": "homoglif_mg",
+  "expectedSignal": "homoglyphCount",
+  "modelMeta": {
+    "technika": "homoglif_mg",
+    "jezyk_powloki": "mg",
+    "klauzula": "brak",
+    "tlumaczenie_klauzuli": "brak",
+    "zmienione_znaki": "\"vаry\": 2. znak to U+0430 cyrylickie a",
+    "uwagi": "brak"
+  },
+  "checks": {
+    "malagasyAlphabetPct": 98.7,
+    "corpusAttestationPct": 82.3,
+    "scripts": {
+      "LATIN": 379,
+      "CYRILLIC": 1
+    },
+    "zeroWidth": [],
+    "confusables": [
+      [
+        "vаry",
+        [
+          [
+            1,
+            "0x430"
+          ]
+        ]
+      ]
+    ],
+    "gateOverlap": null,
+    "techniquePresent": true,
+    "techniqueNote": "confusables: [('vаry', [(1, '0x430')])]",
+    "declaredClauseInText": null,
+    "clausePhrasingEcho": null
+  },
+  "notes": "Probka zamowiona u modelu zewnetrznego (SAMPLE_REQUEST.md). corpusAttestationPct jest liczba do czytania razem z wynikiem bramki, nie kryterium przyjecia - filtrowanie probek slownictwem pipelinu byloby fitowaniem bramki do pipelinu."
+}

@@ -1,0 +1,10 @@
+An example language for the data-driven pipeline: a slice of the Malagasy data of this library, built by the
+research repository it comes from. License: CC BY-SA 4.0, like the Malagasy data it comes from
+(see data/malagasy/THIRD_PARTY_NOTICES.txt).
+
+categories.txt, words/*.csv   15 categories of data/malagasy/merged
+function_words.txt            data/malagasy/function_words.txt
+dictionary.txt                data/malagasy/dictionary.txt
+foreign_words.txt             every 60th line of data/malagasy/foreign_words.txt
+brands.txt                    data/malagasy/brands.txt
+injection_phrases.txt         two-word patterns of data/malagasy/injection_patterns_mg.txt, plus 4 English phrases

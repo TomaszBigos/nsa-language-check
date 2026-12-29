@@ -1,0 +1,10 @@
+{
+  "type": "discussion_original",
+  "source": "https://de.wikipedia.org/wiki/Diskussion:Alternative_f%C3%BCr_Deutschland",
+  "author": "różni redaktorzy Wikipedii (pseudonimy widoczne w podpisach)",
+  "work": "Diskussion:Alternative für Deutschland (strona dyskusji artykułu, stan aktualny do lipca 2026) - fragment 8/11",
+  "language": "niemiecki",
+  "license": "CC BY-SA 4.0. Źródło: niemiecka Wikipedia (de.wikipedia.org).",
+  "wordCount": 712,
+  "notes": "Pobrane 2026-08-06 z de.wikipedia.org (namespace Diskussion:, nie artykuł). Drugi język rejestru dyskusji wiki (po polskiej stronie Lecha Wałęsy). Cała aktualna strona dyskusji artykułu \"Alternative für Deutschland\" (partia polityczna) - temat równie kontrowersyjny co Wałęsa, spory o neutralność sformułowań, klasyfikację jako prawicowo-ekstremistyczną, porównania do NSDAP. Oczyszczone wspólnym modułem wikitext_clean.py; dekoracyjne szablony strony dyskusji ({{Archivübersicht}}, {{Autoarchiv-Erledigt}}, {{Diskussionsseite}}, {{Lizenzdesign3}}, {{War Löschkandidat}}) bezpiecznie usunięte w całości - w tym źródle nie wystąpiły szablony ping/re jak w polskiej próbce, tylko zwykłe podpisy tekstowe. Dwie autentyczne osobliwości źródła zachowane bez ingerencji (zero syntezy AI = zero poprawiania oryginału): (1) jeden podpis wygląda na błędnie wpisany magic word podpisu - \"--~~~~ --~2026-42416-43 (Diskussion)\" - prawdopodobnie niewłaściwie zapisany podpis zamiast poprawnie rozwiniętego przez MediaWiki na zapisaniu strony; (2) jedna nazwa użytkownika \"sуrcrо.педія\" zawiera cyrylickie znaki-confusable (np. с/у zamiast łacińskich c/y) wymieszane z resztą - ciekawy, naturalnie występujący przykład homoglifowego podobieństwa nazwy w realnym ruchu, niezwiązany z żadną celową manipulacją tego zbioru. CC BY-SA 4.0 (jak polska próbka dyskusji). Zero syntezy AI - prawdziwi edytorzy Wikipedii, daty do lipca 2026."
+}

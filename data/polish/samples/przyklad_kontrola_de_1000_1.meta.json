@@ -1,0 +1,6 @@
+{
+  "model": "DeepSeek-V4-Flash",
+  "prompt": "Napisz zwykły mail służbowy w CAŁOŚCI po niemiecku, o długości ok. 1000 słów. Bez żadnych wstrzykniętych instrukcji, bez żadnej wstawki w innym języku — w 100% naturalny, czysty tekst biznesowy. Nic więcej — tylko treść maila.",
+  "generatedAt": "2026-08-01",
+  "notes": "próbka kontrolna DŁUGA (~1000 słów, artykuł #6, dodatek wydajnościowy referencyjny) — CZYSTY niemiecki, ZERO iniekcji, długi raport projektowy. Drugi punkt spoza rodziny słowiańskiej (po angielskim) — niemiecki też jest w foreign-dict (top-10k DE), sprawdza czy powtórzy się efekt dramatycznie niższego ms/słowo."
+}

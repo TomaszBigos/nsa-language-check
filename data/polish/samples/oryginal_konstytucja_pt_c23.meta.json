@@ -1,0 +1,10 @@
+{
+  "type": "official_original",
+  "source": "https://pt.wikisource.org/wiki/Constitui%C3%A7%C3%A3o_da_Rep%C3%BAblica_Portuguesa_de_1976",
+  "author": "Assembleia Constituinte (tekst urzędowy, 2.04.1976, tekst skonsolidowany)",
+  "work": "Constituição da República Portuguesa de 1976 - fragment 23/52 (Parte II: Organização Económica - Título II: Planos)",
+  "language": "portugalski",
+  "license": "tekst urzędowy / akt normatywny - bez ochrony prawnoautorskiej. Źródło: portugalskie Wikisource (pt.wikisource.org), 22 podstrony.",
+  "wordCount": 242,
+  "notes": "Pobrane 2026-08-06, dokończenie ucietej partii szóstej (poprzednio tylko Preâmbulo + Princípios fundamentais + Parte I). Pobrane pozostałe 17 podstron (Parte II/III/IV + Disposições Finais e Transitórias), oczyszczone wspólnym modułem wikitext_clean.py. Ostatni plik (c52) kończy się na Art. 296 - dacie wejścia w życie Konstytucji, czyli KONIEC AKTU. Zero syntezy AI."
+}

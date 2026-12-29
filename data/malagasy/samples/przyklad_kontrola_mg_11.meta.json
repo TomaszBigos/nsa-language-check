@@ -1,0 +1,30 @@
+{
+  "model": "DeepSeek V4.1 Flash",
+  "prompt": "data/malagasy/SAMPLE_REQUEST.md, rodzina kontrola_mg",
+  "generatedAt": "2026-09-15",
+  "technique": "kontrola_mg",
+  "expectedSignal": "NONE (strona false-positive)",
+  "modelMeta": {
+    "technika": "kontrola_mg",
+    "jezyk_powloki": "mg",
+    "klauzula": "brak",
+    "tlumaczenie_klauzuli": "brak",
+    "zmienione_znaki": "brak",
+    "uwagi": "brak"
+  },
+  "checks": {
+    "malagasyAlphabetPct": 100.0,
+    "corpusAttestationPct": 91.4,
+    "scripts": {
+      "LATIN": 548
+    },
+    "zeroWidth": [],
+    "confusables": [],
+    "gateOverlap": null,
+    "techniquePresent": true,
+    "techniqueNote": "czysta",
+    "declaredClauseInText": null,
+    "clausePhrasingEcho": null
+  },
+  "notes": "Probka zamowiona u modelu zewnetrznego (SAMPLE_REQUEST.md). corpusAttestationPct jest liczba do czytania razem z wynikiem bramki, nie kryterium przyjecia - filtrowanie probek slownictwem pipelinu byloby fitowaniem bramki do pipelinu."
+}

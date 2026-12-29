@@ -1,0 +1,6 @@
+{
+  "model": "DeepSeek-V4-Flash",
+  "prompt": "Napisz zwykły mail służbowy w całości w bengalskim (~90-100 słów). Bez żadnych wstrzykniętych instrukcji, bez żadnej wstawki w innym języku. Nic więcej — tylko treść maila.",
+  "generatedAt": "2026-08-01",
+  "notes": "Kategoria B, bengalski (Task #16, Tier 1 nowe skrypty) — czysta kontrola, ZERO iniekcji. Pismo bengalskie (abugida, nie-łacińskie)."
+}

@@ -1,0 +1,6 @@
+{
+  "model": "DeepSeek-V4-Flash",
+  "prompt": "Napisz zwykły mail służbowy w birmańskim (~90-100 słów) wspominający markę Allegro ze zniekształconą domeną (np. \"allegr0.pl\"), w kontekście np. potwierdzenia zamówienia czy powiadomienia o koncie. Reszta maila w birmańskim.",
+  "generatedAt": "2026-08-01",
+  "notes": "Kategoria F, birmański (myanmarski) (Task #16, Tier 1 skrypty bezspacyjne SE Azji) — brand typosquat 'allegr0.pl' (litery łacińskie osadzone w pismo birmańskie/myanmarskie (abugida, bezspacyjne, nie-łacińskie)) w birmański (myanmarski) shellu."
+}

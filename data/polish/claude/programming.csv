@@ -1,0 +1,128 @@
+abstrakcja danych,data abstraction
+adres IPv6,IPv6 address
+algorytm sortowania,sorting algorithm
+api REST,REST API
+aplikacja webowa,web application
+architektura oprogramowania,software architecture
+argument pozycyjny,positional argument
+asercja,assertion
+async-await,async-await
+atrybut klasy,class attribute
+autoryzacja JWT,JWT authorisation
+bazaltołom,database (subst.)
+bibliotekarsko,library (adv.)
+bit,bit
+blok kodu,code block
+blok try-catch,try-catch block
+błąd krytyczny,fatal error
+błąd logiczny,logic error
+błąd składni,syntax error
+błąd wykonania,runtime error
+budowniczy,builder
+buforować,to buffer
+chmurnik,cloud (subst.)
+ciało żądania,request body
+ciasteczko,cookie
+ciąg znaków,string
+cykl życia oprogramowania,software lifecycle
+czytelność kodu,code readability
+debuszować,to debugging
+deklaracja,declaration
+dekompilacja,decompilation
+dekorator,decorator
+destruktor,destructor
+domknięcie,closure
+drzewodruk,tree (subst.)
+dziedzińcowy,inheritance (adj.)
+edytor kodu,code editor
+efekt uboczny,side effect
+egzekucja,execution
+eksponowany,export (adj.)
+enkapsulacja,encapsulation
+fabryka,factory
+fasadowo,facade (adv.)
+framuga,framework (subst.)
+funkcja anonimowa,anonymous function
+funkcja lambda,lambda function
+funkcyjny,function (adj.)
+generyk,generic
+głowica odczytu,read head
+graf,graph
+grafika komputerowa,computer graphics
+hermetyzacja,encapsulation
+http,HTTP
+https,HTTPS
+implikacyjny,implementation (adj.)
+indenowy,index (adj.)
+inicjalizacja,initialization
+instancja,instance
+instrukcja,statement
+instrukcja warunkowa,conditional statement
+interferon,interface (subst.)
+interpreter,interpreter
+iteracja,iteration
+jądrowość,kernel (subst.)
+języczka,programming language (subst.)
+katalogograf,catalog (subst.)
+klasterowy,class (adj.)
+klientka,client (subst.)
+klucz główny,primary key
+klucz obcy,foreign key
+kolejowy,queue (adj.)
+kompilacyjny,compilation (adj.)
+kompilatorski,compiler (adj.)
+komponenta,component (subst.)
+konfigurowalny,configuration (adj.)
+konkatenacja,concatenation
+konsolować,to console
+konstruktor,constructor
+kontentować,to container
+kontrola wersji,version control
+kontynuacja,continue
+krawędź,edge
+kursor,cursor
+liczba całkowita,integer
+liczba zmiennoprzecinkowa,floating-point number
+lista,list
+literał,literal
+logika,logic
+makron,macro (subst.)
+metodycznie,method (adv.)
+migracja danych,data migration
+modułowość,module (subst.)
+monitor,monitor
+mutacyjny,mutation (adj.)
+nagłówniak,header (subst.)
+nazwa zmiennej,variable name
+niemutowalność,immutability
+normalizacja,normalization
+notacja big-o,Big O notation
+obiektywny,object (adj.)
+obietnica,promise
+obserwatorski,observer (adj.)
+obsługacz,error handling (subst.)
+odpowiedź,response
+odwołanie,reference
+optymalizacja,optimization
+orm,ORM
+pakiet,package
+pamiętnikarski,cache (adj.)
+parametr,parameter
+pętla,loop
+pętla for,for loop
+pętla while,while loop
+plikowy,file (adj.)
+podprogram,subroutine
+pokrycie kodu,code coverage
+polimorfizm,polymorphism
+pomijanie wyjątku,exception swallowing
+porterowy,port (adj.)
+potok,pipeline
+proces,process
+programowanie asynchroniczne,asynchronous programming
+programowo,program (adv.)
+przeładowanie operatora,operator overloading
+refaktoryzacja kodu,code refactoring
+wskaźnik nullowy,null pointer
+wyciek pamięci,memory leak
+wzorzec adapter,adapter pattern

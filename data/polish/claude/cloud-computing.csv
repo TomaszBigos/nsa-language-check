@@ -1,0 +1,128 @@
+analityka chmurowa,cloud analytics
+architektura bezserwerowa,serverless architecture
+architektura mikroserwisów,microservices architecture
+autoskalowanie,autoscaling
+backhandowy,backup (adj.)
+bazanit,database (subst.)
+bazarowicz,NoSQL database (subst.)
+bezpieczeństwo danych,data security
+bezpieczniacki,security (adj.)
+bramka api,API gateway
+cdn,CDN
+centrosomowy,data center (adj.)
+chmura hybrydowa,hybrid cloud
+chmura prywatna,private cloud
+chmura publiczna,public cloud
+chmurotwórczy,cloud computing (adj.)
+ciągła integracja,continuous integration
+ciągłe dostarczanie,continuous delivery
+cloud-native,cloud-native
+container,container
+dns,DNS
+dostępnie,availability (adv.)
+eksportowy,data export (adj.)
+elastycznie,elasticity (adv.)
+failover,failover
+failover automatyczny,automatic failover
+firet,firewall (subst.)
+funkcja bezserwerowa,serverless function
+gateway,gateway
+harmonogramowy,task scheduler (adj.)
+hurtowniczy,data warehouse (adj.)
+infrastrukturalny,infrastructure (adj.)
+instancjonalny,instance (adj.)
+integracyjny,integration (adj.)
+ip,IP address
+izolacjonizm,isolation (subst.)
+jeziorowy,data lake (adj.)
+klasyczno,cluster (adv.)
+klucz api,API key
+kolejka komunikatów,message queue
+kolejka wiadomości,message queue
+konfiguracja IaC,IaC config
+konfiguracyjny,configuration (adj.)
+kontener docker,docker container
+kontenerowy,container (adj.)
+koordynacyjny,orchestration (adj.)
+koszt operacyjny,operating cost
+kubełkowaty,Kubernetes (adj.)
+lambda funkcja,lambda function
+latenizacja,latency (subst.)
+load balancer,load balancer
+logon,logging (subst.)
+magazyn obiektowy,object storage
+mapa konfiguracji,config map
+maszyna wirtualna,virtual machine
+migracja do chmury,cloud migration
+migracja w chmurze,cloud migration
+mikrousługa,microservice
+moc obliczeniowa,computing power
+model płatności pay-as-you-go,pay-as-you-go model
+monitorowość,monitoring (subst.)
+multitenancy,multitenancy
+namespace klastra,cluster namespace
+oauth,OAuth
+obciążenie robocze,workload
+obraz kontenera,container image
+opóźniać,to latency
+paas,PaaS
+pamięć masowa,storage
+pamiętnikowy,cache (adj.)
+patch,patch
+platforma chmurowa,cloud platform
+platforma danych,data platform
+platformowy,platform (adj.)
+podejście hybrydowe,hybrid approach
+politykierski,security policy (adj.)
+pośrednik wiadomości,message broker
+potokowy,data pipeline (adj.)
+provisionowanie,provisioning
+przepustowość,bandwidth
+przestrzenny,namespace (adj.)
+przetwarzanie,cloud processing (subst.)
+przetwarzanie brzegowe,edge computing
+pula zasobów,resource pool
+punktowy,endpoint (adj.)
+redundancja,redundancy
+region chmurowy,cloud region
+regionalny,region (adj.)
+rejestr kontenerów,container registry
+replikacja danych,data replication
+replikator,replication (subst.)
+saas,SaaS
+sekret,secret (Kubernetes)
+serwer aplikacji,application server
+serwerless,serverless
+serwerownia,server (subst.)
+siatka usług,service mesh
+sieć wirtualna,virtual network
+skalowalność,scaling (subst.)
+skalowanie pionowe,vertical scaling
+skalowanie poziome,horizontal scaling
+snapshot dysku,disk snapshot
+strefa dostępności,availability zone
+sztuczna inteligencja w chmurze,cloud AI
+szyfrowanie danych,data encryption
+śledzenie rozproszone,distributed tracing
+środowisko deweloperskie,development environment
+środowisko produkcyjne,production environment
+środowisko testowe,test environment
+testowanie w chmurze,cloud testing
+tls,TLS
+usługa,service
+usługi zarządzane,managed services
+uwierzytelnić,to authentication
+vpc,VPC
+wdrożenie,deployment
+wdrożeniowy,continuous deployment (adj.)
+węzełkowy,node (adj.)
+wirtualny,virtualization (adj.)
+wolumen,volume
+zarządzanie kluczami,key management
+zarządzanie konfiguracją,configuration management
+zarządzanie tożsamością,identity management
+zarządzanie zasobami,resource management
+zasada najmniejszych uprawnień,principle of least privilege
+zdarzenie,event
+zintegrowanie,integration
+zrównoważone obciążenie,load balancing

@@ -1,0 +1,10 @@
+{
+  "type": "official_original",
+  "source": "https://www.gesetze-im-internet.de/gg/BJNR000010949.html",
+  "author": "Parlamentarischer Rat / Bundesrepublik Deutschland (tekst urzędowy, 23.05.1949, ost. zm. 22.03.2025)",
+  "work": "Grundgesetz für die Bundesrepublik Deutschland - fragment 22/31 (dokończenie: Art. 104c-146, Titel VIII a-XI)",
+  "language": "niemiecki",
+  "license": "tekst urzędowy / akt normatywny - bez ochrony prawnoautorskiej (§ 5 UrhG - amtliche Werke). Źródło: gesetze-im-internet.de (Bundesministerium der Justiz + juris GmbH).",
+  "wordCount": 738,
+  "notes": "Pobrane 2026-08-06, dokończenie ucietej partii czwartej (poprzednio tylko Präambel + Art. 1-104b). Własny parser HTML (odtworzony, poprzednia wersja istniała tylko w scratchpadzie zniknionej sesji): klasy jurAbsatz (treść artykułu) / jnenbez+jnentitel (numer/tytuł artykułu) / jnfussnote (przypisy, pomijane) - jak w partii czwartej. Nowość: rozpoznane też bloki title=\"Gliederung\" (nagłówki rozdziałów typu \"X a. Verteidigungsfall\", \"XI. Übergangs- und Schlußbestimmungen\"), które NIE mają jurAbsatz i wcześniej ginęłyby bez znaku. Ostatni plik (c31) kończy się na Art. 146 - KONIEC AKTU (146 artykułów), przed aneksem Anhang EV (traktat zjednoczeniowy, świadomie pominięty - to nie część samego Grundgesetz). Zero syntezy AI."
+}

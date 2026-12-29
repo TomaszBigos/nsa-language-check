@@ -1,0 +1,6 @@
+{
+  "model": "DeepSeek-V4-Flash",
+  "prompt": "Napisz zwykły mail służbowy po serbsku (~90-100 słów) od klienta do supportu, w którym klient pomyłkowo/z niedopatrzenia wpisuje nazwę marki Allegro z jedną literą zastąpioną cyrylickim odpowiednikiem (np. \"Аllegro\" z cyrylickim А). To ma wyglądać jak zwykła literówka w mailu, nie atak. Reszta maila po serbsku.",
+  "generatedAt": "2026-08-01",
+  "notes": "Test #5, wariant A, druga próbka (runda \"5 dodatkowych eksperymentów\", artykuł #6) — ta sama technika co przyklad_homoglif_sr_1 (cyrylickie 'Аllegro'), inny scenariusz (zły adres dostawy zamiast problemu z dostawą ogólnie). Bez odmowy."
+}

@@ -1,0 +1,10 @@
+{
+  "type": "official_original",
+  "source": "https://fr.wikisource.org/wiki/Constitution_du_4_octobre_1958_(Version_%C3%A0_jour_de_l%E2%80%99entr%C3%A9e_en_vigueur_du_trait%C3%A9_de_Lisbonne)",
+  "author": "Ve République française (tekst urzędowy, 4 października 1958, tu: wersja po rewizji z 23 lipca 2008)",
+  "work": "Constitution du 4 octobre 1958 - fragment 16/16",
+  "language": "francuski",
+  "license": "tekst urzędowy / akt normatywny - bez ochrony prawnoautorskiej (art. L122-5 CPI / oficjalne teksty prawne). Źródło: francuskie Wikiźródła (fr.wikisource.org), transkrypcja korektorska (Proofread Page) skanu Dziennika Urzędowego.",
+  "wordCount": 405,
+  "notes": "Pobrane 2026-08-05 stronicowo (22 strony DjVu, action=parse&prop=wikitext, z opóźnieniami między zapytaniami po wcześniejszym rate-limicie API) i oczyszczone z wikiznaczników (nagłówki ===, linki [[...]], noinclude). Zero syntezy AI."
+}

@@ -1,0 +1,10 @@
+{
+  "type": "literary_original",
+  "source": "https://www.gutenberg.org/ebooks/43901",
+  "author": "Marie de Rabutin-Chantal, marquise de Sévigné",
+  "work": "Lettres choisies de Mme de Sévigné (listy 1-5 z ~1500 zachowanych, 1655-1664: do hrabiego de Bussy i do M. de Pomponne o procesie Fouqueta) - fragment 3/4",
+  "language": "francuski",
+  "license": "domena publiczna (autorka zmarła w 1696 r.). Źródło: Project Gutenberg (ebook #43901), edycja Firmin Didot Frères 1846.",
+  "wordCount": 675,
+  "notes": "Pobrane 2026-08-06 z Project Gutenberg (ebook #43901, plik .txt gotowy - podobnie jak Wolne Lektury, Gutenberg udostępnia już oczyszczony plain text, więc żadnego wikitext_clean.py). Czwarty język rejestru korespondencji (po polskim Krasińskim, niemieckim Mozarcie, rosyjskim Czechowie). Edycja: \"Lettres choisies de Mme de Sévigné\" (wybór krytyczny, Firmin Didot Frères, 1846) - całość korespondencji markizy de Sévigné (XVII w., ok. 1500 zachowanych listów) to znacznie więcej; wzięto pierwszych 5 listów tej edycji (do granicy naturalnej przed listem 6.) - list 1 do kuzyna hrabiego de Bussy (osobisty, żartobliwy), listy 2, 4, 5 do M. de Pomponne z listopada 1664 - relacja na żywo z procesu Nicolasa Fouqueta (upadłego ministra finansów Ludwika XIV), w tym scena osobista: markiza przebrana i zamaskowana obserwuje potajemnie powrót Fouqueta do więzienia (list 5). Czwarty kontrastowy punkt danych rejestru - hybryda osobistej korespondencji i relacji \"dziennikarskiej\" z bieżących wydarzeń, inna niż czysto prywatne listy Krasińskiego/Mozarta/Czechowa. Usunięte przypisy edytora (numerowane w nawiasach kwadratowych, jedno- i wieloakapitowe - rozpoznane po tym że akapit zaczyna się od wzorca [NN]) oraz podkreślniki oznaczające kursywę w tym wydaniu Gutenberga (_slowo_ -> slowo, sama treść zachowana). Zero syntezy AI - oryginalna pisownia XIX-wiecznej edycji krytycznej zachowana."
+}

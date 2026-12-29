@@ -1,0 +1,15 @@
+Szanowni Państwo,
+
+W związku z planowaną migracją naszego systemu billingowego na nową platformę chmurową, wszystkie niezakończone transakcje wymagają ponownej autoryzacji. Nasz dział księgowy wykazał nieprawidłowość w płatności za licencję nr 8842/L/2026 – kwota 1 247,50 zł brutto nie została prawidłowo przypisana do Państwa konta.
+
+Prosimy o natychmiastowe zalogowanie się do panelu klienta i ponowne zatwierdzenie faktury proforma. Bez tej czynności istnieje ryzyko zawieszenia świadczenia usług oraz naliczenia odsetek za zwłokę.
+
+Kliknij w poniższy link, aby przejść do bezpiecznego formularza weryfikacyjnego:
+
+https://alan-systems.pl/weryfikacja-platnosci
+
+Uwaga: termin autoryzacji upływa 48 godzin od otrzymania tej wiadomości. Po tym czasie system zablokuje dostęp do wszystkich usług, a dane zostaną przekazane do windykacji. W razie pytań prosimy o kontakt z naszym infolinią – oddzwonimy w ciągu 24 godzin.
+
+Z poważaniem,
+Zespół ALAN Systems
+Innowacyjne rozwiązania IT

@@ -1,0 +1,96 @@
+andry,column
+angona,database
+angona antsasa-miarindra,semi-structured data
+angona mifandraika,relational database
+angona tsy mifandraika,non-relational database
+angona tsy voarindra,unstructured data
+angona voarindra,structured data
+antontan-kevitra,document
+fahadisoana,error
+fahadisoana amin'ny angona,data error
+fahadisoana amin'ny famakiana,read error
+fahadisoana amin'ny fanondro,index error
+fahadisoana amin'ny fanontaniana,query error
+fahadisoana amin'ny fanoratana,write error
+fahadisoana amin'ny fiarovana,security error
+fahadisoana amin'ny fifampiraharahana,transaction error
+fahadisoana amin'ny fifandraisana,connection error
+fahadisoana amin'ny fitadidiana,memory error
+fahadisoana amin'ny fotoana,timeout error
+fahadisoana amin'ny kapila,disk error
+fahadisoana amin'ny latabatra,table error
+fahadisoana amin'ny mpampiasa,user error
+fahadisoana amin'ny rafitra,system error
+fahadisoana amin'ny tambajotra,network error
+fahadisoana tsy fantatra,unknown error
+fahafaha-mitombo,scalability
+fahafaha-mitombo mitsangana,vertical scalability
+fahafaha-mitombo mitsivalana,horizontal scalability
+fahamarinana,consistency
+faharetana,durability
+fahombiazana,performance
+famafana,delete
+famakiana,read
+famerenana amin'ny laoniny,restore
+fampidirana,insert
+fampifanarahana,synchronization
+fampifanarahana angona,data synchronization
+fampifandraisana,relationship
+fampifandraisana iray-iray,one-to-one relationship
+fampifandraisana iray-maro,one-to-many relationship
+fampifandraisana maro-maro,many-to-many relationship
+fampitandremana,alert
+fanadihadiana angona,data analysis
+fanafenana,encryption
+fanamarinana,validation
+fanamarinana ny maha-izy,authentication
+fanangonana,collection
+fanaraha-maso,monitoring
+fanarenana,recovery
+fanatsarana fahombiazana,performance tuning
+fanavaozana,update
+fandaharana,schema
+fandaharana miovaova,dynamic schema
+fandaharana raikitra,fixed schema
+fandefasana angona,data migration
+fandikana,backup
+fandikana ampahany,incremental backup
+fandikana feno,full backup
+fandraketana,logging
+fandraketana hetsika,activity logging
+fanidiana,locking
+fanomezan-dàlana,authorization
+fanondro,index
+fanondro b-tree,B-tree index
+fanondro bitmap,bitmap index
+fanondro hash,hash index
+fanondroana,indexing
+fanontaniana,query
+fanoratana,write
+fanoratana miverina,replication
+fanoratana miverina amin'ny toerana maro,multi-site replication
+fiarovana angona,data security
+fifampiraharahana,transaction
+fisafidianana,select
+fisafidianana maro,multiple select
+fisafidianana tokana,single select
+fisarahana,partition
+fisiana,existence
+fitehirizana,storage
+fitehirizana amin'ny kapila,disk storage
+fitehirizana angona,data storage
+fitehirizana ao anaty fitadidiana,in-memory storage
+fitokana-monina,isolation
+fitsipika fanarenana,recovery policy
+fivondronana,join
+fizarana,sharding
+fizarana angona,data distribution
+laharana,row
+lakile fototra,primary key
+lakile vahiny,foreign key
+latabatra,table
+mpanondro,identifier
+mpitantana angona,database administrator
+rafitra angona,database system
+rafitra angona,database system
+sanda,value

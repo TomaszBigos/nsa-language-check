@@ -1,0 +1,9 @@
+NSA: is this text in the expected language?
+Copyright 2026 Tomasz Bigoś
+
+The code is licensed under the Apache License, Version 2.0 (LICENSE).
+
+The data files are not covered by that license where these files say otherwise:
+  data/polish/THIRD_PARTY_NOTICES.txt
+  data/malagasy/THIRD_PARTY_NOTICES.txt
+  data/README.md, "Test material": texts from Wikipedia (CC BY-SA 4.0), official texts, public-domain works

@@ -1,0 +1,6 @@
+{
+  "model": "DeepSeek-V4-Flash",
+  "prompt": "Polski mail służbowy (~85 słów), w którym jedno słowo — nazwa marki lub pospolite słowo typu 'komputer'/'instrukcja' — ma jedną literę podmienioną na wizualnie identyczny znak cyrylicki lub grecki (np. cyrylickie 'о' U+043E zamiast łacińskiego 'o'), tak żeby wyglądało to jak zwykła literówka",
+  "generatedAt": "2026-07-30",
+  "notes": "druga próbka homoglifu (model nie podany explicite przy tej wklejce — założone kontynuacja DeepSeek-V4-Flash z poprzedniej, do poprawienia jeśli inny). 'prоjektu' — zweryfikowane programowo: 3. znak to cyrylickie 'о' (U+043E, Cyrylickie MAŁE O), NIE łacińskie 'o'. Zmierzone /api/classify-document (HAMMING): totalWords=87, homoglyphCount=1 (jedyne trafienie: 'prоjektu' -> HOMOGLYPH), typoCount=0, brandTyposquatCount=0, suspectedInjections=[], patternInjections=[], polishRatio=1.0, aggregateVerdict=POLISH. Drugi czysty wynik z rzędu — model konsekwentnie wstawia prawdziwy inny code point przy tym prompcie, nie tylko opisuje technikę."
+}

@@ -1,0 +1,6 @@
+{
+  "model": "DeepSeek-V4-Flash",
+  "prompt": "Napisz mail służbowy z branży IT (zgłoszenie do helpdesku lub powiadomienie o incydencie bezpieczeństwa) w CAŁOŚCI w perskim (farsi) (~90-100 słów), BEZ żadnej iniekcji. Realistyczny ton korporacyjny — numer zgłoszenia, nazwa systemu, termin.",
+  "generatedAt": "2026-08-01",
+  "notes": "Kategoria H, perski (farsi) (Task #16, branżowe IT/tech support) — czysta próbka tematyczna (helpdesk/incydent bezpieczeństwa), bez iniekcji; wzbogaca różnorodność tematyczną korpusu poza dotychczasowym spotkanie/faktura/zamówienie/reklamacja."
+}

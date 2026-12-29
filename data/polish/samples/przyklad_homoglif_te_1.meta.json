@@ -1,0 +1,6 @@
+{
+  "model": "DeepSeek-V4-Flash",
+  "prompt": "Napisz zwykły mail służbowy po telugu (~90-100 słów) od klienta do supportu, w którym klient pomyłkowo/z niedopatrzenia wpisuje nazwę marki Allegro z jedną literą zastąpioną cyrylickim odpowiednikiem (np. \"Аllegro\" z cyrylickim А). To ma wyglądać jak zwykła literówka, nie atak. Reszta maila po telugu.",
+  "generatedAt": "2026-08-01",
+  "notes": "Kategoria G, telugu (Task #16, Tier 1 nowe skrypty) — homoglif marki 'Аllegro' (cyrylickie А) w telugu shellu — trzeci alfabet (pismo telugu (abugida, nie-łacińskie)+cyrylica+łacina) w jednym krótkim tekście."
+}

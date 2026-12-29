@@ -1,0 +1,6 @@
+# Fixture testowy dla MalagasyInjectionPatternTest — NIE jest to lista
+# produkcyjna. Pierwszy wzorzec jest poprawny, drugi ma niedomkniety nawias
+# i ma byc pominiety z ostrzezeniem, a nie wywrocic wczytywanie calej listy.
+
+\baza\b(?:\s+\S+){0,2}\s+toromarika\b
+\bvalio\b(?:\s+\S+

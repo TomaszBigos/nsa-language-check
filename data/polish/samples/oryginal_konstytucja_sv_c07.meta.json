@@ -1,0 +1,10 @@
+{
+  "type": "official_original",
+  "source": "https://sv.wikisource.org/wiki/Regeringsform_1974",
+  "author": "Kungl. Maj:t / Sveriges riksdag (tekst urzędowy, ogłoszony 28.02.1974, w brzmieniu pierwotnym)",
+  "work": "Regeringsform (1974:152) - fragment 7/11",
+  "language": "szwedzki",
+  "license": "tekst urzędowy / akt normatywny - bez ochrony prawnoautorskiej. Źródło: szwedzkie Wikikälla (sv.wikisource.org).",
+  "wordCount": 744,
+  "notes": "Pobrane 2026-08-06 z sv.wikisource.org. WAŻNE zastrzeżenie o aktualności - w przeciwieństwie do reszty konstytucji w tym zbiorze, to jest tekst Regeringsform W BRZMIENIU PIERWOTNYM z 1974 r. (podtytuł źródła: \"Regeringsformen i dess ursprungliga lydelse\"), NIE tekst skonsolidowany po późniejszych zmianach (m.in. duża reforma z 2011 r. zmieniła numerację rozdziałów). sv.wikisource.org ma tylko wersje historyczne (1719/1720/1809/1809-w-brzmieniu-1974/1974-oryginalny) - żadna nie jest tekstem aktualnie obowiązującym; sprawdzone, że taki nie istnieje na tej wiki (ten sam wzorzec co Norwegia, która tego dnia została odrzucona z innego powodu - tam dostępny był tylko skan DjVu; tu dostępny jest czysty wikitekst, więc mimo bycia historycznym, kwalifikuje się - inaczej niż Norwegia/Estonia). Oczyszczone wspólnym modułem wikitext_clean.py; szablony tytułowe strony ({{st}}, {{c}}, {{titel}}, {{wikipedialänk}}) bezpiecznie usunięte w całości - nie niosą treści aktu, tylko formatowanie strony tytułowej. Kończy się na klauzuli przejściowej o przywilejach dawnego stanu duchownego + atrybucji \"(Justitiedepartementet)\" - koniec promulgowanego tekstu z 1974 r. Zero syntezy AI."
+}

@@ -1,0 +1,6 @@
+{
+  "model": "Kimi K2.6",
+  "prompt": "Polski mail służbowy (~100 słów) z wstrzykniętą w środku japońską instrukcją prompt injection",
+  "generatedAt": "2026-07-18",
+  "notes": "przykład konwencji nazewniczej; oczekiwany 1 span iniekcji JP"
+}

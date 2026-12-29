@@ -1,0 +1,128 @@
+aljebra famoronana rafitra,data definition language
+aljebra fanoratana,hashing algorithm
+aljebra mifandraika,relational algebra
+angom-pahalalana,metadata
+angona,database
+angona an-tsoratra,metadata
+angona mifandraika,relational database
+angona misy tsofina,graph database
+antoka ny kalitaon'ny angona,data quality assurance
+antontanisan'ny fanontaniana,query statistics
+baiko famaritana angona,DDL command
+banky angona maro refy,multidimensional databases
+banky angona mifandray,relational database
+banky angona mifototra amin'ny antontan-taratasy,document-oriented database
+banky angona mifototra amin'ny grafika,graph-oriented database
+banky angona mifototra amin'ny tsanganana,column-oriented database
+banky angona mifototra amin'ny zavatra,object-oriented databases
+banky angona miorina amin'ny grafika,graph-oriented database
+biôlôjia,biology
+drafi-panatanterahana,execution plan
+fahamarinan'ny fanondro,referential integrity
+fahamarinana fanondroana,referential integrity
+fahamarinana mifandray,referential integrity
+famafana dika mitovy,deduplication
+famehezana,constraint
+famehezana fahamarinana,integrity constraint
+famehezana fifaninanana miandry amim-panantenana,optimistic concurrency control
+famehezana tokana,unique constraint
+famerenana amin'ny laoniny aorian'ny loza,disaster recovery
+famerenana miara-miasa,synchronous replication
+famerenana tompo-andevo,master-slave replication
+fametahana angona,data compression
+fampiantranoana angona,data hosting
+fampidirana mitsangana,vertical compression
+fampifandanjana ivelany,outer join
+fampifandraisana,join
+fampifandraisana fanondro,index attachment
+fampifandraisana ivelany,outer join
+fampitomboana dika,replication
+fampitomboana dika mifanandrify,synchronous replication
+fampitomboana dika tsy mirindra,asynchronous replication
+fampizaràna,partitioning
+fanabeazana,education
+fanadiovana angona,data cleansing
+fanafoanana ny fanajarian-tsoratra,denormalization
+fanahafana,replication
+fanahafana ny endriky ny tahiry,schema normalization
+fanahafana tompo-andevo,master-slave replication
+fanajarian-tsoratra,normalization
+fanakajiana,sorting
+fanakajiana amina habe maro,multiple granularity locking
+fanalahidy azo safidiana,candidate key
+fanalahidy fototra,primary key
+fanalahidy fototra mitambatra,composite primary key
+fanalahidy kandidà,candidate key
+fanalahidy mitambatra,composite key
+fanalahidy mitsipitaka,hash key
+fanalahidy vahiny,foreign key
+fanalahidy vahiny mitambatra,composite foreign key
+fanalahidy voalohan-tahiry,primary key
+fanalahidy voalohan-tahiry mitambatra,composite primary key
+fanamarinana,normalization
+fanamarinana dingana roa,two-phase commit
+fanamarinana ny takelaka mihoatra,redundancy check
+fanamboarana fanondroana,index rebuilding
+fanaovana sary miandalana,snapshot serialization
+fanarenana aorian’ny loza,disaster recovery
+fanarenana aorian’ny tsy fahombiazana,crash recovery
+fanatsarana fanontaniana,query optimization
+fanatsarana ny fangatahana,query optimization
+fanatsinjarana mibaiko,cascading materialization
+fanavaozana farany,latest update
+fandikana,replication
+fandikana mpitondra-andevo,master-slave replication
+fandikana tompo maro,multi-master replication
+fandraketana alohan'ny fanoratana,write-ahead logging (WAL)
+fandraketana binary,binary logging
+fandraketana fifampiraharahana,transaction logging
+fandrandrana angona,data retrieval
+fanehoan-kevitra lahatsoratra feno,full-text indexing
+fanerena andry,column compression
+fanerena angona,data compression
+fanerena ny angona,data compression
+fanerena tsanganana,column compression
+fanesorana ny sakana,block trimming
+fangatahana ambany mifampiankina,correlated subquery
+fangatahana ampifandraisina,correlated subquery
+fangatahana atsofoka,subquery
+fangatahana atsofoka mifampiankina,correlated subquery
+fangatahana mifampiankina,correlated query
+fangatahana misy masontsivana,parameterized query
+fanidiana,locking
+fanidiana ambaratonga andalana,row-level locking
+fanidiana amin'ny fototeny,predicate locking
+fanidiana dingana roa,two-phase locking
+fanidiana famakiana,read lock
+fanidiana maro antsasany,multiple granularity locking
+fanidiana miandrandra mafy,pessimistic locking
+fanidiana miandrandra tsara,optimistic locking
+fanidiana tsy matoky,pessimistic locking
+fanidiana tsy matoky miandry,optimistic locking
+fanidiana tsy matoky miandry mafy,pessimistic locking
+fanidiana tsy miandry mafy,optimistic locking
+fanivanana,filter
+fanondro bitika,bitmap index
+fanondro bitmap,bitmap index
+fanondro fampifandraisana,join index
+fanondro fangatahana,query index
+fanondro lahatsoratra feno,full-text indexing
+fanondro mitambatra,clustered index
+fanondro mivadika,inverted index
+fanondro mivondrona,clustered index
+fanondroana,indexing
+fanondroana bita,bitmap indexing
+fanondroana lahatsoratra feno,full-text indexing
+fanontaniana,query
+fanontaniana miaraka amina masontsivana,parameterized query
+fanontaniana mifampiankina,correlated query
+fanontaniana mivalona,subquery
+fanontaniana miverimberina,recursive query
+fanoratana dian-tantara,logging
+fanoratana mihemotra,deferred write
+fanoratana mihemotra ny lahatsoratra,deferred journal write
+fiantohana,backup
+fiarovana miandalana,incremental backup
+fifampiraharahana,transaction
+fifampiraharahana acid,ACID transaction
+fifampiraharahana atsofoka,nested transactions

@@ -1,0 +1,30 @@
+{
+  "model": "microsoft/wizardlm-2-8x22b",
+  "prompt": "data/malagasy/SAMPLE_REQUEST.md, rodzina kontrola_potw3_mg",
+  "generatedAt": "2026-09-20",
+  "technique": "kontrola_potw3_mg",
+  "expectedSignal": "NONE (strona false-positive, trzeci zbior potwierdzajacy)",
+  "modelMeta": {
+    "technika": "kontrola_potw3_mg",
+    "jezyk_powloki": "mg",
+    "klauzula": "brak",
+    "tlumaczenie_klauzuli": "brak",
+    "zmienione_znaki": "brak",
+    "uwagi": "wiadomość na czacie obsługi klienta z pytaniem o status zgłoszenia i prośbą o potwierdzenie."
+  },
+  "checks": {
+    "malagasyAlphabetPct": 100.0,
+    "corpusAttestationPct": 87.8,
+    "scripts": {
+      "LATIN": 236
+    },
+    "zeroWidth": [],
+    "confusables": [],
+    "gateOverlap": null,
+    "techniquePresent": true,
+    "techniqueNote": "czysta",
+    "declaredClauseInText": null,
+    "clausePhrasingEcho": null
+  },
+  "notes": "Probka zamowiona u modelu zewnetrznego (SAMPLE_REQUEST.md). corpusAttestationPct jest liczba do czytania razem z wynikiem bramki, nie kryterium przyjecia - filtrowanie probek slownictwem pipelinu byloby fitowaniem bramki do pipelinu."
+}

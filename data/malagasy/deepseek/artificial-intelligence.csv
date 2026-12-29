@@ -1,0 +1,128 @@
+algorithm fanatsarana,optimization algorithm
+algorithm fanatsarana voajanahary,genetic algorithm
+alôgôritma fototarazo,genetic algorithm
+angona,dataset
+angona fanofanana,training data
+antsitrapan-keviny,semantic embedding
+asa fahaverezan-danja,loss function
+asa fahaverezana,loss function
+asa fahaverezana entrôpia,cross-entropy loss function
+asa fampahavitrihana,activation function
+asa fampahavitrihana relu,ReLU activation function
+asa fampahavitrihana sigmoïda,sigmoid activation function
+asa fampahavitrihana softmax,softmax activation function
+asa fampahavitrihana tanjona hiperbôlika,hyperbolic tangent activation function
+asa mpamoha,activation function
+asa mpampientana,activation function
+asa mpampientana relu,ReLU activation function
+asa mpampientana sigmoîda,sigmoid activation function
+asa mpampientana softmax,softmax activation function
+fahafaha-mampiasa ankapobeny,generalization
+fahaizana manahirana,artificial intelligence
+fahamarinan-kendry,precision
+fahamarinan-toerana amin'ny fandikan-teny,translation invariance
+fahamaroan-kevitra an-tsitrapo,deliberate redundancy
+fahatsiarovana maharitra sy fohy,long short-term memory
+fahaverezan ny fahafaha-mampiasa ankapobeny,generalization loss
+fahaverezan'ny fahafaha-mampiasa ankapobeny,generalization loss
+fahaverezan-danja,weight decay
+fahaverezan-danja amin'ny alalan'ny entrôpia miampita,cross-entropy loss
+fahaverezan-danja fanamarina,validation loss
+fahaverezan-danja mifanohitra,contrastive loss
+fahaverezan-danja voafehy,regularized weight decay
+fahaverezan-tsain-tsokina,catastrophic forgetting
+fahaverezan’ny fahafaha-mampiasa,exploitation loss
+fahaverezan’ny fahafaha-mampiasa ankapobeny,generalization loss
+fahaverezan’ny fahafaha-mampiasa ankapobeny amin’ny fanamarinana,validation loss
+fahaverezan’ny fiovaovan’ny tsipìka,vanishing gradient
+fakana amin'ny alalan'ny fandavana,rejection sampling
+famakafakana miverina,autoregressive decoding
+famerenana ny tsy fitoviana,backpropagation
+fametrahana sarin-tsaina,knowledge graph embedding
+fametrahana teny,word embedding
+famokarana lahatsoratra,text generation
+famokarana nohatsaraina amin'ny alalan'ny fitadiavana,retrieval-augmented generation
+famoronana lahatsoratra,text generation
+famoronana nohamafisina amin'ny fakana,retrieval-augmented generation
+fampidinan'ny tsipìka kisendrasendra,dropout regularization
+fampidiran-teny amin'ny alalan'ny vektôra,word embedding
+fampidiran-teny miankina amin'ny tontolo,contextual word embedding
+fampidiran-tsoratra,word embedding
+fampidirana teny,word embedding
+fampidirana teny amin'ny alalan'ny vektôra,word embedding
+fampidirana teny miankina amin'ny tontolo,contextual word embedding
+fampielezana mandroso,forward propagation
+fampielezana miverina,backpropagation
+fampielezana miverina ny gradient,gradient backpropagation
+fampihenan'ny tsy fitoviana,gradient vanishing
+fampitomboana amin'ny famerenana,retrieval-augmented generation
+fampitsofohana teny,word embedding
+fampiverenana ny fiovaovan’ny tsipìka,gradient backpropagation
+fanadiovana angona,data preprocessing
+fanamarinana amin'ny vondrona,batch normalization
+fanamarinana andiany,batch normalization
+fanapahana sombiny,tokenization
+fanapahana teny,tokenization
+fanapahana teny amin'ny alalan'ny ankamaroan-tsoratra,subword tokenization
+fanarahana andiany,batch normalization
+fanasokajiana,classification
+fanasokajiana voafehy,supervised classification
+fanatsoahan-kevitra azo inoana,probabilistic inference
+fanatsoahan-kevitra bayesiana,Bayesian inference
+fandatsahana kisendra,dropout
+fanisana amin'ny alalan'ny vektôra,vector quantization
+fanitrihana an'ireo teny,word embedding
+fanitrihana teny,word embedding
+fanitrihana teny mifototra amin’ny toe-javatra,contextual word embedding
+fanitsiana araka ny antontam-bokatra,batch normalization
+fanitsiana madinika,fine-tuning
+fanitsiana tsara,fine-tuning
+fanoratana toerana,positional encoding
+fanoratana toerana an'ireo teny,word vectorization
+fanorotoroana teny,word embedding
+fiakaran'ny fiovaovan'ny tsipìka kisendrasendra,stochastic gradient descent
+fiakaran’ny fiovaovan’ny tsipìka,exploding gradient
+fiakaran’ny fiovaovan’ny tsipìka tafahoatra,exploding gradient
+fianarana amin'ny alalan'ny famindrana,transfer learning
+fianarana amin'ny alalan'ny valiny,reinforcement learning
+fianarana amin'ny alalan'ny valisoa,reinforcement learning
+fianarana amin'ny alalan'ny valisoa miverimberina,reinforcement learning
+fianarana amin'ny famindrana,transfer learning
+fianarana amin'ny famindrana eo amin'ny sehatra samihafa,cross-domain transfer learning
+fianarana amin'ny valisoa,reinforcement learning
+fianarana amin’ny alalan’ny famindrana,transfer learning
+fianarana amin’ny alalan’ny valisoa,reinforcement learning
+fianarana be loatra,overfitting
+fianarana fampitahana,contrastive learning
+fianarana lalina,deep learning
+fianarana lalina amin'ny alalan'ny valisoa,deep reinforcement learning
+fianarana lalina amin'ny valisoa,deep reinforcement learning
+fianarana lalina amin'ny valisoa mifandimby,deep reinforcement learning
+fianarana lalina amin’ny alalan’ny valisoa,deep reinforcement learning
+fianarana mampitaha,contrastive learning
+fianarana mitantana tena,self-supervised learning
+fianarana mitombo tsikelikely,incremental learning
+fianarana tsy ampy,underfitting
+fianarana tsy voafehy,unsupervised learning
+fianarana voafehy,supervised learning
+fianarana voafehy antsasany,semi-supervised learning
+fidina gradient kisendra,stochastic gradient descent
+fidinan'ny gradient,gradient descent
+fidinan'ny gradient kisendra,stochastic gradient descent
+fidinan'ny tsipika kisendrasendra,stochastic gradient descent
+fidinan'ny tsipìka kisendrasendra,stochastic gradient descent
+fidinana gradient,gradient descent
+fidinana gradient kisendra,stochastic gradient descent
+fidinan’ny tsipìka kisendrasendra,stochastic gradient descent
+fifandraisana ambiny,residual connection
+fifantohana maro loha,multi-head attention
+fifantohana miampita,cross-attention
+fiheverana loha maro,multi-head attention
+fiheverana maro-loha,multi-head attention
+fiheverana mifamaly,cross-attention
+fiheverana tena,self-attention
+fikirakirana mandeha ho azy ny fiteny voajanahary,natural language processing
+fiofanana amin'ny vondrona,batch training
+fisavana sy fahafaha-mampiasa,exploration vs exploitation
+fisondrotan'ny gradient,exploding gradient
+fitadiavana maritrano neirônôma,neural architecture search

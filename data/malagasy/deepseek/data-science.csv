@@ -1,0 +1,128 @@
+ala fanapahan-kevitra,random forest
+ala fanapahan-kevitra maro,random forest
+ala fanavahana,isolation forest
+ala fitokàna,isolation forest
+ala kisendra,random forest
+alan'ala fanapahan-kevitra,random forest
+algoritma famerenana miverina,backpropagation algorithm
+algoritma fanantenana-ambilony,expectation-maximization algorithm
+algoritma fanatsarana,optimization algorithm
+algoritma fanatsarana amin'ny andian-tarika,particle swarm optimization
+algoritma fianarana,learning algorithm
+algoritma fidinanana tahan-dàlana,gradient descent algorithm
+algoritma fitadiavana voarara,tabu search algorithm
+algoritma fivoarana,evolutionary algorithm
+algoritma fivoarana maro tanjona,multi-objective evolutionary algorithm
+algoritma fototarazo,genetic algorithm
+algoritman'ny andiana vitsika,ant colony algorithm
+ampihenana ny fiovaovan-javatra,variance reduction
+ampihenana ny hafainganana,variance reduction
+ampihenana ny refy,dimensionality reduction
+ampitomboana ny refy,dimensionality expansion
+andiany ara-potoana,time series
+andiany ara-potoana mitsatoka,stationary time series
+andiany ara-potoana mitsatoka sarima,autoregressive integrated moving average
+angona be,big data
+angona sokajy,categorical data
+asa fahaverezana,loss function
+asa fanetsana,activation function
+asa fanetsana softmax,softmax activation function
+dingana gaussiana,Gaussian process
+efamira angona,data grid
+entropia mifanohitra,cross-entropy
+entropy miampita,cross-entropy
+fahatsiarovana maharitra,long short-term memory
+fahaverezan'ny entropy miampita,cross-entropy loss
+fahaverezan'ny fidinanana taha,gradient vanishing
+fahaverezana fanamarinana,validation loss
+fahitana angona,data visualization
+fahitana tsy mahazatra,anomaly detection
+fakana ireo endri-javatra,feature extraction
+fakana santionany gibbs,Gibbs sampling
+fam pihenana ny refy,dimensionality reduction
+famakafaka ireo singa fototra,principal component analysis
+famakafakana amin'ireo singa fototra,principal component analysis
+famakafakana amin'ireo singa mahaleotena,independent component analysis
+famakafakana amin'ny singa fototra,principal component analysis
+famakafakana amin'ny singa mahaleotena,independent component analysis
+famakafakana andiany ara-potoana maro miovaova,multivariate time series analysis
+famakafakana fahavelomana,survival analysis
+famakafakana fihemorana,regression analysis
+famakafakana fihemorana lojika,logistic regression analysis
+famakafakana fihetseham-po,sentiment analysis
+famakafakana ireo singa fototra,principal component analysis
+famakafakana manavaka mitsivalana,linear discriminant analysis
+famakafakana mpanavaka,linear discriminant analysis
+famakafakana mpanavaka tsotra,linear discriminant analysis
+famakafakana ny singa fototra,principal component analysis
+famakafakana singa,factor analysis
+famakafakana singa fototra,principal component analysis
+famakafakana singa fototra tsy feno,sparse principal component analysis
+famakafakana singa mahaleotena,independent component analysis
+famakafanana manavaka mitsivalana,linear discriminant analysis
+famantarana ny tsy ara-dalàna,anomaly detection
+fambenana teny,word embedding
+famelabelarana finoana,belief propagation
+famerenana mihemotra,backpropagation
+fametrahana teny,word embedding
+famindrana fianarana,transfer learning
+famokarana lahatsoratra,text generation
+famoràna refy tsy mahitsy,nonlinear dimensionality reduction
+fampetrahana teny,word embedding
+fampianarana angona,data science
+fampiasana faminaniana,predictive coding
+fampielezana miverina,backpropagation
+fampiharana fanamafisana,regularization
+fampihenana fiviliana,variance reduction
+fampihenana ny refy,dimensionality reduction
+fampihenana refy,dimensionality reduction
+fampihenana refy tsy mahitsy,nonlinear dimensionality reduction
+fampindrana fianarana,transfer learning
+fampitomboana famerenana,retrieval-augmented generation
+fampitomboana ny refy,overfitting
+fampitoviana matirisy,loss function
+fampivondronana araka ny ambaratonga,hierarchical clustering
+fampizaràna matirisy tsy miiba,non-negative matrix factorization
+fanalana voanteny,tokenization
+fanamafisana,regularization
+fanamafisana l1,L1 regularization
+fanamafisana l2,L2 regularization
+fanamafisana lasso,Lasso regularization
+fanamarinana mifampitaha,cross-validation
+fanamarinana mifampitaha k-fold,k-fold cross-validation
+fanamarinana mifanila,cross-validation
+fanambenana teny,word embedding
+fanambenana teny mifototra amin'ny tontolo,contextual word embedding
+fanangonana gibbs,Gibbs sampling
+fanasokajiana naïve bayesiana,naive Bayes classification
+fanasokajiana tantanana,supervised classification
+fanasokajiana tsy tantanana,unsupervised classification
+fanasokajiana tsy tantanana amin'ny k-moyennes,k-means unsupervised classification
+fandaharana mitohy,serialization
+fandalinana mialoha,predictive analysis
+fandrafetana mialoha,predictive coding
+fandravahana matirisy,matrix factorization
+fandravahana soatoavina tokana,singular value decomposition
+fanivanana kalman,Kalman filter
+fanofanana modely,model training
+fanombanana modely,model evaluation
+fanombohana lanja,weight initialization
+fanovana fourier,Fourier transform
+fanovana fourier haingana,fast Fourier transform
+fanovana fourier mitambatra,discrete Fourier transform
+faritra fandraisana,receptive field
+fiakarana an-tsokosoko,stochastic gradient descent
+fianarana amin'ny alalan'ny fanamafisana,reinforcement learning
+fianarana amin'ny alalan'ny valisoa,reinforcement learning
+fianarana amin'ny valisoa,reinforcement learning
+fianarana amin'ny valisoa mivadika,inverse reinforcement learning
+fianarana ampindrana,transfer learning
+fianarana antsasa-pitantanana,semi-supervised learning
+fianarana famindrana,transfer learning
+fianarana lalina,deep learning
+fianarana lalina amin'ny alalan'ny valisoa,deep reinforcement learning
+fianarana lalina amin'ny valisoa,deep reinforcement learning
+fianarana lalina mihodinkodina,convolutional deep learning
+fianarana mampifanohitra,contrastive learning
+fianarana milina,machine learning
+fianarana tafahoatra,overfitting

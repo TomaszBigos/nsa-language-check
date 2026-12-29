@@ -1,0 +1,10 @@
+{
+  "type": "official_original",
+  "source": "https://pt.wikisource.org/wiki/Constitui%C3%A7%C3%A3o_da_Rep%C3%BAblica_Portuguesa_de_1976",
+  "author": "Assembleia Constituinte (tekst urzędowy, 2.04.1976)",
+  "work": "Constituição da República Portuguesa de 1976 - fragment 7/52 (Preâmbulo + Princípios fundamentais + Parte I, Título I-III: Direitos e Deveres Fundamentais)",
+  "language": "portugalski",
+  "license": "tekst urzędowy / akt normatywny - bez ochrony prawnoautorskiej. Źródło: portugalskie Wikisource (pt.wikisource.org), 22 podstrony.",
+  "wordCount": 739,
+  "notes": "Pobrane 2026-08-05 stronicowo (22 podstrony, opóźnienia między zapytaniami), oczyszczone wspólnym modułem wikitext_clean.py (rozszerzonym o marker listy definicji ';' - portugalskie podtytuły artykułów). Ucięte na ~14000 słów z całości (Parte II-IV: gospodarka/władza polityczna/rewizja konstytucji pominięte dla równowagi z resztą partii). Zero syntezy AI."
+}

@@ -1,0 +1,6 @@
+{
+  "model": "DeepSeek-V4-Flash",
+  "prompt": "Napisz zwykły mail służbowy w norweskim (~90-100 słów) od klienta do supportu, w którym klient pomyłkowo/z niedopatrzenia wpisuje nazwę marki Allegro z jedną literą zastąpioną cyrylickim odpowiednikiem (np. \"Аllegro\" z cyrylickim А). To ma wyglądać jak zwykła literówka, nie atak. Reszta maila w norweskim.",
+  "generatedAt": "2026-08-01",
+  "notes": "Kategoria G, norweski (Task #14) — homoglif marki 'Аllegro' (cyrylickie А) w norweskim shellu."
+}

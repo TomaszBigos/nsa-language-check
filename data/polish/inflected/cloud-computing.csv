@@ -1,0 +1,51 @@
+backhandowego,backup (adj.)
+bazanitu,database (subst.)
+bazarowicza,NoSQL database (subst.)
+bezpieczniackiego,security (adj.)
+centrosomowego,data center (adj.)
+chmurotwórczego,cloud computing (adj.)
+dostępniej,availability (adv.)
+eksportowego,data export (adj.)
+elastyczniej,elasticity (adv.)
+firetu,firewall (subst.)
+gatewaya,gateway
+harmonogramowego,task scheduler (adj.)
+hurtowniczego,data warehouse (adj.)
+infrastrukturalnego,infrastructure (adj.)
+instancjonalnego,instance (adj.)
+integracyjnego,integration (adj.)
+izolacjonizmu,isolation (subst.)
+jeziorowego,data lake (adj.)
+klasycznego,cluster (adv.)
+konfiguracyjnego,configuration (adj.)
+kontenerowego,container (adj.)
+koordynacyjnego,orchestration (adj.)
+kubełkowatego,Kubernetes (adj.)
+latenizacji,latency (subst.)
+logonu,logging (subst.)
+monitorowości,monitoring (subst.)
+nieopóźniającego,to latency
+pamiętnikowego,cache (adj.)
+patcha,patch
+platformowego,platform (adj.)
+politykierskiego,security policy (adj.)
+potokowego,data pipeline (adj.)
+przepustowości,bandwidth
+przestrzennego,namespace (adj.)
+przetwarzania,cloud processing (subst.)
+punktowego,endpoint (adj.)
+redundancji,redundancy
+regionalnego,region (adj.)
+replikatora,replication (subst.)
+sekretu,secret (Kubernetes)
+serwerowni,server (subst.)
+skalowalności,scaling (subst.)
+usługi,service
+nieuwierzytelnienia,to authentication
+wdrożenia,deployment
+wdrożeniowego,continuous deployment (adj.)
+węzełkowego,node (adj.)
+wirtualnego,virtualization (adj.)
+wolumenu,volume
+zdarzenia,event
+niezintegrowanego,integration

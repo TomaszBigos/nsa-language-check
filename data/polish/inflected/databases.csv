@@ -1,0 +1,45 @@
+agregacji,aggregation
+archiwizacji,archiving
+atomowości,atomicity
+atrybutywnego,attribute (adj.)
+audytu,audit
+autoryzacji,authorization
+bazarnika,database (subst.)
+bazarowości,in-memory database (subst.)
+blokiera,lock (subst.)
+buforowego,buffer (adj.)
+datalnego,date (adj.)
+decylitra,DCL
+encji,entity
+filtrowanego,filtering
+fragmentowego,fragmentation (adj.)
+grupowanego,grouping
+indeksiku,index (subst.)
+insertu,INSERT
+izolacyjnego,isolation (adj.)
+kluczkiem,foreign key (subst.)
+kluczykowego,primary key (adj.)
+kolumnowego,column (adj.)
+kopiastego,backup (adj.)
+krawędziowego,edge (adj.)
+krotki,tuple
+kursorowego,cursor (adj.)
+liczbowości,integer (subst.)
+liczebnego,floating point number (adj.)
+logicznego,boolean
+maksa,MAX
+metadanych,metadata
+migracyjności,migration (subst.)
+mina,MIN
+monitorowanego,monitoring
+niepodzielności,atomicity
+nienormalizowanego,to normalization
+odtwarzalnego,recovery (adj.)
+ograniczonego,constraint (adj.)
+operatorowego,operator (adj.)
+pamiętniczkowego,cache (adj.)
+niepartycjonowanego,partitioning
+podzapytania,subquery
+polanickiego,field (adj.)
+połączeniowego,connection (adj.)
+nieprzywracającego,restoration

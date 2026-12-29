@@ -1,0 +1,10 @@
+{
+  "type": "official_original",
+  "source": "https://pl.wikisource.org/wiki/Konstytucja_Rzeczypospolitej_Polskiej",
+  "author": "Sejm Rzeczypospolitej Polskiej (tekst urzędowy, uchwalony 2 kwietnia 1997, Dz.U. 1997 nr 78 poz. 483)",
+  "work": "Konstytucja RP z 2 kwietnia 1997 r. - Rozdział 4, fragment 1/2",
+  "language": "polski",
+  "license": "tekst urzędowy / akt normatywny - bez ochrony prawnoautorskiej (art. 4 pkt 1 ustawy o prawie autorskim; akty normatywne nie stanowią przedmiotu prawa autorskiego). Źródło: polskie Wikiźródła (pl.wikisource.org), oznaczone tam jako {{PD-ineligible-tekst}}.",
+  "wordCount": 929,
+  "notes": "Pobrane 2026-08-05 przez MediaWiki API (action=parse dla preambuły, action=query&prop=extracts dla 13 rozdziałów). Rejestr prawny/konstytucyjny w języku polskim - odpowiednik oryginal_konstytucja_mg_* (Madagaskar) tej samej sesji, para do porównania tego samego typu dokumentu w dwóch językach projektu. Zero syntezy AI."
+}

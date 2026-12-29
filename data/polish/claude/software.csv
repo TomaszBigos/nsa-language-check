@@ -1,0 +1,128 @@
+aktualizacja systemu,system update
+algorytm wyszukiwania,search algorithm
+antywirus chmurowy,cloud antivirus
+API webowe,web API
+aplikacja,application
+architektura serwisów,service architecture
+architektura warstwowa,layered architecture
+asynchroniczność,asynchronicity
+automatyzacja,automation
+autoryzacja OAuth,OAuth authorisation
+backend,backend
+baza danych,database
+baza danych w pamięci,in-memory database
+baza nierelacyjna,non-relational database
+baza relacyjna,relational database
+bezpieczeństwo,security
+bibliotekarka,library (subst.)
+blokada ekranu,screen lock
+błąd,bug/error
+bootloader,bootloader
+branch,branch
+buforowanie,caching
+bug-tracker,bug tracker
+cache,cache
+chmura,cloud
+chmurowość,cloud computing (subst.)
+CI/CD,CI/CD
+code review,code review
+commit,commit
+debugger,debugger
+debugowanie,debugging
+deploy,deployment/deploy
+deployment,deployment
+dług techniczny,technical debt
+docker,Docker
+dokumentacja,documentation
+dostawca oprogramowania,software vendor
+dostępność,accessibility
+downgrade,downgrade
+dysk wirtualny,virtual disk
+edycja,edition
+ekran główny,home screen
+emulacja,emulator (subst.)
+endpoint,endpoint
+exploit,exploit
+firmware,firmware
+folder,folder
+format pliku,file format
+framework,framework
+frontend,frontend
+full-stack,full-stack
+funkcyjnie,function (adv.)
+git,git
+github,GitHub
+gitlab,GitLab
+główny wątek,main thread
+GNU GPL,GNU GPL
+GraphQL,GraphQL
+grupa użytkowników,user group
+harmonogram zadań,task scheduler
+hash,hash
+high availability,high availability
+hiperwizor,hypervisor
+IaaS,IaaS (Infrastructure as a Service)
+IDE,IDE (Integrated Development Environment)
+implementacja,implementation
+indesit,indexing (subst.)
+instalacja,installation
+instalator,installer
+interfejs użytkownika,user interface
+interferometr,interface (subst.)
+internacjonalizacja,internationalization
+jądro systemu,kernel
+język programowania,programming language
+JWT,JWT
+kanban,kanban
+katalog,catalog
+klasa,class
+klawisz skrótu,shortcut key
+klient,client
+kod źródłowy,source code
+kolejka,queue
+kompilacja,compilation
+kompilator,compiler
+komponent,component
+konsolidować,to console
+konteneryzacja,containerization
+konto użytkownika,user account
+kopia przyrostowa,incremental backup
+kopiarz,backup (subst.)
+kreator,wizard
+kryptogram,cryptography (subst.)
+kubernetes,Kubernetes
+licencja MIT,MIT license
+licencjacko,license (adv.)
+load balancing,load balancing
+log,log
+logi,logs
+lokalizacja,localization
+makro,macro
+menedżer pakietów,package manager
+merge,merge
+metoda,method
+metodologia scrum,Scrum methodology
+metryki,metrics
+migracja,migration
+mikroserwisy,microservices
+moduł,module
+monitor wydajności,performance monitor
+monitoring,monitoring
+monolityczna architektura,monolithic architecture
+narzędzie,tool
+natywny,native
+NoSQL,NoSQL
+notatnik,notepad
+obiekt,object
+obiektowość,object-orientation
+obsługa błędów,error handling
+odtwarzacz,player
+odtwarzanie,recovery/restore
+okno,window
+opcja,option
+open source,open source
+oprogramowanie,software
+oprogramowanie narzędziowe,utility software
+oprogramowanie systemowe,system software
+release candidate,release candidate
+wersja produkcyjna,production version

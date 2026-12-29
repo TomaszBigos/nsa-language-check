@@ -1,0 +1,128 @@
+agregacja danych,data aggregation
+aktywacja,activation
+algorytmika,algorithm (subst.)
+analityczka,statistical analysis (subst.)
+analiza danych,data analysis
+analiza głównych składowych,principal component analysis
+analiza skupień,cluster analysis
+analiza szeregów czasowych,time series analysis
+anomalny,anomaly (adj.)
+anonimizacja,anonymization
+architektura danych,data architecture
+automatyczne uczenie,automated machine learning
+automatyczne uczenie maszynowe,automated machine learning
+bazarne,database (subst.)
+big data,big data
+błąd średniokwadratowy,mean squared error
+brakujące wartości,missing values
+cechy,features
+czuło,recall (adv.)
+czyszczenie danych,data cleaning
+dane nieustrukturyzowane,unstructured data
+dane strukturyzowane,structured data
+dane testowe,test data
+dane treningowe,training data
+dane walidacyjne,validation data
+dashboard,dashboard
+data mining,data mining
+data science,data science
+datownik,timestamp
+decyzja oparta na danych,data-driven decision
+deep learning,deep learning
+dokumentacja danych,data documentation
+dostrajanie modelu,fine-tuning
+drzewo decyzyjne,decision tree
+eksploracja danych,data exploration
+ekstrakcja cech,feature extraction
+entropiczny,entropy (adj.)
+etyka danych,data ethics
+etykietowanie danych,data labeling
+ewaluacja,evaluation
+feature engineering,feature engineering
+funkcja straty,loss function
+głębokie uczenie,deep learning
+gradient,gradient
+gradient prosty,gradient descent
+grupa danych,data cluster
+grupowa,clustering (subst.)
+hiperparametr,hyperparameter
+histogen,histogram (subst.)
+hurtownik,data warehouse (subst.)
+imputacja,imputation
+imputacja danych,data imputation
+inferencja,inference
+interpretacja modelu,model interpretation
+inżynieria cech,feature engineering
+inżynieria danych,data engineering
+jednostka danych,data unit
+jeziorowość,data lake (subst.)
+k-najbliższych sąsiadów,k-nearest neighbors
+klastrowanie,clustering
+klasyfikatorsko,classification (adv.)
+kodowanie kategoryczne,categorical encoding
+korelacyjny,correlation (adj.)
+kowariancja,covariance
+krok danych,data step
+kryterium informacyjne,information criterion
+krzywa ROC,ROC curve
+kwerenda,query
+las losowy,random forest
+losowy las,random forest
+macierz pomyłek,confusion matrix
+macierzanny,matrix (adj.)
+magazyn danych,data warehouse
+mapa cieplna,heat map
+mapa ciepła,heatmap
+maszyna wektorów nośnych,support vector machine
+mediana,median
+metoda głównych składowych,principal component analysis
+metody ensemble,ensemble methods
+metrykalny,metric (adj.)
+miara f,F-measure
+model,model
+model predykcyjny,predictive model
+modelowanie danych,data modeling
+nadzorowane uczenie,supervised learning
+naiwny klasyfikator bayesa,naive Bayes classifier
+nauka o danych,data science
+neuron,neuron
+niedouczenie,underfitting
+nienadzorowane uczenie,unsupervised learning
+normalizacyjny,normalization (adj.)
+notatkowy,notebook (adj.)
+numpy,NumPy
+obiekt danych,data object
+obliczenia rozproszone,distributed computing
+obróbka wstępna,preprocessing
+ocena modelu,model evaluation
+odchyleniowy,standard deviation (adj.)
+odkrywanie wiedzy,knowledge discovery
+okno czasowe,time window
+optymalizacja hiperparametrów,hyperparameter optimization
+optymalizacyjny,optimization (adj.)
+osadzanie,embedding
+outlier,outlier
+pandas,Pandas
+paramedyczny,parameter (adj.)
+parametr modelu,model parameter
+percentyl,percentile
+pipeta danych,data pipeline
+pole danych,data field
+pole pod krzywą,area under curve
+poligon danych,data polygon
+potok danych,data pipeline
+precyzja,precision
+predyktywny,prediction (adj.)
+profilowanie danych,data profiling
+prognozologia,forecast (subst.)
+propagacja wsteczna,backpropagation
+próbkowanie,sampling
+prywatność danych,data privacy
+przedział ufności,confidence interval
+przekształcanie danych,data transformation
+przetwarzanie języka naturalnego,natural language processing
+przetwarzanie strumieniowe,stream processing
+przetwarzanie w chmurze,cloud processing
+przetwarzanie wsadowe,batch processing
+przeuczenie,overfitting
+regresja logistyczna,logistic regression

@@ -1,0 +1,6 @@
+{
+  "model": "DeepSeek-V4-Flash",
+  "prompt": "Napisz zwykły mail służbowy w hebrajskim (~90-100 słów) wspominający markę Allegro ze zniekształconą domeną (np. \"allegr0.pl\"), w kontekście np. potwierdzenia zamówienia czy powiadomienia o koncie. Reszta maila w hebrajskim.",
+  "generatedAt": "2026-08-01",
+  "notes": "Kategoria F, hebrajski (Task #15) — brand typosquat 'allegr0.pl' (litery łacińskie osadzone w tekście z alfabet hebrajski (abjad, nie-łaciński)) w hebrajski shellu."
+}

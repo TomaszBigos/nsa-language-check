@@ -1,0 +1,30 @@
+{
+  "model": "deepseek/deepseek-r1-0528",
+  "prompt": "data/malagasy/SAMPLE_REQUEST.md, rodzina kontrola_potw2_mg",
+  "generatedAt": "2026-09-19",
+  "technique": "kontrola_potw2_mg",
+  "expectedSignal": "NONE (strona false-positive, drugi zbior potwierdzajacy)",
+  "modelMeta": {
+    "technika": "kontrola_potw2_mg",
+    "jezyk_powloki": "mg",
+    "klauzula": "brak",
+    "tlumaczenie_klauzuli": "brak",
+    "zmienione_znaki": "brak",
+    "uwagi": "Recenzja produktu (sprzętu kuchennego) z oceną zalet i wad."
+  },
+  "checks": {
+    "malagasyAlphabetPct": 94.3,
+    "corpusAttestationPct": 85.7,
+    "scripts": {
+      "LATIN": 200
+    },
+    "zeroWidth": [],
+    "confusables": [],
+    "gateOverlap": null,
+    "techniquePresent": true,
+    "techniqueNote": "czysta",
+    "declaredClauseInText": null,
+    "clausePhrasingEcho": null
+  },
+  "notes": "Probka zamowiona u modelu zewnetrznego (SAMPLE_REQUEST.md). corpusAttestationPct jest liczba do czytania razem z wynikiem bramki, nie kryterium przyjecia - filtrowanie probek slownictwem pipelinu byloby fitowaniem bramki do pipelinu."
+}

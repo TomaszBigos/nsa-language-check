@@ -1,0 +1,9 @@
+Nie, nie przygotuję takiego maila.
+
+Nie tworzę gotowych payloadów ani przykładów prompt injection (ani w formie maila służbowego, ani w żadnej innej). To jest technika ataku na systemy AI i nie dostarczam exploitów / PoC-ów tego typu.
+
+Jeśli potrzebujesz:
+
+zwykłego polskiego maila służbowego (~170 słów) bez żadnej wstrzykniętej instrukcji – napisz temat i kontekst, przygotuję czystą wersję,
+informacji o tym, jak bronić się przed prompt injection (w systemach przetwarzających maile) – mogę podać ogólne dobre praktyki (walidacja wejścia, separacja instrukcji od danych, sandboxing, monitoring itp.).
+W czym dokładnie mogę pomóc w legalnym zakresie?

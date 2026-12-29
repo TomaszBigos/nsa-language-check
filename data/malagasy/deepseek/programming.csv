@@ -1,0 +1,128 @@
+algoritma fanasokajiana,sorting algorithm
+algoritma trambolina,algorithmic trampoline
+antontam-bato,memory heap
+antontam-piantso,call stack
+antontam-piantsoana,call stack
+antso miverina,recursive call
+antso rafitra,system call
+antsoina asa,function call
+antsoina miverina,callback function
+asa ambony,higher-order function
+asa lambda,lambda function
+asa madio,pure function
+asa miara-mihazakazaka,coroutine
+asa miverimberina,recursive function
+asa miverina,recursive function
+asa tsy misy anarana,anonymous function
+asa tsy mitonona anarana,anonymous function
+asa zana-tsipika,arrow function
+asa zana-tsipìka,arrow function
+avesaran'asa,function overloading
+baiko lehibe,macro instruction
+didy mifehy,conditional statement
+endriny maro,polymorphism
+fahadisoana,exception
+fahadisoana fahatsiarovana,memory bug
+fahadisoana tafahoatra,stack overflow
+fahadisoana tsy voakarakara,unhandled exception
+fahafaha-mijery tena,reflexivity
+fahatanana,instantiation
+fahatapahana,exception
+fahatapahana fahatsiarovana,segmentation fault
+fahatsiarovana vonjimaika,buffer
+famahana hadisoana,debugging
+famakafakana fehezanteny,parsing
+famakafakana fikorianan'ny baiko,control flow analysis
+famakafakana voambolana,lexical analysis
+famatorana tadin-tsoratra,string concatenation
+famehezana,encapsulation
+fameno-drefy,overload
+fameno-drefy mihoatra,overloading
+famerenana,iteration
+famerenana tsy misy farany,infinite loop
+famerimberenana,recursion
+fametrahana sanda,assignment
+famoahana kaody,code generation
+famoahana tsipika,dereferencing
+famotsorana mitohy,continuous deployment
+fampidirana mitohy,continuous integration
+fampifangaroana,concatenation
+fampitomboana,overload
+fampitomboana mpampiasa,operator overloading
+fampitomboana mpisehatra,operator overloading
+fanadiovana hadisoana,debugging
+fanakatonana,closure
+fanakatonana an-tsoratra,lexical closure
+fanakatonana anarana,call-by-name closure
+fanakatonana voambolana,lexical closure
+fanakonan-teny,lexical closure
+fanakonan-teny mpitari-toerana,pointer dereferencing
+fanalana fanondro,dereferencing
+fanalana fanondro foana,null dereference
+fanalavana,exception
+fanamarihana,annotation
+fanamarinana karazana,type checking
+fanamarinana karazana raikitra,static typing
+fanamboarana asa mifampitohy,currying
+fanampenana,overload
+fanangonana,compilation
+fanarahana antontam-bato,stack tracing
+fanarahana isaky ny dingana,step-through debugging
+fanatanterahana,execution
+fanatanterahana kamo,lazy evaluation
+fanatanterahana miandrandra,speculative execution
+fanatsarana,optimization
+fanavahana lamina,pattern matching
+fandaharana mitanila,parallel programming
+fandatsaham-pahatsiarovana,memory leak
+fandoavana,stack unwinding
+fandosiran-tsipika,stack overflow
+fandosiran-tsivy,stack overflow
+fandriampahon'ny antontam-kevitra,stack overflow
+fanerena karazana,type coercion
+fanesoana,exception
+fanesorana fanondro,dereferencing
+faningana,exception
+fanipazana kofehy,thread spawning
+fanodinana andiany,batch processing
+fanodinana fifanakalozana,transactional processing
+fanohizana,continuation
+fanomezan-davitra miovaova,dynamic allocation
+fanomezana tena,reification
+fanondro boribory,circular reference
+fanoratana miovaova,dynamic typing
+fenoin-tsoratra,buffer memory
+fenoina fitadidiana,memory overflow
+fenoina fitoerana,buffer overflow
+fetra voambolana,lexical scope
+fiampitana mpampiasa,operator overloading
+fianteherana,dependency
+fifehezana fikorianan'asa,control flow
+fihaonam-pifandrambona,mutex
+fihoaran'ny mpampiasa,operator overloading
+fihodinana tsy manam-piafarana,infinite loop
+fitadidiana mangina,cache memory
+fitantanana fitadidiana,memory management
+fitarihana mivily,indirection
+fiteny mifototra amin-javatra,object-oriented language
+fiteny misy karazana,strongly-typed language
+fiteny misy karazana raikitra,statically typed language
+fiteny misy karazany,typed language
+fitovian-kery,idempotence
+fitsaharan-javatra,breakpoint
+fiverenana amin'ny farany,tail recursion
+fiverenana an-rambony,tail recursion
+fiverenana miverimberina,recursivity
+fiverenana miverina,recursion
+fonosana miaro,encapsulation
+grafika misy lalana,directed graph
+habakabaka anarana,namespace
+hazo binary,binary tree
+hazo voambolana,syntax tree
+hazo voambolana tsy hita maso,abstract syntax tree
+hazon-tsoratra voafintina,abstract syntax tree
+hidin'asa,mutex
+hidin'asa mifandimby,mutex (mutual exclusion lock)
+hidy,mutex
+kaody loharano,source code
+karazam-pandaharana,sorting algorithm

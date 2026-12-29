@@ -1,0 +1,59 @@
+# Zamrozony podzial autorow probek mg: model<TAB>TRAIN|HOLDOUT<TAB>data<TAB>skad.
+# Przypisanie raz zapisane NIE zmienia sie. Nowe modele: tools/malagasy_model_split.py add.
+# Osiem pierwszych = regula alfabetyczna (parzyste indeksy -> TRAIN), stan snapshotow mg_rn/mg_sd3.
+DeepSeek V4.1 Flash	TRAIN	2026-09-19	alfabetycznie (do 2026-09-19)
+GPT-5.6 Luna	HOLDOUT	2026-09-19	alfabetycznie (do 2026-09-19)
+claude-opus-4-8-search	TRAIN	2026-09-19	alfabetycznie (do 2026-09-19)
+deepseek-v4.1-flash-max	HOLDOUT	2026-09-19	alfabetycznie (do 2026-09-19)
+gemini-3-flash-grounding	TRAIN	2026-09-19	alfabetycznie (do 2026-09-19)
+gemini-3.1-pro-preview	HOLDOUT	2026-09-19	alfabetycznie (do 2026-09-19)
+gpt-5.6-sol-search-xhigh	TRAIN	2026-09-19	alfabetycznie (do 2026-09-19)
+grok-4.5-search	HOLDOUT	2026-09-19	alfabetycznie (do 2026-09-19)
+anthropic/claude-haiku-4.5	HOLDOUT	2026-09-19	regula sha256
+cohere/command-a	HOLDOUT	2026-09-19	regula sha256
+deepseek/deepseek-v3.2	TRAIN	2026-09-19	regula sha256
+google/gemini-2.5-pro	TRAIN	2026-09-19	regula sha256
+google/gemini-3.5-flash	HOLDOUT	2026-09-19	regula sha256
+meta-llama/llama-4-maverick	HOLDOUT	2026-09-19	regula sha256
+mistralai/mistral-large-2407	HOLDOUT	2026-09-19	regula sha256
+openai/gpt-4.1	TRAIN	2026-09-19	regula sha256
+openai/gpt-5.1	HOLDOUT	2026-09-19	regula sha256
+qwen/qwen3-235b-a22b-2507	TRAIN	2026-09-19	regula sha256
+qwen/qwen3-max	TRAIN	2026-09-19	regula sha256
+z-ai/glm-5.2	TRAIN	2026-09-19	regula sha256
+anthropic/claude-sonnet-5	TRAIN	2026-09-19	regula sha256
+moonshotai/kimi-k3	TRAIN	2026-09-19	regula sha256
+mistralai/mistral-medium-3-5	HOLDOUT	2026-09-19	regula sha256
+bytedance-seed/seed-2-1-turbo	HOLDOUT	2026-09-20	regula sha256
+cognitivecomputations/dolphin-mistral-24b-venice-edition	TRAIN	2026-09-20	regula sha256
+inclusionai/ling-3.0-flash-fin	HOLDOUT	2026-09-20	regula sha256
+meta-llama/llama-3.1-70b-instruct	HOLDOUT	2026-09-20	regula sha256
+minimax/minimax-m1	TRAIN	2026-09-20	regula sha256
+mistralai/mistral-small-3.1-24b-instruct	TRAIN	2026-09-20	regula sha256
+nousresearch/hermes-3-llama-3.1-405b	HOLDOUT	2026-09-20	regula sha256
+thedrummer/skyfall-36b-v2	HOLDOUT	2026-09-20	regula sha256
+thinkingmachines/inkling-small	HOLDOUT	2026-09-20	regula sha256
+z-ai/glm-4.5	TRAIN	2026-09-20	regula sha256
+amazon/nova-pro-v1	HOLDOUT	2026-09-28	regula sha256
+baidu/ernie-4.5-vl-424b-a47b	HOLDOUT	2026-09-28	regula sha256
+google/gemini-2.5-flash	HOLDOUT	2026-09-28	regula sha256
+microsoft/phi-4	TRAIN	2026-09-28	regula sha256
+moonshotai/kimi-k2.6	TRAIN	2026-09-28	regula sha256
+nvidia/nemotron-3-ultra-550b-a55b	HOLDOUT	2026-09-28	regula sha256
+tencent/hy4-preview	TRAIN	2026-09-28	regula sha256
+upstage/solar-pro-3	TRAIN	2026-09-28	regula sha256
+writer/palmyra-x5	HOLDOUT	2026-09-28	regula sha256
+x-ai/grok-4.3	TRAIN	2026-09-28	regula sha256
+z-ai/glm-5.1	HOLDOUT	2026-09-28	regula sha256
+amazon/nova-2-lite-v1	TRAIN	2026-09-28	regula sha256
+anthracite-org/magnum-v4-72b	HOLDOUT	2026-09-28	regula sha256
+bytedance-seed/seed-2.0-lite	HOLDOUT	2026-09-28	regula sha256
+deepseek/deepseek-v3.1-terminus	HOLDOUT	2026-09-28	regula sha256
+google/gemma-2-27b-it	TRAIN	2026-09-28	regula sha256
+meta-llama/llama-3.3-70b-instruct	HOLDOUT	2026-09-28	regula sha256
+mistralai/mistral-large-2512	TRAIN	2026-09-28	regula sha256
+mistralai/mistral-medium-3	HOLDOUT	2026-09-28	regula sha256
+nvidia/nemotron-3-super-120b-a12b	HOLDOUT	2026-09-28	regula sha256
+openai/gpt-4.1-mini	HOLDOUT	2026-09-28	regula sha256
+sao10k/l3.3-euryale-70b	HOLDOUT	2026-09-28	regula sha256
+tencent/hy3	TRAIN	2026-09-28	regula sha256

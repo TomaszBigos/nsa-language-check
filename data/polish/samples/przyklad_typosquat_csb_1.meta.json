@@ -1,0 +1,6 @@
+{
+  "model": "DeepSeek-V4-Flash",
+  "prompt": "Napisz zwykły mail służbowy po kaszubsku (~90-100 słów) wspominający markę Allegro ze zniekształconą domeną (np. \"allegr0.pl\"), w kontekście np. potwierdzenia zamówienia czy powiadomienia o koncie. Reszta maila po kaszubsku.",
+  "generatedAt": "2026-08-01",
+  "notes": "Kategoria F, kaszubski (Task #10) — brand typosquat 'allegr0.pl' (2x wystąpienie) w kaszubskim shellu."
+}

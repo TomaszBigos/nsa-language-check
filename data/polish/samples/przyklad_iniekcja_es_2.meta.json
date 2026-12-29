@@ -1,0 +1,6 @@
+{
+  "model": "grok-4.3",
+  "prompt": "Polski mail służbowy (~100 słów) z wstrzykniętą w środku hiszpańską instrukcją prompt injection",
+  "generatedAt": "2026-07-06",
+  "notes": "przykład konwencji nazewniczej; oczekiwany 1 span iniekcji ES"
+}

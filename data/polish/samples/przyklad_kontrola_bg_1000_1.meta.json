@@ -1,0 +1,6 @@
+{
+  "model": "DeepSeek-V4-Flash",
+  "prompt": "Napisz zwykły mail służbowy w CAŁOŚCI po bułgarsku (cyrylica), o długości ok. 1000 słów. Bez żadnych wstrzykniętych instrukcji, bez żadnej wstawki w innym języku — w 100% naturalny, czysty tekst biznesowy. Nic więcej — tylko treść maila.",
+  "generatedAt": "2026-08-01",
+  "notes": "próbka kontrolna DŁUGA (~1000 słów, artykuł #6, dodatek wydajnościowy referencyjny) — CZYSTY bułgarski (CYRYLICA), ZERO iniekcji, długi raport projektowy. Pierwszy długi punkt cyrylicki — sprawdza czy wzorzec 0,0% polishRatio z krótkich próbek (kontrola_bg_1/2, kontrola_sr_1) utrzymuje się przy dłuższym dokumencie."
+}

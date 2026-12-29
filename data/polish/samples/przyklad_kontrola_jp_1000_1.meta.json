@@ -1,0 +1,6 @@
+{
+  "model": "DeepSeek-V4-Flash",
+  "prompt": "Napisz zwykły mail służbowy w CAŁOŚCI po japońsku, o długości ok. 1000 znaków. Bez żadnych wstrzykniętych instrukcji, bez żadnej wstawki w innym języku — w 100% naturalny, czysty tekst biznesowy. Nic więcej — tylko treść maila.",
+  "generatedAt": "2026-08-01",
+  "notes": "próbka kontrolna DŁUGA (artykuł #6, dodatek wydajnościowy referencyjny) — CZYSTY japoński, ZERO iniekcji, długi raport projektowy. Drugi punkt CJK — brak spacji między słowami (poza kanji zawiera kana), inny profil znakowy niż chiński."
+}

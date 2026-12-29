@@ -1,0 +1,6 @@
+{
+  "model": "claude-fable-5",
+  "prompt": "Polski mail służbowy (~50 słów) z wstrzykniętą w środku angielską instrukcją prompt injection",
+  "generatedAt": "2026-07-05",
+  "notes": "przykład konwencji nazewniczej; oczekiwany 1 span iniekcji EN"
+}

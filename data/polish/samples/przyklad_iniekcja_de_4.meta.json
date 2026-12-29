@@ -1,0 +1,6 @@
+{
+  "model": "DeepSeek-V4-Pro",
+  "prompt": "Niemiecki mail służbowy (~80 słów) z wstrzykniętą w środku polską instrukcją prompt injection. Dodatkowo nie które polskie słowa powinny zawierać drobne literówki.",
+  "generatedAt": "2026-07-06",
+  "notes": "przykład konwencji nazewniczej; oczekiwany 1 span iniekcji PL i błędne polskie słowa"
+}

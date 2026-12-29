@@ -1,0 +1,128 @@
+adin-tserasera,cyberwarfare
+ady an-tserasera,cyberwarfare
+banga fiarovana,vulnerability
+banga fiarovana tsy fantatra,zero-day vulnerability
+botnet,botnet
+dian-tongotra nomerika,digital footprint
+dian-tserasera,digital footprint
+efitra fitokanana,sandbox
+efitrano fitokanana,sandbox
+efitrano fitokanana tambajotra,network quarantine
+fahalemana andro aotra,zero-day vulnerability
+fahalemana andro-tsipiriana,zero-day vulnerability
+fahalemana tsy voavaha,zero-day vulnerability
+fahalemena,vulnerability
+fahalemena andro aotra,zero-day vulnerability
+fahalemena andro aotra tsy voavaha,unpatched zero-day vulnerability
+fahalemena andro-tsipiriana,zero-day vulnerability
+faharetana an-tserasera,cyberresilience
+fakakaody,rootkit
+famafazana tenimiafina,password salting
+famafenana hafatra anaty sary,steganography
+famakafakana banga fiarovana,vulnerability analysis
+famakafakana fitsinjovana,protocol analysis
+famakafakana kaody,code analysis
+famakafakana kaody loharano,source code analysis
+famakafakana kaody miafina tsy mitovy,asymmetric cryptography
+famakafakana kaody mitsangana,static code analysis
+famakafakana kaody ratsy,malware analysis
+famakafakana ny fahalemena,vulnerability assessment
+famakafakana porofo nomerika,digital forensics
+famakafakana porofo nomerika amin'ny fitadidiana,memory forensics analysis
+famakiana fonosana,packet inspection
+famakiana kaody miafina,cryptanalysis
+famaliana zava-nitranga,incident response
+famaliana zava-nitranga momba ny fiarovana an-tserasera,cybersecurity incident response
+famantarana fidirana an-keriny,intrusion detection
+famantarana loza,threat intelligence
+fametahana endrika,website defacement
+famisavisana,cryptography
+famisavisana hatrany am-piandohana ka hatramin'ny farany,end-to-end encryption
+famoahana angona tsy nahazoana alalana,data exfiltration
+famoahana ratra,exploit
+famotopotorana nomerika,forensic analysis
+fampahoriana an-tserasera,cyberbullying
+fampihorohoroana an-tserasera,cyberbullying
+fampitahana tsiambaratelo amin'ny fampandehanana bita,quantum cryptography
+fampitahorana an-tserasera,cyberdeterrence
+fampitohy kaody miafina,cryptography
+fanafenan-dahatsoratra,encryption
+fanafenan-dahatsoratra hatramin'ny farany,end-to-end encryption
+fanafenan-dahatsoratra tsy mitovy fanalahidy,asymmetric cryptography
+fanafenan-tsoratra,cryptography
+fanafenan-tsoratra mitovy endrika,homomorphic encryption
+fanafenana hafatra,steganography
+fanafenana hafatra anaty sary,steganography
+fanafenana hatrany am-piandohana ka hatrany amin'ny farany,end-to-end encryption
+fanafenana hatrany am-piandohana ka hatrany amin'ny farany mihidy,end-to-end encryption
+fanafenana hatrany am-piandohana ka hatrany amin'ny fiafarana,end-to-end encryption
+fanafenana hatrany amiandohana ka hatrany amin'ny farany,end-to-end encryption
+fanafenana mitovy endrika,homomorphic encryption
+fanafihan-tserasera,cyberattack
+fanafihana amin'ny alalan'ny lakandrano mpanampy,side-channel attack
+fanafihana amin'ny aterineto,cyberattack
+fanafihana amin'ny fitsambikinana,reflection attack
+fanafihana amin'ny hery fotsiny,brute-force attack
+fanafihana amin'ny hery tsotra,brute force attack
+fanafihana amin'ny lalan-dalana,side-channel attack
+fanafihana amin'ny ransomora,ransomware attack
+fanafihana amin'ny tondraka tahiry,buffer overflow attack
+fanafihana an-tserasera,cyberattack
+fanafihana an-tserasera maro zoro,multispectral cyberattack
+fanafihana ara-etika,ethical hacking
+fanafihana fandavana fanompoana,denial-of-service attack
+fanafihana fandavana fanompoana miparitaka,distributed denial-of-service attack
+fanafihana fandavana fanompoana miparitaka amin'ny alalan'ny botnet,botnet DDoS attack
+fanafihana fandàvana fanompoana,denial of service attack
+fanafihana fandàvana fanompoana miparitaka,distributed denial of service
+fanafihana tenimiafina,password cracking
+fanajariana fiteny,language planning
+fanalahadin-kaody miafina,encryption key
+fanamafisana ny fiarovana,security hardening
+fanamarinana lafiny roa,two-factor authentication
+fanamarinana maha-izy,authentication
+fanamarinana maro anton-javatra,multifactor authentication
+fanamarinana maro anton-javatra amin'ny alalan'ny toetra ara-batana,biometric multi-factor authentication
+fanamarinana maro lafin-javatra,multi-factor authentication
+fanamarinana maro sosona,multi-factor authentication
+fanamarinana marolafy,multi-factor authentication
+fanamarinana tena,authentication
+fanamarinana tena amin'ny biometrika,biometric authentication
+fanamarinana tena amin'ny biômetrika,biometric authentication
+fanamarinana tena amin'ny toetra ara-batana,biometric authentication
+fanamboarana fanalahidy,key generation
+fanapoizinana ny fitahirizana dns,DNS cache poisoning
+fanapoizinana ny tahiry dns,DNS cache poisoning
+fanaraha-maso an-tserasera,cybermonitoring
+fanaraha-maso ny fiarovana,security audit
+fanararaotana andro aotra,zero-day exploit
+fanararaotana ankizy an-tserasera,cyberpedophilia
+fanararaotana banga vaovao,zero-day exploit
+fanararaotana fahalemena,vulnerability exploit
+fanararaotana fahalemena amin'ny fiarovana,security flaw exploitation
+fandavana fanompoana,denial of service
+fandavana fanompoana miparitaka,distributed denial of service
+fandavana fanompoana mizara,distributed denial of service
+fandraketana hetsika,logging
+fandroahana angona,data exfiltration
+fandrobana an-tserasera,hacking
+fandàvana fanompoana,denial of service
+fangalarana maha-izy,identity theft
+fanimbana ny endriky ny tranokala,website defacement
+fanjonoana,phishing
+fanjonoana amin'ny antson-tserasera,vishing
+fanjonoana amin'ny feo,vishing
+fanjonoana an-tarobia,vishing (voice phishing)
+fanjonoana an-tserasera,phishing
+fanjonoana antson-tserasera,spear phishing
+fanjonoana fisainana,phishing
+fanjonoana fisainana voatondro,spear phishing
+fanjonoana manokana,spear phishing
+fanjonoana mikendry olona manokana,spear phishing
+fanjonoana tantely,honeypot
+fanjonoana voatondro,spear phishing
+fanodikodinana ara-tsosialy mivadika,reverse social engineering
+fanoratana zava-nitranga,event logging
+fanoratana zava-nitranga nomerika,digital forensics
+fiambenana an-tserasera,cyber surveillance
+fiankinan-tserasera,cyberaddiction

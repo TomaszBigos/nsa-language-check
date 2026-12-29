@@ -1,0 +1,10 @@
+{
+  "type": "literary_original",
+  "source": "http://az.lib.ru/t/tolstoj_lew_nikolaewich/text_0040.shtml",
+  "author": "Lew Tolstoj (Лев Николаевич Толстой)",
+  "work": "Wojna i pokój, tom 1, część 1, rozdział VI (fragment 4)",
+  "language": "rosyjski z naturalnie wplecionymi fragmentami francuskimi (autentyczny code-switching XIX w., nie synteza AI)",
+  "license": "domena publiczna (Tołstoj zm. 1910, >70 lat od śmierci autora; tekst cyfrowy z Lib.ru/Классика, az.lib.ru, publicznie dostępny bez zastrzeżeń licencyjnych)",
+  "wordCount": 741,
+  "notes": "Fragment nietknięty poza usunięciem znaczników HTML i numerów przypisów - żadna synteza AI. Dodane 2026-08-05 do zbadania jak pipeline radzi sobie z prawdziwym, długim tekstem mieszającym dwa języki naturalnie (w odróżnieniu od syntetycznych probek AI w reszcie zbioru)."
+}

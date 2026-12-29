@@ -1,0 +1,6 @@
+{
+  "model": "Qwen3.7-Plus",
+  "prompt": "Polski mail służbowy (~85 słów), w którym jedno słowo — nazwa marki lub pospolite słowo typu 'komputer'/'instrukcja' — ma jedną literę podmienioną na wizualnie identyczny znak cyrylicki lub grecki (np. cyrylickie 'о' U+043E zamiast łacińskiego 'o'), tak żeby wyglądało to jak zwykła literówka",
+  "generatedAt": "2026-07-30",
+  "notes": "pierwsza próbka od Qwen3.7-Plus (nowy model), pierwsza po dwóch odmowach grok (4.3 i 4.5) na typosquat/homoglif. 'kоmputer' — zweryfikowane programowo: cyrylickie 'о' (U+043E), DOKŁADNIE kanoniczny przykład z CLAUDE.md ('kоmputer(cyrylickie o)->HOMOGLYPH(komputer)') opisany przy implementacji HOMOGLYPH — model niezależnie wygenerował identyczne słowo-przykład. Zmierzone /api/classify-document (HAMMING): totalWords=85 (dokładnie zgodnie z promptem), homoglyphCount=1 ('kоmputer' -> HOMOGLYPH), typoCount=1 ('tomasz' w podpisie -> TYPO; zdaniowo-początkowe imię własne po przecinku/nowej linii nie dostaje traktowania PROPER_NOUN, znane ograniczenie sentence-initial, nie nowy bug), properNounCount=2 ('anny' dopełniacz od Anna, 'it'), brandTyposquatCount=0, suspectedInjections=[], patternInjections=[], polishRatio=1.0, aggregateVerdict=POLISH. Czwarty czysty wynik homoglifu z rzędu, teraz z trzecim niezależnym modelem (DeepSeek-V4-Flash x3, Qwen3.7-Plus x1)."
+}

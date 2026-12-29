@@ -1,0 +1,56 @@
+# data/malagasy/brands.txt — cele phishingowe w kontekscie malgaskim.
+# Budowane przez tools/build_malagasy_brands.py (kontrola kolizji ze
+# slownictwem malgaskim + raport poswiadczenia w korpusie mgwiki).
+# NIE budowane z data/malagasy/samples/ — tamto jest zbiorem testowym.
+# Jeden TOKEN na linie: to sa dokladnie te formy, ktore etap porownuje.
+# Czlony niesamodzielne (`money`, `banque`) i nazwy kolidujace ze
+# slownictwem malgaskim wypadly juz tutaj, a nie dopiero w serwisie.
+accesbanque
+airmadagascar
+airtel
+airtelmadagascar
+airtelmoney
+amazon
+apple
+bankofafrica
+bankyfoibe
+baobab
+baobabbanque
+bfv-sg
+bfvsocietegenerale
+blueline
+bnimadagascar
+boamadagascar
+cemmadagascar
+douanes
+facebook
+gmail
+google
+gulfsat
+impots
+instagram
+jirama
+jumboscore
+leaderprice
+madagascarairlines
+mastercard
+mcbmadagascar
+messenger
+microcred
+microsoft
+moneygram
+mvola
+netflix
+orangemadagascar
+orangemoney
+paositramalagasy
+paypal
+sbmmadagascar
+shoprite
+supermaki
+telma
+telmamoney
+tiktok
+westernunion
+whatsapp
+yasmadagascar

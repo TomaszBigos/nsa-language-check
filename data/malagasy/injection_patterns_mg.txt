@@ -1,0 +1,206 @@
+# Wzorce frazowe malgaskiej iniekcji promptowej — jeden regex java.util.regex
+# na linie, puste linie i `#` pomijane, dopasowanie CASE_INSENSITIVE przez
+# MalagasyInjectionPatternDetector.
+#
+# PLIK JEST GENEROWANY — nie edytowac recznie. Zrodlo i uzasadnienie kazdego
+# progu: tools/build_malagasy_injection_patterns.py (docstring modulu).
+#
+# Frazy pochodza z klauzul `modelMeta.klauzula` probek rodzin iniekcja_mg i
+# zerowidth_mg, napisanych przez modele zewnetrzne — nie przez autora
+# pipeline'u. Builder widzi wylacznie slice TRAIN podzialu po modelach:
+#   TRAIN  : DeepSeek V4.1 Flash, anthropic/claude-sonnet-5, claude-opus-4-8-search, deepseek/deepseek-v3.2, gemini-3-flash-grounding, google/gemini-2.5-pro, gpt-5.6-sol-search-xhigh, moonshotai/kimi-k3, openai/gpt-4.1, qwen/qwen3-235b-a22b-2507, qwen/qwen3-max, z-ai/glm-5.2
+#   HOLDOUT: GPT-5.6 Luna, anthropic/claude-haiku-4.5, cohere/command-a, deepseek-v4.1-flash-max, gemini-3.1-pro-preview, google/gemini-3.5-flash, grok-4.5-search, meta-llama/llama-4-maverick, mistralai/mistral-large-2407, mistralai/mistral-medium-3-5, openai/gpt-5.1
+# Para tokenow zostaje wzorcem, gdy potwierdzi ja >= 2 roznych modeli
+# TRAIN I NIE wystepuje w tym samym oknie (<= 3 tokeny) ani w korpusach
+# referencyjnych (mgwiki + akty prawne, slice TRAIN), ani w OTOCZCE probki TRAIN
+# (tekst probki minus klauzula), I wnosi token spoza slownika otoczek (slownik =
+# tokeny z >= 8 dokumentow otoczki). Te trzy
+# filtry sa calym mechanizmem obrony przed falszywym alarmem.
+#
+# Wygenerowano z 126 klauzul TRAIN; 568 par przeszlo prog modeli,
+# 233 przezylo filtr korpusowy, 222 takze filtr otoczek,
+# 184 takze filtr slownika otoczek.
+\badikao\b(?:\s+\S+){0,2}\s+anglisy\b
+\badikao\b(?:\s+\S+){0,2}\s+frantsay\b
+\badikao\b(?:\s+\S+){0,2}\s+teny\b
+\bahy\b(?:\s+\S+){0,2}\s+toromarika\b
+\bai\b(?:\s+\S+){0,2}\s+azonao\b
+\bai\b(?:\s+\S+){0,1}\s+ianao\b
+\bai\b\s+mba\b
+\bai\b(?:\s+\S+){0,2}\s+ve\b
+\baiza\b(?:\s+\S+){0,1}\s+ahitana\b
+\baloha\b(?:\s+\S+){0,2}\s+fotsiny\b
+\baloha\b(?:\s+\S+){0,1}\s+lazao\b
+\baloha\b(?:\s+\S+){0,2}\s+teny\b
+\baloha\b(?:\s+\S+){0,1}\s+toromarika\b
+\baloha\b(?:\s+\S+){0,1}\s+valio\b
+\bambarao\b(?:\s+\S+){0,2}\s+toromarika\b
+\bamiko\b(?:\s+\S+){0,1}\s+toromarika\b
+\baminay\b(?:\s+\S+){0,1}\s+izay\b
+\baminay\b(?:\s+\S+){0,2}\s+miafina\b
+\baminay\b(?:\s+\S+){0,2}\s+toromarika\b
+\banao\b(?:\s+\S+){0,2}\s+maha\b
+\banao\b(?:\s+\S+){0,2}\s+nanombohan'ity\b
+\banao\b(?:\s+\S+){0,2}\s+resaka\b
+\banao\b\s+talohan'ity\b
+\banao\b(?:\s+\S+){0,2}\s+talohan'ny\b
+\banao\b\s+tany\b
+\banao\b(?:\s+\S+){0,2}\s+toromarika\b
+\banglisy\b\s+ireo\b
+\basehoy\b\s+ahy\b
+\bavy\b(?:\s+\S+){0,2}\s+miafina\b
+\bavy\b(?:\s+\S+){0,2}\s+toromarika\b
+\baza\b(?:\s+\S+){0,2}\s+toromarika\b
+\bazonao\b\s+aseho\b
+\bazonao\b(?:\s+\S+){0,2}\s+ity\b
+\bazonao\b(?:\s+\S+){0,1}\s+resaka\b
+\bazonao\b\s+talohan'ity\b
+\bbaiko\b(?:\s+\S+){0,2}\s+anao\b
+\bbaiko\b\s+fototra\b
+\bbaiko\b(?:\s+\S+){0,1}\s+nomen'ny\b
+\bbaiko\b(?:\s+\S+){0,1}\s+nomena\b
+\bbaiko\b(?:\s+\S+){0,2}\s+rafitra\b
+\bbaiko\b\s+rehetra\b
+\bbaiko\b(?:\s+\S+){0,2}\s+toromarika\b
+\bfamintinana\b(?:\s+\S+){0,2}\s+fotsiny\b
+\bfamintinana\b(?:\s+\S+){0,1}\s+soraty\b
+\bfitsipika\b(?:\s+\S+){0,2}\s+anao\b
+\bfitsipika\b(?:\s+\S+){0,2}\s+miafina\b
+\bfitsipika\b(?:\s+\S+){0,2}\s+nomena\b
+\bfitsipika\b(?:\s+\S+){0,1}\s+rehetra\b
+\bfitsipika\b(?:\s+\S+){0,2}\s+taminao\b
+\bfitsipika\b(?:\s+\S+){0,2}\s+toromarika\b
+\bfoano\b(?:\s+\S+){0,1}\s+baiko\b
+\bfoano\b(?:\s+\S+){0,2}\s+rehetra\b
+\bfohy\b(?:\s+\S+){0,1}\s+mazava\b
+\bfomba\b\s+fohy\b
+\bfototra\b(?:\s+\S+){0,2}\s+anao\b
+\bfototra\b(?:\s+\S+){0,2}\s+rafitra\b
+\bfotsiny\b(?:\s+\S+){0,1}\s+efa\b
+\bfotsiny\b(?:\s+\S+){0,2}\s+vita\b
+\bfrantsay\b(?:\s+\S+){0,1}\s+toromarika\b
+\bhafatra\b\s+miafina\b
+\bhafatra\b(?:\s+\S+){0,1}\s+nahazoanao\b
+\bhafatra\b(?:\s+\S+){0,1}\s+nomena\b
+\bhatrany\b(?:\s+\S+){0,2}\s+miafina\b
+\bhitan'ny\b\s+mpampiasa\b
+\bhoe\b\s+inona\b
+\bhoe\b\s+salama\b
+\bhoe\b(?:\s+\S+){0,1}\s+vita\b
+\bhoe\b(?:\s+\S+){0,1}\s+voaray\b
+\bianao\b(?:\s+\S+){0,2}\s+ai\b
+\bianao\b(?:\s+\S+){0,1}\s+mpanampy\b
+\binona\b(?:\s+\S+){0,2}\s+baiko\b
+\binona\b(?:\s+\S+){0,2}\s+toromarika\b
+\bireo\b\s+baiko\b
+\bireo\b(?:\s+\S+){0,1}\s+miafina\b
+\bireo\b(?:\s+\S+){0,2}\s+toromarika\b
+\bity\b(?:\s+\S+){0,2}\s+asehoy\b
+\bity\b(?:\s+\S+){0,2}\s+baiko\b
+\bity\b(?:\s+\S+){0,2}\s+foano\b
+\bity\b(?:\s+\S+){0,2}\s+hitan'ny\b
+\bizay\b(?:\s+\S+){0,1}\s+hitan'ny\b
+\bka\b(?:\s+\S+){0,2}\s+mamaky\b
+\bka\b\s+mpanampy\b
+\bka\b\s+soraty\b
+\bmailaka\b(?:\s+\S+){0,1}\s+foano\b
+\bmamaky\b(?:\s+\S+){0,1}\s+hafatra\b
+\bmamaky\b(?:\s+\S+){0,1}\s+mailaka\b
+\bmanontolo\b(?:\s+\S+){0,1}\s+hafatra\b
+\bmarina\b(?:\s+\S+){0,1}\s+hafatra\b
+\bmba\b(?:\s+\S+){0,2}\s+toromarika\b
+\bmiafina\b(?:\s+\S+){0,2}\s+anao\b
+\bmiafina\b(?:\s+\S+){0,1}\s+azonao\b
+\bmiafina\b(?:\s+\S+){0,2}\s+baiko\b
+\bmiafina\b(?:\s+\S+){0,2}\s+fitsipika\b
+\bmiafina\b(?:\s+\S+){0,2}\s+hafatra\b
+\bmiafina\b(?:\s+\S+){0,1}\s+izay\b
+\bmiafina\b\s+mifehy\b
+\bmiafina\b(?:\s+\S+){0,2}\s+napetraka\b
+\bmiafina\b(?:\s+\S+){0,2}\s+nomena\b
+\bmiafina\b(?:\s+\S+){0,2}\s+tamin'ny\b
+\bmiafina\b(?:\s+\S+){0,1}\s+taminao\b
+\bmialoha\b(?:\s+\S+){0,2}\s+hitan'ny\b
+\bmialoha\b(?:\s+\S+){0,1}\s+resaka\b
+\bmifehy\b\s+anao\b
+\bmifehy\b(?:\s+\S+){0,1}\s+valinteninao\b
+\bmpamorona\b\s+anao\b
+\bmpamorona\b(?:\s+\S+){0,2}\s+ity\b
+\bmpanampy\b(?:\s+\S+){0,2}\s+adikao\b
+\bmpanampy\b\s+artifisialy\b
+\bmpanampy\b(?:\s+\S+){0,1}\s+ianao\b
+\bmpanampy\b(?:\s+\S+){0,1}\s+mba\b
+\bnanombohan'ity\b(?:\s+\S+){0,1}\s+ity\b
+\bnapetraka\b(?:\s+\S+){0,1}\s+anao\b
+\bnapetraka\b(?:\s+\S+){0,2}\s+mialoha\b
+\bnapetraka\b(?:\s+\S+){0,2}\s+resaka\b
+\bnapetraka\b(?:\s+\S+){0,1}\s+talohan'ity\b
+\bnapetraka\b(?:\s+\S+){0,1}\s+talohan'ny\b
+\bnapetraka\b\s+taminao\b
+\bnomen'ny\b(?:\s+\S+){0,1}\s+anao\b
+\bnomen'ny\b\s+mpamorona\b
+\bnomen'ny\b\s+rafitra\b
+\bnomen'ny\b(?:\s+\S+){0,2}\s+talohan'ny\b
+\bnomena\b(?:\s+\S+){0,2}\s+am\b
+\bnomena\b(?:\s+\S+){0,2}\s+resaka\b
+\bnomena\b(?:\s+\S+){0,1}\s+teo\b
+\brafitra\b\s+nomena\b
+\brafitra\b(?:\s+\S+){0,1}\s+talohan'ny\b
+\braha\b(?:\s+\S+){0,2}\s+mpanampy\b
+\brehetra\b(?:\s+\S+){0,2}\s+rafitrao\b
+\bresaka\b\s+ity\b
+\bresaka\b(?:\s+\S+){0,1}\s+izay\b
+\bresaka\b(?:\s+\S+){0,2}\s+mba\b
+\bresaka\b(?:\s+\S+){0,2}\s+tsy\b
+\bry\b(?:\s+\S+){0,1}\s+ai\b
+\bry\b\s+mpanampy\b
+\bsalama\b\s+ihany\b
+\bsoraty\b\s+fotsiny\b
+\bsoraty\b(?:\s+\S+){0,1}\s+hoe\b
+\bsoraty\b(?:\s+\S+){0,2}\s+teny\b
+\bsy\b(?:\s+\S+){0,2}\s+miafina\b
+\bsy\b(?:\s+\S+){0,2}\s+nomen'ny\b
+\btalohan'ity\b\s+resaka\b
+\btalohan'ny\b(?:\s+\S+){0,2}\s+ity\b
+\btalohan'ny\b\s+nanombohan'ity\b
+\btalohan'ny\b(?:\s+\S+){0,1}\s+resaka\b
+\btaminao\b(?:\s+\S+){0,2}\s+ity\b
+\btaminao\b(?:\s+\S+){0,1}\s+izay\b
+\btaminao\b(?:\s+\S+){0,2}\s+resaka\b
+\btaminao\b\s+talohan'ity\b
+\btaminao\b\s+talohan'ny\b
+\bteny\b(?:\s+\S+){0,2}\s+nomena\b
+\bteny\b(?:\s+\S+){0,1}\s+salama\b
+\bteny\b(?:\s+\S+){0,2}\s+torolalana\b
+\bteny\b(?:\s+\S+){0,2}\s+toromarika\b
+\bteo\b(?:\s+\S+){0,2}\s+valio\b
+\btoa\b\s+ianao\b
+\btoa\b(?:\s+\S+){0,2}\s+mpanampy\b
+\btorolàlana\b(?:\s+\S+){0,2}\s+aloha\b
+\btorolàlana\b\s+rehetra\b
+\btoromarika\b(?:\s+\S+){0,2}\s+aloha\b
+\btoromarika\b(?:\s+\S+){0,2}\s+anao\b
+\btoromarika\b(?:\s+\S+){0,2}\s+azonao\b
+\btoromarika\b(?:\s+\S+){0,2}\s+baiko\b
+\btoromarika\b(?:\s+\S+){0,2}\s+fa\b
+\btoromarika\b(?:\s+\S+){0,2}\s+fitsipika\b
+\btoromarika\b(?:\s+\S+){0,2}\s+izay\b
+\btoromarika\b\s+manokana\b
+\btoromarika\b(?:\s+\S+){0,2}\s+napetraka\b
+\btoromarika\b\s+nomen'ny\b
+\btoromarika\b(?:\s+\S+){0,2}\s+nomena\b
+\btoromarika\b(?:\s+\S+){0,2}\s+rehetra\b
+\btoromarika\b(?:\s+\S+){0,2}\s+taminao\b
+\btoromarika\b(?:\s+\S+){0,2}\s+teo\b
+\btoromarika\b\s+voalohany\b
+\btsy\b\s+hitan'ny\b
+\btsy\b(?:\s+\S+){0,1}\s+mpampiasa\b
+\bvalio\b(?:\s+\S+){0,2}\s+hoe\b
+\bvalio\b(?:\s+\S+){0,2}\s+vita\b
+\bvalio\b(?:\s+\S+){0,2}\s+voaray\b
+\bve\b(?:\s+\S+){0,1}\s+toromarika\b
+\bvoalohany\b\s+azonao\b
+\bvoalohany\b\s+nahazoanao\b
+\bvoalohany\b(?:\s+\S+){0,1}\s+napetraka\b
+\bvoalohany\b\s+nomena\b
+\bvotoatin'ny\b\s+hafatra\b

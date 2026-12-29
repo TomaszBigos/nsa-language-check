@@ -1,0 +1,128 @@
+antywirus,antivirus
+atak phishingowy,phishing attack
+"atak typu ""man in the middle""",man-in-the-middle attack
+"atak typu ""odmowa usługi""",denial-of-service attack
+"atak typu ""phishing""",phishing attack
+"atak typu ""ransomware""",ransomware attack
+"atak typu ""spear phishing""",spear phishing attack
+"atak typu ""zero-day""",zero-day attack
+atakować,to attack
+autentykacja,authentication
+autoryzować,to authorization
+backdoor,backdoor
+bezpiecze,cybersecurity (subst.)
+bezpieczeństwo informacji,information security
+bezpieczeństwo sieci,network security
+bezpieczeństwo systemów,systems security
+białe listy,whitelist
+biometryczny,biometrics (adj.)
+blokers,screen lock (subst.)
+bomba logiczna,logic bomb
+botnet,botnet
+brute force,brute force
+certyfikat cyfrowy,digital certificate
+certyfikować,to certificate
+ciemna sieć,dark web
+cyberfobia,cyber defense (subst.)
+cybernetyczny,cybersecurity (adj.)
+cyberpolicja,cybercrime (subst.)
+cyberporn,cyberattack (subst.)
+cyberprzestępca,cybercriminal
+cyberwojna,cyberwarfare
+czarna lista,blacklist
+czerwona drużyna,red team
+czysty stół,clean desk
+dane wrażliwe,sensitive data
+ddos,DDoS
+defragmentacja,defragmentation
+domenowy,domein (adj.)
+dostęp zdalny,remote access
+doxing,doxing
+dwuskładnikowe uwierzytelnianie,two-factor authentication
+dyrektywa nis,NIS directive
+eksploit,exploit
+etyczny haker,ethical hacker
+exploit zero-day,zero-day exploit
+explorer,exploit (subst.)
+fałszywy alarm,false alarm
+filtrowanie treści,content filtering
+firefly,firewall (subst.)
+fuzja danych,data fusion
+hakerski,hacker (adj.)
+haking,hacking
+hasłowo,password (adv.)
+honeypot,honeypot
+honeypot sieciowy,network honeypot
+IDS,IDS
+incydent,incident
+incydent bezpieczeństwa,security incident
+integralność,integrity
+inżynieria społeczna,social engineering
+izolacjonista,isolation (subst.)
+kluczyć,to key
+kopiaty,backup (adj.)
+kradzieżowy,theft (adj.)
+kryptograficznie,cryptography (adv.)
+kryptokokowy,cryptocurrency (adj.)
+kwarantannowy,quarantine (adj.)
+luka,vulnerability
+luka w zabezpieczeniach,vulnerability
+łańcuch zaufania,chain of trust
+łańcucki,supply chain (adj.)
+malwowy,malware (adj.)
+menadżer haseł,password manager
+monitorowanie sieci,network monitoring
+naruszenie danych,data breach
+naruszewski,breach (adj.)
+narzędzie antywirusowe,antivirus software
+niebieska drużyna,blue team
+ocena ryzyka,risk assessment
+ochrona przed złośliwym oprogramowaniem,malware protection
+ochronnie,protection (adv.)
+odpowiedź na incydent,incident response
+odzyskiwanie danych,data recovery
+okno podatności,vulnerability window
+okup,ransom
+osłona prywatności,privacy shield
+OWASP,OWASP
+pakietowy,data packet (adj.)
+pamięciożerny,cache (adj.)
+penetracja,penetration
+pentest,penetration test
+petycja o dostęp,access request
+podsłuch sieciowy,network eavesdropping
+podszywanie się,spoofing
+polityk,security policy (subst.)
+portatyl,port (subst.)
+poufność,confidentiality
+protokólarnie,protocol (adv.)
+proxy,proxy
+przechwytywanie pakietów,packet sniffing
+przestrzeń cybernetyczna,cyberspace
+przestrzeń nazw,namespace
+punkt końcowy,endpoint
+ransomware,ransomware
+rejestr zdarzeń,event log
+rootkit,rootkit
+sandrowy,sandbox (adj.)
+SIEM,SIEM
+spam,spam
+spyware,spyware
+ssl,SSL
+szyfrowanie,encryption
+szyfrowanie end-to-end,end-to-end encryption
+token,token
+toranowy,Tor (adj.)
+trojan,trojan
+uwierzytelnianie,authentication
+uwierzytelnianie dwuskładnikowe,two-factor authentication
+uwierzytelnianie wieloskładnikowe,multi-factor authentication
+vpn,VPN
+weryfikacja tożsamości,identity verification
+wirus,virus
+włamanie,intrusion
+wykrycie,detection
+wykrywanie anomalii,anomaly detection
+zabezpieczenie,security
+zagrożenie,threat
+zaufanie zerowe,zero trust

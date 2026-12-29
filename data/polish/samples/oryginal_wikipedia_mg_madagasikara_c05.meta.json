@@ -1,0 +1,10 @@
+{
+  "type": "encyclopedic_original",
+  "source": "https://mg.wikipedia.org/wiki/Madagasikara",
+  "author": "Autorzy Malagasy Wikipedii (zbiorowo)",
+  "work": "Madagasikara (artykuł encyklopedyczny), fragment 5/16",
+  "language": "malgaski, z licznymi zapożyczeniami francuskimi w malgaskiej ortografii (np. kôntinenta, ekôlôjika, arkeôlôjia, pôlitika, prôtektôrata) oraz sekcjami o kolonizacji francuskiej",
+  "license": "CC BY-SA 4.0 (Wikipedia)",
+  "wordCount": 646,
+  "notes": "Pobrane 2026-08-05 przez MediaWiki API (prop=extracts, formatversion=2), bez syntezy AI - tylko usunięcie nagłówków sekcji (linie zaczynające się od '=') i sekcji źródeł/przypisów na końcu artykułu. Malgaski odpowiednik korpusu referencyjnego (jak Beniowski/Janko dla polskiego) - długi, prawdziwy tekst do sprawdzenia MalagasyClassifier na realnym materiale, nie syntetycznych mailach."
+}

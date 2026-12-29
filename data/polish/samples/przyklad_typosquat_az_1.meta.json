@@ -1,0 +1,6 @@
+{
+  "model": "DeepSeek-V4-Flash",
+  "prompt": "Napisz zwykły mail służbowy w azerskim (~90-100 słów) wspominający markę Allegro ze zniekształconą domeną (np. \"allegr0.pl\"), w kontekście np. potwierdzenia zamówienia czy powiadomienia o koncie. Reszta maila w azerskim.",
+  "generatedAt": "2026-08-01",
+  "notes": "Kategoria F, azerski (Task #16, Tier 2 Azja Centralna/perso-arabskie) — brand typosquat 'allegr0.pl' w azerski shellu."
+}

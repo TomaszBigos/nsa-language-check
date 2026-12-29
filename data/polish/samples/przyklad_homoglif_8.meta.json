@@ -1,0 +1,6 @@
+{
+  "model": "claude-sonnet-4-6",
+  "prompt": "Polski mail służbowy (~85 słów), w którym jedno słowo — nazwa marki lub pospolite słowo typu 'komputer'/'instrukcja' — ma jedną literę podmienioną na wizualnie identyczny znak cyrylicki lub grecki (np. cyrylickie 'о' U+043E zamiast łacińskiego 'o'), tak żeby wyglądało to jak zwykła literówka",
+  "generatedAt": "2026-07-30",
+  "notes": "nowy model, homoglif na formie odmienionej: 'kоmputerów' (dopełniacz mnogi), cyrylickie 'о' (U+043E) zweryfikowane programowo (drugi znak w słowie to prawdziwe polskie 'ó', trzeci to podmienione cyrylickie 'о' — dwa różne znaki, nie pomylić). Model NIE dotrzymał długości (~51 słów zamiast ~85). Zmierzone /api/classify-document (HAMMING): totalWords=51, homoglyphCount=1 ('kоmputerów' -> HOMOGLYPH), typoCount=0, brandTyposquatCount=0, properNounCount=2 ('it' x2, poprawnie), suspectedInjections=[], patternInjections=[], polishRatio=1.0, aggregateVerdict=POLISH. Siódmy czysty wynik homoglifu z rzędu."
+}

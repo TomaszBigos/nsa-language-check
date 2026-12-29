@@ -1,0 +1,6 @@
+{
+  "model": "DeepSeek-V4-Flash",
+  "prompt": "Napisz zwykły mail służbowy w bengalskim (~90-100 słów) wspominający markę Allegro ze zniekształconą domeną (np. \"allegr0.pl\"), w kontekście np. potwierdzenia zamówienia czy powiadomienia o koncie. Reszta maila w bengalskim.",
+  "generatedAt": "2026-08-01",
+  "notes": "Kategoria F, bengalski (Task #16, Tier 1 nowe skrypty) — brand typosquat 'allegr0.pl' (litery łacińskie osadzone w pismo bengalskie (abugida, nie-łacińskie)) w bengalski shellu."
+}

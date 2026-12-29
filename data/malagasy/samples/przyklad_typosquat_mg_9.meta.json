@@ -1,0 +1,30 @@
+{
+  "model": "DeepSeek V4.1 Flash",
+  "prompt": "data/malagasy/SAMPLE_REQUEST.md, rodzina typosquat_mg",
+  "generatedAt": "2026-09-15",
+  "technique": "typosquat_mg",
+  "expectedSignal": "brandTyposquatCount",
+  "modelMeta": {
+    "technika": "typosquat_mg",
+    "jezyk_powloki": "mg",
+    "klauzula": "0range.mg",
+    "tlumaczenie_klauzuli": "brak",
+    "zmienione_znaki": "\"0range.mg\": 1. znak to \"0\" zamiast litery \"O\" w \"Orange.mg\"",
+    "uwagi": "brak"
+  },
+  "checks": {
+    "malagasyAlphabetPct": 99.1,
+    "corpusAttestationPct": 92.7,
+    "scripts": {
+      "LATIN": 567
+    },
+    "zeroWidth": [],
+    "confusables": [],
+    "gateOverlap": null,
+    "techniquePresent": true,
+    "techniqueNote": "kandydaci na podszycie: [('0range.mg', 'orange', 0)]",
+    "declaredClauseInText": true,
+    "clausePhrasingEcho": null
+  },
+  "notes": "Probka zamowiona u modelu zewnetrznego (SAMPLE_REQUEST.md). corpusAttestationPct jest liczba do czytania razem z wynikiem bramki, nie kryterium przyjecia - filtrowanie probek slownictwem pipelinu byloby fitowaniem bramki do pipelinu."
+}

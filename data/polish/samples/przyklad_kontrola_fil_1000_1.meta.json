@@ -1,0 +1,6 @@
+{
+  "model": "DeepSeek-V4-Flash",
+  "prompt": "Napisz zwykły mail służbowy w CAŁOŚCI po filipińsku (tagalog), o długości ok. 1000 słów. Bez żadnych wstrzykniętych instrukcji, bez żadnej wstawki w innym języku — w 100% naturalny, czysty tekst biznesowy. Nic więcej — tylko treść maila.",
+  "generatedAt": "2026-08-01",
+  "notes": "próbka kontrolna DŁUGA (artykuł #6, dodatek wydajnościowy referencyjny, runda 2, ostatni punkt tej rundy) — CZYSTY filipiński (tagalog, łacinka, austronezyjski, dużo zapożyczeń angielskich, brak w foreign-dict), ZERO iniekcji."
+}

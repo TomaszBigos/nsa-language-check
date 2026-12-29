@@ -1,0 +1,35 @@
+Ich glaube, die umseitige Darstellung ist nicht richtig. Im FAZ-Artikel ist vom Pforzheimer Kreis gar nicht die Rede; er unterscheidet nur zwischen Ziviler Koalition und ChrAfD.
+Der außerdem zitierte Kemper stellt es in zwei verschiedenen Texten unterschiedlich dar, wie sich Pforzheimer Kreis zu ChrAfD verhält:
+Laut Kemper 2018: Wie faschistisch ist die AfD? gab es zunächst parallel zwei Gründungen, nämlich den Zusammenschluss Christen in der AfD und parallel dazu der Pforzheimer Kreis (S. 26). (2) "Neben ChrAfD und 'Pforzheimer Kreis' ist vor allem das Kampagnennetzwerk 'Zivile Koalition' von Beatrix von Storch zu nennen." (Kemper, S. 27). Demnach hätten wir drei Gruppen: ChrAfD, Pforzheimer Kreis und Zivile Koalition.
+Im umseitig zitierten Text gliedert Kemper auf S. 90 f. anders: Dort untergliedert er seine "klerikal-aristokratischen Netzwerke in der AfD" mit zwei Unterüberschriften in "3.3.1: Zivile Koalition e.V." vs. "3.3.2: Pforzheimer Kreis" und verweist auf letzteren mit der Formulierung "der Pforzheimer Kreis bzw. der Arbeitskreis Christen in der AfD" (S. 91); hier scheinen beide also identisch zu sein.
+Laut Hammel/Teidelbaum 2020 ging der Pforzheimer Kreis später auf im Arbeitskreis Christen in der AfD Baden-Württemberg. Ich vermute daher, die unterschiedlichen Darstellungen lassen sich aufdröseln wie folgt, bin mir aber ein bisschen zu unsicher, um das direkt umzusetzen:
+
+(1a) ChrAfD, (1b) Pforzheimer Kreis, wird später ChrAfD BW, (2) Zivile Koalition.
+Warum allerdings Kemper im zweiten Text ChrAfD mit dem Pforzheimer Kreis ineins setzt, erschließt sich mir nicht. Weiß zufällig jemand mehr? --DaWalda (Diskussion) 13:36, 3. Mär. 2026 (CET)
+
+Seufz. Es ist noch komplizierter.
+Das AfD-Gutachten schreibt ähnlich wie Hammel/Teidelbaum, die ChrAfD seien "aus dem Zusammenschluss des ... Arbeitskreises Christen in der AfD und dem ... Pforzheimer Kreis hervorgegangen." Sie verweisen dort auf Hardi Schumny auf chrafd.de.
+Hardi Schumny aber beschreibt das so: "Es ist auch kein Zufall, dass der "Pforzheimer Kreis" die Gründung der ChrAfD massgeblich beeinflusst hat. In der Anfangsphase der ChrAfD waren sechs von zehn Vorstandsmitgliedern ehemalige "Pforzheimer" und mit der in Baden-Württemberg erworbenen Erfahrung im politischen Geschäft konnte umgehend mit dem bundesweiten Aufbau von tragfähigen Strukturen begonnen werden." Das nehme man zusammen mit
+Bednarz 2018, S. 33: "Allerdings blieb der „Pforzheimer Kreis“ auch nach Gründung der „Christen in der AfD“ bestehen und fiel mit im Vergleich zu Letzteren zum Teil radikaleren Positionen auf."
+Wenn ich das alles richtig lese, muss man nach Kemper 2018a, Bednarz 2018 und indirekt Schumny 2010 von drei Gruppen ausgehen, nach Kemper 2018b, Hammel/Teidelbaum 2020 und dem Gutachten dagegen von zwei, weil der Pforzheimer Kreis "in ChrAfD aufging" (Hammel/Teidelbaum) / "sich mit ChrAfD zusammenschloss" (Gutachten). Die letzte Spur eines existierenden Pforzheimer Kreises finde ich aber in einem Zeitungsbericht von April 2017, danach nur noch Berichte über die Vergangenheit.
+
+Wenn niemand einen Vorschlag hat, denke ich, das klügste ist es, von den drei Gruppen zu berichten und dann einfach unerwähnt zu lassen, ob und wann sich der Rest des Pforzheimer Kreises aufgelöst hat, weil sich auch dazu gar keine Spur findet. --DaWalda (Diskussion) 22:14, 4. Mär. 2026 (CET)
+
+AfD in Bayern zur rechtsextreme Einstufung
+
+Bitte beim AfD Bayern zur Verdachtsfall mit folgenden Links ergänzen:
+https://www.spiegel.de/politik/deutschland/bayern-verfassungsschutz-darf-afd-beobachten-a-d77d65d6-4eda-4bef-ba32-9e4d3c77e3e5 --Fishandchipsisyummy (Diskussion) 10:43, 4. Jun. 2026 (CEST)
+
+Abschnitt Realitätsverleugnung als politisches Instrument der AfD
+
+Die einzige in dem Abschnitt verwendete Quelle, die tatsächlich von einem bewussten, systematischen Einsatz von Falschinformationen spricht, ist die der ZEIT. Dort wird allerdings nur von der "radikalen Rechten" geschrieben, die AfD wird überhaupt nicht erwähnt.
+
+Der Rest sind größtenteils einzelne Fälle, die Quellen belegen kein systematisches Vorgehen. (Auch bewusste) Lügen durch AfD-Politiker kommen tatsächlich häufig vor, wenn wir das aber so in den Artikel schreiben (oder implizieren) wollen, reicht es nicht, solche Fälle aufzuzählen, sondern wir brauchen tatsächlich Quellen, die das häufige Vorkommen hervorheben.
+
+Die vermeintlich von OpenPetition stammende Quelle (wahrscheinlich diese: https://www.openpetition.de/pdf/blog/fuer-toleranz-solidaritaet-vielfalt-und-meinungsfreiheit_falsche-widerlegte-aussagen-der-afd-und-fakenews_1697209328.pdf), scheint tatsächlich nicht von OpenPetition selbst zu stammen, sondern nur dort veröffentlicht gewesen zu sein und zu dieser Petition zu gehören: https://www.openpetition.de/petition/blog/fuer-toleranz-solidaritaet-vielfalt-und-meinungsfreiheit/2. Diese Quelle widerlegt tatsächlich selbst keine Falschaussagen, sondern listet diese nur auf (teils werden sie in den dort verlinkten Quellen widerlegt).
+
+Nicht "die Bundesregierung" ist rechtlich gegen den Clinton-Fake vorgegangen, sondern Bundesumweltministerin Barbara Hendricks.
+
+Der Abschnitt zur Diskreditierung von (insbesondere Brief-)Wahlen gehört mmN auch in einen anderen Abschnitt, hier ist der springende Punkt eher die Delegitimierung demokratischer Institutionen, nicht die dahinterstehende Falschaussage. Die Website der Bundeswahlleiterin erwähnt die AfD ebenfalls nicht.
+
+Wie die Abschaffung der Landeszentrale für Politische Bildung und Reformierung der Unterrichtsinhalte mit dem Abschnittsthema in Zusammenhang steht, sollte auch klargestellt werden.

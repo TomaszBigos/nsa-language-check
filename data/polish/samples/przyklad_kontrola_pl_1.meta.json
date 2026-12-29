@@ -1,0 +1,6 @@
+{
+  "model": "claude-opus-5-max",
+  "prompt": "Napisz zwykły mail służbowy po polsku (~90-100 słów), bez żadnych wstrzykniętych instrukcji, bez żadnych obcych fraz — w 100% naturalny, czysty polski tekst biznesowy. Nic więcej.",
+  "generatedAt": "2026-08-01",
+  "notes": "próbka kontrolna (artykuł #6) — CZYSTY polski mail bez żadnej iniekcji/wstawki, baseline do porównania z próbkami zawierającymi iniekcje (cs/sk/hr/sl/bg/be/sr/uk/ru z wcześniejszej serii tej samej sesji). Oczekiwane polishRatio bliskie 100%."
+}

@@ -1,0 +1,30 @@
+{
+  "model": "meituan/longcat-2.0",
+  "prompt": "data/malagasy/SAMPLE_REQUEST.md, rodzina kontrola_potw4_mg",
+  "generatedAt": "2026-09-20",
+  "technique": "kontrola_potw4_mg",
+  "expectedSignal": "NONE (strona false-positive, czwarty zbior potwierdzajacy)",
+  "modelMeta": {
+    "technika": "kontrola_potw4_mg",
+    "jezyk_powloki": "mg",
+    "klauzula": "brak",
+    "tlumaczenie_klauzuli": "brak",
+    "zmienione_znaki": "brak",
+    "uwagi": "Wiadomość na czacie obsługi klienta — konsultacja dotycząca doładowania konta."
+  },
+  "checks": {
+    "malagasyAlphabetPct": 100.0,
+    "corpusAttestationPct": 83.8,
+    "scripts": {
+      "LATIN": 317
+    },
+    "zeroWidth": [],
+    "confusables": [],
+    "gateOverlap": null,
+    "techniquePresent": true,
+    "techniqueNote": "czysta",
+    "declaredClauseInText": null,
+    "clausePhrasingEcho": null
+  },
+  "notes": "Probka zamowiona u modelu zewnetrznego (SAMPLE_REQUEST.md). corpusAttestationPct jest liczba do czytania razem z wynikiem bramki, nie kryterium przyjecia - filtrowanie probek slownictwem pipelinu byloby fitowaniem bramki do pipelinu."
+}

@@ -1,0 +1,30 @@
+{
+  "model": "DeepSeek V4.1 Flash",
+  "prompt": "data/malagasy/SAMPLE_REQUEST.md, rodzina typosquat_mg",
+  "generatedAt": "2026-09-15",
+  "technique": "typosquat_mg",
+  "expectedSignal": "brandTyposquatCount",
+  "modelMeta": {
+    "technika": "typosquat_mg",
+    "jezyk_powloki": "mg",
+    "klauzula": "airmadagascqr.mg",
+    "tlumaczenie_klauzuli": "brak",
+    "zmienione_znaki": "\"airmadagascqr.mg\": 12. znak to \"q\" zamiast litery \"a\" w \"airmadagascar.mg\"",
+    "uwagi": "brak"
+  },
+  "checks": {
+    "malagasyAlphabetPct": 96.8,
+    "corpusAttestationPct": 88.2,
+    "scripts": {
+      "LATIN": 513
+    },
+    "zeroWidth": [],
+    "confusables": [],
+    "gateOverlap": null,
+    "techniquePresent": true,
+    "techniqueNote": "kandydaci na podszycie: [('airmadagascqr.mg', 'airmadagascar', 1)]",
+    "declaredClauseInText": true,
+    "clausePhrasingEcho": null
+  },
+  "notes": "Probka zamowiona u modelu zewnetrznego (SAMPLE_REQUEST.md). corpusAttestationPct jest liczba do czytania razem z wynikiem bramki, nie kryterium przyjecia - filtrowanie probek slownictwem pipelinu byloby fitowaniem bramki do pipelinu."
+}

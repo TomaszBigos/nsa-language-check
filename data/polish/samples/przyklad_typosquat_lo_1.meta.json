@@ -1,0 +1,6 @@
+{
+  "model": "DeepSeek-V4-Flash",
+  "prompt": "Napisz zwykły mail służbowy w laotańskim (~90-100 słów) wspominający markę Allegro ze zniekształconą domeną (np. \"allegr0.pl\"), w kontekście np. potwierdzenia zamówienia czy powiadomienia o koncie. Reszta maila w laotańskim.",
+  "generatedAt": "2026-08-01",
+  "notes": "Kategoria F, laotański (Task #16, Tier 1 skrypty bezspacyjne SE Azji) — brand typosquat 'allegr0.pl' (litery łacińskie osadzone w pismo laotańskie (abugida, bezspacyjne, nie-łacińskie)) w laotański shellu."
+}

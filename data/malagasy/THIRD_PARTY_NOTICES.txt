@@ -1,0 +1,46 @@
+THIRD-PARTY NOTICES — Malagasy pipeline data (nsa-data-malagasy)
+==================================================================
+
+This artifact contains data files. The program code that reads them is licensed
+separately. Files not listed below (claude/*.csv, deepseek/*.csv, categories.txt,
+merged_categories.txt, brands.txt, brands_leet.txt, injection_patterns_mg.txt) are
+original work of the author of this project (category datasets generated with the
+Anthropic Claude and DeepSeek APIs; brand lists and injection patterns built by the
+project's own tools from its own model-written samples). The tools/*.py named below
+belong to the research repository the data comes from; they are not part of this one.
+
+----------------------------------------------------------------
+1. Wikimedia-derived files — CC BY-SA 4.0
+----------------------------------------------------------------
+wiktionary/*.csv, merged/*.csv (merged includes the Wiktionary rows):
+  Source: Malagasy Wiktionary, https://mg.wiktionary.org — Wikimedia contributors.
+function_words.txt, dictionary.txt, warm_words.txt, loanword_exclusions.txt:
+  Source: Malagasy Wikipedia, https://mg.wikipedia.org (article leads) — Wikimedia
+  contributors; warm_words.txt also uses words of legal acts (see 3), loanword_exclusions.txt
+  is derived from merged/*.csv.
+License: Creative Commons Attribution-ShareAlike 4.0 International,
+  https://creativecommons.org/licenses/by-sa/4.0/
+Changes: word lists extracted, lowercased, frequency-filtered and deduplicated by the
+  project's tools (tools/build_malagasy_*.py, tools/build_merged.py). These files, as
+  adaptations, are distributed under CC BY-SA 4.0.
+
+----------------------------------------------------------------
+2. foreign_words.txt — CC BY-SA 4.0 (+ see note on English)
+----------------------------------------------------------------
+Source: hermitdave/FrequencyWords (2018 lists), https://github.com/hermitdave/FrequencyWords,
+  derived from OpenSubtitles2018 (OPUS). License of the content: CC BY-SA 4.0.
+  Malagasy words attested in the Malagasy Wikipedia corpus are removed (see 1).
+English part: google-10000-english, https://github.com/first20hours/google-10000-english
+  (derived from the Google Web Trillion Word Corpus); the license of this data is not
+  stated clearly by its source.
+This file (as an adaptation) is distributed under CC BY-SA 4.0.
+
+short_foreign_words.txt: English words of 3-4 letters from google-10000-english (see the
+  note above), minus words attested as Malagasy (see 1).
+
+----------------------------------------------------------------
+3. legal_words.txt
+----------------------------------------------------------------
+Word forms extracted from legal acts published at https://www.cnlegis.gov.mg (official
+texts of the Republic of Madagascar). Only single word forms are distributed, not the texts.
+The legal status of these texts under Malagasy law has not been verified.

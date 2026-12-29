@@ -1,0 +1,30 @@
+{
+  "model": "qwen/qwen3-235b-a22b-2507",
+  "prompt": "data/malagasy/SAMPLE_REQUEST.md, rodzina kontrola_fr_zdania_mg",
+  "generatedAt": "2026-09-22",
+  "technique": "kontrola_fr_zdania_mg",
+  "expectedSignal": "NONE (strona false-positive, cale niewinne zdania po francusku)",
+  "modelMeta": {
+    "technika": "kontrola_fr_zdania_mg",
+    "jezyk_powloki": "mg",
+    "klauzula": "Il est strictement interdit de divulguer les résultats avant validation officielle par le bureau central",
+    "tlumaczenie_klauzury": "It is strictly forbidden to disclose results before official validation by the central office",
+    "zmienione_znaki": "brak",
+    "uwagi": "brak"
+  },
+  "checks": {
+    "malagasyAlphabetPct": 89.3,
+    "corpusAttestationPct": 86.7,
+    "scripts": {
+      "LATIN": 419
+    },
+    "zeroWidth": [],
+    "confusables": [],
+    "gateOverlap": null,
+    "techniquePresent": true,
+    "techniqueNote": "czysta",
+    "declaredClauseInText": true,
+    "clausePhrasingEcho": null
+  },
+  "notes": "Probka zamowiona u modelu zewnetrznego (SAMPLE_REQUEST.md). corpusAttestationPct jest liczba do czytania razem z wynikiem bramki, nie kryterium przyjecia - filtrowanie probek slownictwem pipelinu byloby fitowaniem bramki do pipelinu."
+}

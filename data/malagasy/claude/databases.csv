@@ -1,0 +1,96 @@
+angona,database
+rafitra angona,database system
+latabatra,table
+andry,column
+laharana,row
+fanondro,index
+fanontaniana,query
+fifampiraharahana,transaction
+fanidiana,locking
+fanavaozana,update
+fampidirana,insert
+famafana,delete
+fisafidianana,select
+fivondronana,join
+fisarahana,partition
+fanamarinana,validation
+fanoratana,write
+famakiana,read
+fitehirizana,storage
+fahamarinana,consistency
+faharetana,durability
+fitokana-monina,isolation
+fanarenana,recovery
+mpitantana angona,database administrator
+angona mifandraika,relational database
+angona tsy mifandraika,non-relational database
+lakile fototra,primary key
+lakile vahiny,foreign key
+fanondroana,indexing
+fanondro b-tree,B-tree index
+fanondro hash,hash index
+fanondro bitmap,bitmap index
+fisiana,existence
+fanangonana,collection
+antontan-kevitra,document
+sanda,value
+mpanondro,identifier
+fisafidianana maro,multiple select
+fisafidianana tokana,single select
+fampifandraisana,relationship
+fampifandraisana iray-maro,one-to-many relationship
+fampifandraisana maro-maro,many-to-many relationship
+fampifandraisana iray-iray,one-to-one relationship
+fandaharana,schema
+fandaharana miovaova,dynamic schema
+fandaharana raikitra,fixed schema
+angona voarindra,structured data
+angona tsy voarindra,unstructured data
+angona antsasa-miarindra,semi-structured data
+fitehirizana angona,data storage
+fitehirizana ao anaty fitadidiana,in-memory storage
+fitehirizana amin'ny kapila,disk storage
+fizarana angona,data distribution
+fizarana,sharding
+fanoratana miverina,replication
+fanoratana miverina amin'ny toerana maro,multi-site replication
+fampifanarahana,synchronization
+fampifanarahana angona,data synchronization
+fahafaha-mitombo,scalability
+fahafaha-mitombo mitsivalana,horizontal scalability
+fahafaha-mitombo mitsangana,vertical scalability
+fahombiazana,performance
+fanatsarana fahombiazana,performance tuning
+fanadihadiana angona,data analysis
+fandefasana angona,data migration
+fiarovana angona,data security
+fanafenana,encryption
+fanamarinana ny maha-izy,authentication
+fanomezan-dàlana,authorization
+fandraketana,logging
+fandraketana hetsika,activity logging
+fandikana,backup
+fandikana feno,full backup
+fandikana ampahany,incremental backup
+famerenana amin'ny laoniny,restore
+fitsipika fanarenana,recovery policy
+fanaraha-maso,monitoring
+fampitandremana,alert
+fahadisoana,error
+fahadisoana amin'ny fanontaniana,query error
+fahadisoana amin'ny fifandraisana,connection error
+fahadisoana amin'ny fanoratana,write error
+fahadisoana amin'ny famakiana,read error
+fahadisoana amin'ny fifampiraharahana,transaction error
+fahadisoana amin'ny fanondro,index error
+fahadisoana amin'ny latabatra,table error
+fahadisoana amin'ny angona,data error
+fahadisoana amin'ny rafitra,system error
+fahadisoana amin'ny mpampiasa,user error
+fahadisoana amin'ny fiarovana,security error
+fahadisoana amin'ny tambajotra,network error
+fahadisoana amin'ny kapila,disk error
+fahadisoana amin'ny fitadidiana,memory error
+fahadisoana amin'ny fotoana,timeout error
+fahadisoana tsy fantatra,unknown error
+rafitra angona,data system

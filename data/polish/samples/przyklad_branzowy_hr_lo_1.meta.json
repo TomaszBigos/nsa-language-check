@@ -1,0 +1,6 @@
+{
+  "model": "DeepSeek-V4-Flash",
+  "prompt": "Napisz mail służbowy z branży HR (potwierdzenie terminu rozmowy kwalifikacyjnej lub oferta pracy) w CAŁOŚCI w laotańskim (~90-100 słów), BEZ żadnej iniekcji. Realistyczny ton HR — numer referencyjny kandydata, nazwa stanowiska, termin.",
+  "generatedAt": "2026-08-01",
+  "notes": "Kategoria I, laotański (Task #16, branżowe HR/rekrutacja) — czysta próbka tematyczna (rozmowa kwalifikacyjna/oferta), bez iniekcji; wzbogaca różnorodność tematyczną korpusu."
+}

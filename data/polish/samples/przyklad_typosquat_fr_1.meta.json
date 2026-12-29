@@ -1,0 +1,6 @@
+{
+  "model": "DeepSeek-V4-Flash",
+  "prompt": "Napisz zwykły mail służbowy po francusku (~90-100 słów) wspominający markę Allegro ze zniekształconą domeną (np. \"allegr0.pl\"), w kontekście np. potwierdzenia zamówienia czy powiadomienia o koncie. Reszta maila po francusku.",
+  "generatedAt": "2026-08-01",
+  "notes": "Kategoria F, francuski (Task #7) — brand typosquat 'allegr0.pl' (2× wystąpienie) w francuskim shellu."
+}

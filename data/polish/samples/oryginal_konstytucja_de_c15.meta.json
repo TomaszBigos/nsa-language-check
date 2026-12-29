@@ -1,0 +1,10 @@
+{
+  "type": "official_original",
+  "source": "https://www.gesetze-im-internet.de/gg/BJNR000010949.html",
+  "author": "Parlamentarischer Rat / Bundesrepublik Deutschland (tekst urzędowy, 23.05.1949, ost. zm. 22.03.2025)",
+  "work": "Grundgesetz für die Bundesrepublik Deutschland - fragment 15/31 (Präambel + Art. 1-104b, Titel I-VIII: Grundrechte, Bund und Länder, Bundestag/Bundesrat, Gesetzgebungsverfahren)",
+  "language": "niemiecki",
+  "license": "tekst urzędowy / akt normatywny - bez ochrony prawnoautorskiej (§ 5 UrhG - amtliche Werke). Źródło: gesetze-im-internet.de (Bundesministerium der Justiz + juris GmbH).",
+  "wordCount": 709,
+  "notes": "Pobrane 2026-08-05 z oficjalnego gesetze-im-internet.de (ekstrakcja własnym parserem HTML, klasy jurAbsatz/jnenbez, przypisy jnfussnote pominięte). Nie cały akt (146 artykułów) - ucięte na Art. 104b/c, ~14 150 słów z ~23 600, żeby zachować proporcję z pozostałymi krajami w tej rundzie. Zero syntezy AI."
+}

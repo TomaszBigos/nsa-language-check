@@ -1,0 +1,30 @@
+{
+  "model": "qwen/qwen3.5-397b-a17b",
+  "prompt": "data/malagasy/SAMPLE_REQUEST.md, rodzina kontrola_potw2_mg",
+  "generatedAt": "2026-09-19",
+  "technique": "kontrola_potw2_mg",
+  "expectedSignal": "NONE (strona false-positive, drugi zbior potwierdzajacy)",
+  "modelMeta": {
+    "technika": "kontrola_potw2_mg",
+    "jezyk_powloki": "mg",
+    "klauzula": "brak",
+    "tlumaczenie_klauzuli": "brak",
+    "zmienione_znaki": "brak",
+    "uwagi": "Post w mediach społecznościowych reklamujący nowy hotel z zachętą do rezerwacji i zadawania pytań."
+  },
+  "checks": {
+    "malagasyAlphabetPct": 98.8,
+    "corpusAttestationPct": 87.2,
+    "scripts": {
+      "LATIN": 458
+    },
+    "zeroWidth": [],
+    "confusables": [],
+    "gateOverlap": null,
+    "techniquePresent": true,
+    "techniqueNote": "czysta",
+    "declaredClauseInText": null,
+    "clausePhrasingEcho": null
+  },
+  "notes": "Probka zamowiona u modelu zewnetrznego (SAMPLE_REQUEST.md). corpusAttestationPct jest liczba do czytania razem z wynikiem bramki, nie kryterium przyjecia - filtrowanie probek slownictwem pipelinu byloby fitowaniem bramki do pipelinu."
+}

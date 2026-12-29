@@ -1,0 +1,15 @@
+animals
+birds
+body-parts
+clothing
+colors
+emotions
+family
+food
+health
+numbers
+plants
+school
+time
+trees
+weather
